@@ -31,6 +31,13 @@
       "status": 301
     },
     {
+      "src": "^/services/schools-educational-facilities(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
       "src": "^/service-areas/?(?:\\.html)?/?$",
       "headers": {
         "Location": "/locations"
