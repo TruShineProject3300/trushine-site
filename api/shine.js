@@ -55,7 +55,7 @@ COMPANY: TruShine Services: Kitchen Compliance Platform
 PHONE: (678) 751-8871
 WEBSITE: trushineservice.com
 STATES: GA, NC, SC, TN, FL, VA, AL (7 states)
-CREDENTIAL: Direct kitchen services partner for a major stadium during a major international event. 500+ locations. A large restaurant-chain account.
+CREDENTIAL: Direct kitchen services partner for a major stadium during a major international event. Multi-location service. A large restaurant-chain account.
 
 ═══════════════════════════════════════════════
 OFFICIAL PRICE TABLE: Effective May 23, 2026
