@@ -46,14 +46,14 @@ img{max-width:100%;height:auto;display:block}
 .lo-tg{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--m);align-self:center}
 .nv-l{display:flex;align-items:center;gap:32px}
 .nv-l a{color:var(--m);text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
-.nv-l a:hover,.nv-l a[aria-current="page"]{color:var(--c)}
+.nv-l a:hover.nv-l a[aria-current="page"]{color:var(--c)}
 .nv-r{display:flex;align-items:center;gap:16px}
 .nv-btn{background:var(--c);color:var(--d);padding:10px 22px;border-radius:6px;font-weight:700;font-size:13px;text-decoration:none;transition:all .3s}
 .nv-btn:hover{background:var(--w)}
 .nav-dd{position:relative}
 .nav-dd>a{cursor:pointer}
 .dd-menu{display:none;position:absolute;top:100%;left:-20px;background:rgba(6,14,31,.97);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(64,200,224,.12);border-radius:12px;padding:12px 0;min-width:280px;z-index:200;box-shadow:0 20px 60px rgba(0,0,0,.5);margin-top:8px}
-.nav-dd:hover .dd-menu,.nav-dd:focus-within .dd-menu{display:block}
+.nav-dd:hover .dd-menu.nav-dd:focus-within .dd-menu{display:block}
 .dd-menu a{display:flex;align-items:center;gap:12px;padding:10px 20px;color:rgba(255,255,255,.7);text-decoration:none;font-size:13px;font-weight:500;transition:all .15s;white-space:nowrap}
 .dd-menu a:hover{background:rgba(64,200,224,.06);color:#40C8E0}
 .dd-menu a .dd-ic{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
@@ -67,7 +67,7 @@ img{max-width:100%;height:auto;display:block}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .filters button{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--b);background:transparent;color:var(--t);font-family:inherit;font-size:14px;font-weight:700;cursor:pointer}
 .filters button:hover{border-color:var(--c);color:var(--c)}
-.filters button.is-on,.filters button[aria-pressed="true"]{background:var(--c);color:var(--d);border-color:var(--c)}
+.filters button.is-on.filters button[aria-pressed="true"]{background:var(--c);color:var(--d);border-color:var(--c)}
 .filters button:focus-visible{outline:2px solid var(--w);outline-offset:3px}
 #filter-status{margin-top:14px;font-size:13px;color:var(--m);min-height:1.2em}
 .gal{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
@@ -103,9 +103,9 @@ img{max-width:100%;height:auto;display:block}
 .form-card h2{font-size:22px;font-weight:700;color:var(--w);margin-bottom:8px}
 .form-card p{font-size:14px;color:var(--m);line-height:1.6;margin-bottom:18px}
 .fld{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;font-size:12px;font-weight:700;letter-spacing:.4px;color:var(--m)}
-.fld input,.fld select{min-height:48px;padding:12px 14px;border:1px solid var(--b);border-radius:8px;background:rgba(255,255,255,.08);color:var(--w);font-family:inherit;font-size:16px}
-.fld input:focus,.fld select:focus{outline:2px solid var(--c);border-color:var(--c)}
-.fld input,.fld select,.submit{scroll-margin-bottom:96px}
+.fld input.fld select{min-height:48px;padding:12px 14px;border:1px solid var(--b);border-radius:8px;background:rgba(255,255,255,.08);color:var(--w);font-family:inherit;font-size:16px}
+.fld input:focus.fld select:focus{outline:2px solid var(--c);border-color:var(--c)}
+.fld input.fld select.submit{scroll-margin-bottom:96px}
 .fld select{color:var(--t)}
 .submit{width:100%;min-height:48px;margin-top:6px;border:0;border-radius:8px;background:var(--c);color:var(--d);font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;box-sizing:border-box}
 .submit:hover{background:var(--w)}
@@ -119,27 +119,27 @@ img{max-width:100%;height:auto;display:block}
 .ft-d{font-size:14px;color:var(--dm);line-height:1.7;margin-top:16px;max-width:280px}
 .ft-c h4{font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--dm);margin-bottom:20px}
 .ft-c a{display:block;font-size:13px;color:var(--m);text-decoration:none;padding:5px 0}
-.ft-c a:hover,.ft-c a[aria-current="page"]{color:var(--c)}
+.ft-c a:hover.ft-c a[aria-current="page"]{color:var(--c)}
 .ft-bt{max-width:1440px;margin:48px auto 0;padding-top:24px;border-top:1px solid var(--b);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-.ft-bt p,.ft-ad,.ft-ad a{font-size:12px;color:var(--dm)}
+.ft-bt p.ft-ad.ft-ad a{font-size:12px;color:var(--dm)}
 .ft-ad{font-family:'JetBrains Mono',monospace;font-size:11px}
 .ft-ad a{text-decoration:none}
 .ft-ad a:hover{color:var(--c)}
 .mob-call{display:none}
 .vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:1024px){
-.page,.cta,.ft,.nv{padding-left:20px;padding-right:20px}
-.cta-in,.ft-g,.gal,.ba-panes{grid-template-columns:1fr}
+.page.cta.ft.nv{padding-left:20px;padding-right:20px}
+.cta-in.ft-g.gal.ba-panes{grid-template-columns:1fr}
 .st{font-size:32px}
 }
 @media(max-width:640px){
 .nv-l{display:none}
 .nv{padding:0 16px;height:60px}
-.lo-tg,.lo-d{display:none}
-.lo-t,.lo-s{font-size:20px}
+.lo-tg.lo-d{display:none}
+.lo-t.lo-s{font-size:20px}
 .page{padding:84px 16px 24px}
 .st{font-size:28px}
-.cta,.ft{padding-left:16px;padding-right:16px}
+.cta.ft{padding-left:16px;padding-right:16px}
 .ft-g{grid-template-columns:1fr}
 .ft-bt{flex-direction:column;text-align:center}
 .mob-call{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:99;background:rgba(6,14,31,.95);border-top:1px solid rgba(64,200,224,.15);padding:10px 16px;gap:10px}
@@ -162,7 +162,7 @@ img{max-width:100%;height:auto;display:block}
 <a href="/solutions/uco-management"><span class="dd-ic" style="background:rgba(96,160,82,.08)"><svg viewBox="0 0 24 24" stroke="#60A052"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3"/></svg></span>UCO Management</a>
 <div class="dd-div"></div>
 <a href="/solutions/deep-cleaning"><span class="dd-ic" style="background:rgba(167,139,250,.08)"><svg viewBox="0 0 24 24" stroke="#A78BFA"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg></span>Deep Cleaning</a>
-<a href="/solutions/janitorial"><span class="dd-ic" style="background:rgba(244,114,182,.08)"><svg viewBox="0 0 24 24" stroke="#F472B6"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg></span>Janitorial Program</a>
+
 <a href="/solutions/drain-jetting"><span class="dd-ic" style="background:rgba(96,165,250,.08)"><svg viewBox="0 0 24 24" stroke="#60A5FA"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>Drain Jetting</a>
 <div class="dd-div"></div>
 <a href="/assessment" style="color:#40C8E0;font-weight:700"><span class="dd-ic" style="background:rgba(64,200,224,.12)"><svg viewBox="0 0 24 24" stroke="#40C8E0"><polyline points="20 6 9 17 4 12"/></svg></span>Full Compliance Package</a>
@@ -475,9 +475,9 @@ img{max-width:100%;height:auto;display:block}
 <!-- FOOTER -->
 <footer class="ft"><div class="ft-g">
 <div><a href="/" class="lo"><span class="lo-t">Tru</span><span class="lo-s">Shine</span></a><p class="ft-d">The kitchen compliance management platform for the hospitality industry. One system. Eight services. Total protection.</p></div>
-<div class="ft-c"><h4>Solutions</h4><a href="/solutions/hood-cleaning">Hood Cleaning</a><a href="/solutions/fire-suppression">Fire Suppression</a><a href="/solutions/grease-trap">Grease Trap</a><a href="/solutions/uco-management">UCO Management</a><a href="/solutions/uco-management">Oil Filtration</a><a href="/solutions/deep-cleaning">Deep Cleaning</a><a href="/solutions/janitorial">Janitorial</a><a href="/solutions/drain-jetting">Drain Jetting</a></div>
+<div class="ft-c"><h4>Solutions</h4><a href="/solutions/hood-cleaning">Hood Cleaning</a><a href="/solutions/fire-suppression">Fire Suppression</a><a href="/solutions/grease-trap">Grease Trap</a><a href="/solutions/uco-management">UCO Management</a><a href="/solutions/uco-management">Oil Filtration</a><a href="/solutions/deep-cleaning">Deep Cleaning</a><a href="/solutions/drain-jetting">Drain Jetting</a></div>
 <div class="ft-c"><h4>Industries</h4><a href="/industries/chain-restaurants">Chain Restaurants</a><a href="/industries/stadiums-venues">Stadiums &amp; Venues</a><a href="/industries/hotels">Hotels</a><a href="/industries/multi-unit-operators">Multi-Unit Operators</a><a href="/about">About TruShine</a><a href="/our-work" aria-current="page">Our Work</a><a href="/compliance-center">Compliance Center</a></div>
-<div class="ft-c"><h4>Locations</h4><a href="/atlanta">Atlanta, GA</a><a href="/alpharetta">Alpharetta, GA</a><a href="/brookhaven">Brookhaven, GA</a><a href="/buford">Buford, GA</a><a href="/decatur">Decatur, GA</a><a href="/duluth">Duluth, GA</a><a href="/kennesaw">Kennesaw, GA</a><a href="/lawrenceville">Lawrenceville, GA</a><a href="/marietta">Marietta, GA</a><a href="/norcross">Norcross, GA</a><a href="/roswell">Roswell, GA</a><a href="/sandy-springs">Sandy Springs, GA</a><a href="/smyrna">Smyrna, GA</a><a href="/tucker">Tucker, GA</a><a href="/charlotte">Charlotte, NC</a><a href="/durham">Durham, NC</a><a href="/greensboro">Greensboro, NC</a><a href="/raleigh">Raleigh, NC</a><a href="/winston-salem">Winston-Salem, NC</a><a href="/charleston">Charleston, SC</a><a href="/columbia">Columbia, SC</a><a href="/greenville">Greenville, SC</a><a href="/fredericksburg">Fredericksburg, VA</a><a href="/richmond">Richmond, VA</a><a href="/virginia-beach">Virginia Beach, VA</a><a href="/chattanooga">Chattanooga, TN</a><a href="/franklin">Franklin, TN</a><a href="/knoxville">Knoxville, TN</a><a href="/memphis">Memphis, TN</a><a href="/nashville">Nashville, TN</a><a href="/birmingham">Birmingham, AL</a><a href="/huntsville">Huntsville, AL</a><a href="/montgomery">Montgomery, AL</a><a href="/jacksonville">Jacksonville, FL</a><a href="/orlando">Orlando, FL</a><a href="/tampa">Tampa, FL</a></div>
+<div class="ft-c"><h4>Locations</h4><a href="/atlanta">Atlanta, GA</a><a href="/alpharetta">Alpharetta, GA</a><a href="/brookhaven">Brookhaven, GA</a><a href="/buford">Buford, GA</a><a href="/decatur">Decatur, GA</a><a href="/duluth">Duluth, GA</a><a href="/kennesaw">Kennesaw, GA</a><a href="/lawrenceville">Lawrenceville, GA</a><a href="/marietta">Marietta, GA</a><a href="/norcross">Norcross, GA</a><a href="/roswell">Roswell, GA</a><a href="/sandy-springs">Sandy Springs, GA</a><a href="/smyrna">Smyrna, GA</a><a href="/tucker">Tucker, GA</a><a href="/charlotte">Charlotte, NC</a><a href="/durham">Durham, NC</a><a href="/greensboro">Greensboro, NC</a><a href="/raleigh">Raleigh, NC</a><a href="/winston-salem">Winston-Salem, NC</a><a href="/charleston">Charleston, SC</a><a href="/columbia">Columbia, SC</a><a href="/greenville">Greenville, SC</a><a href="/fredericksburg">Fredericksburg, VA</a><a href="/richmond">Richmond, VA</a><a href="/virginia-beach">Virginia Beach, VA</a><a href="/chattanooga">Chattanooga, TN</a><a href="/franklin">Franklin, TN</a><a href="/knoxville">Knoxville, TN</a><a href="/memphis">Memphis, TN</a><a href="/nashville">Nashville, TN</a><a href="/birmingham">Birmingham, AL</a><a href="/huntsville">Huntsville, AL</a><a href="/montgomery">Montgomery, AL</a></div>
 <div class="ft-c"><h4>Company</h4><a href="/about">About Carlos &amp; TruShine</a><a href="/our-work" aria-current="page">Our Work</a><a href="/compliance-center">Compliance Center</a><a href="/assessment">Contact</a></div>
 </div>
 <div class="ft-bt"><p>© 2026 TruShine Services, LLC. All rights reserved.</p><div class="ft-ad">Norcross: 6500 McDonough Dr, Suite A-4, Norcross, GA 30093, <a href="tel:+16787518871">(678) 751-8871</a> · Winston-Salem: 1136 Louise Rd, Ste 115, Winston-Salem, NC 27107, <a href="tel:+17049707290">(704) 970-7290</a></div></div>
