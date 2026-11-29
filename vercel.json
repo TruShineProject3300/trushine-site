@@ -17,6 +17,27 @@
       "status": 301
     },
     {
+      "src": "^/old-service-areas__trashed/gwinnett-county(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/norcross"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/services-old/schools-educational-facilities(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/services/schools-educational-facilities(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
       "src": "^/service-areas/?(?:\\.html)?/?$",
       "headers": {
         "Location": "/locations"
