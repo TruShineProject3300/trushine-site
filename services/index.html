@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NQMGW4B');</script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0D1B35">
@@ -76,6 +79,7 @@ footer{border-top:1px solid var(--line);padding:28px 32px 40px;background:var(--
 </style>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NQMGW4B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav class="nav">
   <div class="nav-in">
     <a href="/" class="logo" aria-label="TruShine home"><span class="logo-tru">Tru</span><span class="logo-shine">Shine</span></a>
@@ -107,5 +111,9 @@ footer{border-top:1px solid var(--line);padding:28px 32px 40px;background:var(--
     <div><a href="/">Home</a><a href="/services">Services</a><a href="/locations">Locations</a><a href="/blog">Blog</a><a href="/privacy">Privacy</a></div>
   </div>
 </footer>
+
+<!-- Mobile call bar: tel: taps fire the GA4 click_to_call key event through the existing GTM tel: link trigger -->
+<div class="ts-mbar" data-track="sticky-call"><a href="tel:+16787518871" class="ts-mbar-call">Call (678) 751-8871</a><a href="/assessment" class="ts-mbar-cta">Free Assessment</a></div>
+<style>.ts-mbar{display:none}@media(max-width:768px){.ts-mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(5,11,24,.96);border-top:1px solid rgba(64,200,224,.2);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.ts-mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:8px;font:700 14px/1.1 'DM Sans',system-ui,sans-serif;text-decoration:none;text-align:center}.ts-mbar-call{background:#40C8E0;color:#050B18}.ts-mbar-cta{border:1.5px solid #40C8E0;color:#40C8E0}.ts-mbar a:focus{outline:2px solid #fff;outline-offset:2px}body{padding-bottom:76px}}</style>
 </body>
 </html>

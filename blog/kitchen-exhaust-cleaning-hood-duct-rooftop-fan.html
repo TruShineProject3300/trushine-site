@@ -187,5 +187,9 @@ footer a{color:rgba(255,255,255,0.3);text-decoration:none}
 </footer>
 <script src="https://beta.leadconnectorhq.com/loader.js" data-resources-url="https://beta.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a1baecb7645b2ba9a1b4d71"></script>
 <script src="/js/ts-tracking.js" defer></script>
+
+<!-- Mobile call bar: tel: taps fire the GA4 click_to_call key event through the existing GTM tel: link trigger -->
+<div class="ts-mbar" data-track="sticky-call"><a href="tel:+16787518871" class="ts-mbar-call">Call (678) 751-8871</a><a href="/assessment" class="ts-mbar-cta">Free Assessment</a></div>
+<style>.ts-mbar{display:none}@media(max-width:768px){.ts-mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(5,11,24,.96);border-top:1px solid rgba(64,200,224,.2);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.ts-mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:8px;font:700 14px/1.1 'DM Sans',system-ui,sans-serif;text-decoration:none;text-align:center}.ts-mbar-call{background:#40C8E0;color:#050B18}.ts-mbar-cta{border:1.5px solid #40C8E0;color:#40C8E0}.ts-mbar a:focus{outline:2px solid #fff;outline-offset:2px}body{padding-bottom:76px}}</style>
 </body>
 </html>
