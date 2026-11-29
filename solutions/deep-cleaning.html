@@ -576,20 +576,19 @@ document.querySelectorAll('.faq-q').forEach(q=>{q.addEventListener('click',()=>{
 </style>
 <script>
 (function(){
-var WELCOME="Hey! I'm Shine \u2728 TruShine offers 8 services. TruShine commercial pest control is coming soon. We're working through the state licensing process and are not yet offering or scheduling pest control services. Leave your email to hear when we launch. This email list is for Georgia kitchens only: trushineservice.com/solutions/pest-control. We do not collect pest emails outside Georgia.\n\n\u00bfHabla espa\u00f1ol? Preg\u00fantame. Soy biling\u00fce.";
+var WELCOME="Hey! I'm Shine \u2728 Ask me about hood cleaning, grease trap service, kitchen deep cleaning, fire suppression through our licensed fire protection partner, or book a free kitchen assessment.\n\n\u00bfHabla espa\u00f1ol? Preg\u00fantame. Soy biling\u00fce.";
 var msgs=[{role:"assistant",content:WELCOME}];
 var isOpen=false,loading=false,leadSent=false,showQA=true;
 var root=document.getElementById("shine-root");
 
-root.innerHTML='<div class="sh-bubble" id="sh-bub"><button class="sh-fab" id="sh-fab">\u2728</button></div><div class="sh-win" id="sh-win"><div class="sh-hd"><div style="display:flex;align-items:center;gap:10px"><div style="width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#40C8E0,#1B4BA0);display:flex;align-items:center;justify-content:center;font-size:16px">\u2728</div><div><div style="font-size:14px;font-weight:700;color:#fff">Shine</div><div style="font-size:10px;color:#34D399">\u25cf Online \u2022 English & Espa\u00f1ol</div></div></div><div style="display:flex;gap:4px"><a href="tel:+16787518871" style="padding:6px 10px;background:rgba(64,200,224,.1);border:1px solid rgba(64,200,224,.12);border-radius:6px;color:#40C8E0;font-size:11px;font-weight:600;text-decoration:none">\ud83d\udcde Call</a><button id="sh-close" style="background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;font-size:18px;padding:4px 8px">\u2715</button></div></div><div class="sh-msgs" id="sh-msgs"></div><div class="sh-qa" id="sh-qa"></div><div class="sh-ok" id="sh-ok"><span style="width:6px;height:6px;border-radius:50%;background:#34D399"></span><span>Info captured. We respond the same business day.</span></div><div class="sh-inp"><input id="sh-input" placeholder="Ask about pricing, services, scheduling..."><button id="sh-send">\u2191</button></div><div class="sh-ft"><span>Powered by Shine \u2022 TruShine Services</span><span>\ud83d\udd12 Secure</span></div></div>';
+root.innerHTML='<div class="sh-bubble" id="sh-bub"><button class="sh-fab" id="sh-fab">\u2728</button></div><div class="sh-win" id="sh-win"><div class="sh-hd"><div style="display:flex;align-items:center;gap:10px"><div style="width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#40C8E0,#1B4BA0);display:flex;align-items:center;justify-content:center;font-size:16px">\u2728</div><div><div style="font-size:14px;font-weight:700;color:#fff">Shine</div><div style="font-size:10px;color:#34D399">\u25cf Online \u2022 English & Espa\u00f1ol</div></div></div><div style="display:flex;gap:4px"><a href="tel:+16787518871" style="padding:6px 10px;background:rgba(64,200,224,.1);border:1px solid rgba(64,200,224,.12);border-radius:6px;color:#40C8E0;font-size:11px;font-weight:600;text-decoration:none">\ud83d\udcde Call</a><button id="sh-close" style="background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;font-size:18px;padding:4px 8px">\u2715</button></div></div><div class="sh-msgs" id="sh-msgs"></div><div class="sh-qa" id="sh-qa"></div><div class="sh-ok" id="sh-ok"><span style="width:6px;height:6px;border-radius:50%;background:#34D399"></span><span>Info captured. We respond the same business day.</span></div><div class="sh-inp"><input id="sh-input" placeholder="Ask about services, scheduling, or a free assessment..."><button id="sh-send">\u2191</button></div><div class="sh-ft"><span>Powered by Shine \u2022 TruShine Services</span><span>\ud83d\udd12 Secure</span></div></div>';
 
 var QA=[
-{l:"\ud83d\udd25 Hood cleaning",m:"How much does hood cleaning cost?"},
-{l:"\ud83e\udea3 Grease trap",m:"What does grease trap service cost?"},
-{l:"\ud83d\udc1b Pest control",m:"TruShine commercial pest control is coming soon. Is your kitchen in Georgia?"},
-{l:"\ud83e\uddf9 Deep cleaning",m:"How much for a kitchen deep cleaning?"},
-{l:"\ud83d\udccb Free assessment",m:"I want to schedule a free kitchen assessment"},
-{l:"\ud83c\uddea\ud83c\uddf8 Espa\u00f1ol",m:"Hola, necesito informaci\u00f3n sobre limpieza de campanas y precios"}
+{l:"\u2705 Get a free assessment",m:"I want to get a free kitchen assessment"},
+{l:"\ud83e\udea3 Grease trap",m:"I need grease trap service"},
+{l:"\ud83e\uddf9 Deep cleaning",m:"I need a kitchen deep cleaning"},
+{l:"\ud83d\udd25 Hood cleaning",m:"I need hood cleaning for my kitchen"},
+{l:"\ud83c\uddea\ud83c\uddf8 Espa\u00f1ol",m:"Hola, necesito informaci\u00f3n sobre limpieza de campanas y una evaluaci\u00f3n gratis"}
 ];
 
 function render(){
@@ -635,13 +634,12 @@ var nameMatch=allText.match(/(?:my name is|i'm|this is|name is)\s+([A-Z][a-z]+(?
 var emailMatch=allText.match(/[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}/);
 var bizMatch=allText.match(/(?:restaurant is|restaurant name is|it's called|I own|my place is)\s+([^.!?,]+)/i);
 var cityMatch=allText.match(/(?:in|from|located in|we're in)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)/i)||allText.match(/(marietta|atlanta|norcross|alpharetta|duluth|charlotte|raleigh|nashville|jacksonville|greenville|birmingham|roswell|kennesaw|smyrna|decatur|orlando|tampa|richmond|charleston|columbia|chattanooga)/i);
-var svcMap={"hood":"Hood Cleaning","campana":"Hood Cleaning","grease trap":"Grease Trap","trampa":"Grease Trap","fire":"Fire Suppression","pest":"Pest Control (Coming Soon)","deep clean":"Deep Cleaning","drain":"Drain Jetting","pressure":"Pressure Washing","janitor":"Janitorial","oil":"UCO Management"};
+var svcMap={"hood":"Hood Cleaning","campana":"Hood Cleaning","grease trap":"Grease Trap","trampa":"Grease Trap","fire":"Fire Suppression","deep clean":"Deep Cleaning","drain":"Drain Jetting","oil":"UCO Management"};
 var service=null;
 for(var kw in svcMap){if(allText.toLowerCase().indexOf(kw)!==-1){service=svcMap[kw];break;}}
 var firstName="",lastName="";
 if(nameMatch){var parts=nameMatch[1].trim().split(" ");firstName=parts[0]||"";lastName=parts.slice(1).join(" ")||"";}
 
-if(service==="Pest Control (Coming Soon)"){leadSent=true;return;}
 fetch("/api/ghl-lead",{
 method:"POST",
 headers:{"Content-Type":"application/json"},
