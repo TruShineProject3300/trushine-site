@@ -201,7 +201,7 @@
     {
       "src": "^/service-areas/charlotte-nc/commercial-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-charlotte-nc"
+        "Location": "/deep-cleaning-charlotte-nc"
       },
       "status": 301
     },
@@ -215,14 +215,14 @@
     {
       "src": "^/service-areas/charlotte-nc/industrial-and-warehouse-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-charlotte-nc"
+        "Location": "/deep-cleaning-charlotte-nc"
       },
       "status": 301
     },
     {
       "src": "^/service-areas/charlotte-nc/office-and-building-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-charlotte-nc"
+        "Location": "/deep-cleaning-charlotte-nc"
       },
       "status": 301
     },
@@ -236,7 +236,7 @@
     {
       "src": "^/service-areas/charlotte-nc/schools-and-educational-facilities/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-charlotte-nc"
+        "Location": "/deep-cleaning-charlotte-nc"
       },
       "status": 301
     },
@@ -390,7 +390,7 @@
     {
       "src": "^/service-areas/cobb-county/kennesaw/commercial-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-kennesaw-ga"
+        "Location": "/deep-cleaning-kennesaw-ga"
       },
       "status": 301
     },
@@ -404,14 +404,14 @@
     {
       "src": "^/service-areas/cobb-county/kennesaw/industrial-warehouse-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-kennesaw-ga"
+        "Location": "/deep-cleaning-kennesaw-ga"
       },
       "status": 301
     },
     {
       "src": "^/service-areas/cobb-county/kennesaw/office-and-building-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-kennesaw-ga"
+        "Location": "/deep-cleaning-kennesaw-ga"
       },
       "status": 301
     },
@@ -425,7 +425,7 @@
     {
       "src": "^/service-areas/cobb-county/kennesaw/schools-and-educational-facilities-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-kennesaw-ga"
+        "Location": "/deep-cleaning-kennesaw-ga"
       },
       "status": 301
     },
@@ -488,7 +488,7 @@
     {
       "src": "^/service-areas/cobb-county/marietta/commercial-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-marietta-ga"
+        "Location": "/deep-cleaning-marietta-ga"
       },
       "status": 301
     },
@@ -502,14 +502,14 @@
     {
       "src": "^/service-areas/cobb-county/marietta/industrial-and-warehouse-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-marietta-ga"
+        "Location": "/deep-cleaning-marietta-ga"
       },
       "status": 301
     },
     {
       "src": "^/service-areas/cobb-county/marietta/office-and-building-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-marietta-ga"
+        "Location": "/deep-cleaning-marietta-ga"
       },
       "status": 301
     },
@@ -523,7 +523,7 @@
     {
       "src": "^/service-areas/cobb-county/marietta/schools-and-educational-facilities/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-marietta-ga"
+        "Location": "/deep-cleaning-marietta-ga"
       },
       "status": 301
     },
@@ -600,7 +600,7 @@
     {
       "src": "^/service-areas/cobb-county/smyrna/commercial-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-smyrna-ga"
+        "Location": "/deep-cleaning-smyrna-ga"
       },
       "status": 301
     },
@@ -614,14 +614,14 @@
     {
       "src": "^/service-areas/cobb-county/smyrna/industrial-and-warehouse-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-smyrna-ga"
+        "Location": "/deep-cleaning-smyrna-ga"
       },
       "status": 301
     },
     {
       "src": "^/service-areas/cobb-county/smyrna/office-and-building-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-smyrna-ga"
+        "Location": "/deep-cleaning-smyrna-ga"
       },
       "status": 301
     },
@@ -859,7 +859,7 @@
     {
       "src": "^/service-areas/greensboro-nc/commercial-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-greensboro-nc"
+        "Location": "/deep-cleaning-greensboro-nc"
       },
       "status": 301
     },
@@ -873,14 +873,14 @@
     {
       "src": "^/service-areas/greensboro-nc/industrial-and-warehouse-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-greensboro-nc"
+        "Location": "/deep-cleaning-greensboro-nc"
       },
       "status": 301
     },
     {
       "src": "^/service-areas/greensboro-nc/office-and-building-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-greensboro-nc"
+        "Location": "/deep-cleaning-greensboro-nc"
       },
       "status": 301
     },
@@ -894,7 +894,7 @@
     {
       "src": "^/service-areas/greensboro-nc/schools-and-educational-facilities/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-greensboro-nc"
+        "Location": "/deep-cleaning-greensboro-nc"
       },
       "status": 301
     },
@@ -1104,7 +1104,7 @@
     {
       "src": "^/service-areas/raleigh-nc/commercial-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-raleigh-nc"
+        "Location": "/deep-cleaning-raleigh-nc"
       },
       "status": 301
     },
@@ -1118,14 +1118,14 @@
     {
       "src": "^/service-areas/raleigh-nc/industrial-and-warehouse-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-raleigh-nc"
+        "Location": "/deep-cleaning-raleigh-nc"
       },
       "status": 301
     },
     {
       "src": "^/service-areas/raleigh-nc/office-building-cleaning/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-raleigh-nc"
+        "Location": "/deep-cleaning-raleigh-nc"
       },
       "status": 301
     },
@@ -1139,7 +1139,7 @@
     {
       "src": "^/service-areas/raleigh-nc/schools-and-educational-facilities/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/janitorial-raleigh-nc"
+        "Location": "/deep-cleaning-raleigh-nc"
       },
       "status": 301
     },
@@ -2070,7 +2070,7 @@
     {
       "src": "^/service-areas/tampa/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/tampa"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2098,7 +2098,7 @@
     {
       "src": "^/service-areas/orlando/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/orlando"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2490,7 +2490,7 @@
     {
       "src": "^/locations/orlando/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/orlando"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2532,7 +2532,7 @@
     {
       "src": "^/locations/tampa/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/tampa"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2561,6 +2561,538 @@
       "src": "^/service-areas(?:/.*)?$",
       "headers": {
         "Location": "/locations"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions/janitorial/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-alpharetta-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-alpharetta-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-atlanta-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-atlanta-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-birmingham-al/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-birmingham-al"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-brookhaven-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-brookhaven-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-buford-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-buford-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-charleston-sc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-charleston-sc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-charlotte-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-charlotte-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-chattanooga-tn/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-chattanooga-tn"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-columbia-sc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-columbia-sc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-decatur-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-decatur-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-duluth-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-duluth-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-durham-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-durham-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-greensboro-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-greensboro-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-greenville-sc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-greenville-sc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-huntsville-al/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-huntsville-al"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-jacksonville-fl/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-jacksonville-fl"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-kennesaw-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-kennesaw-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-knoxville-tn/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-knoxville-tn"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-lawrenceville-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-lawrenceville-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-marietta-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-marietta-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-memphis-tn/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-memphis-tn"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-montgomery-al/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-montgomery-al"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-nashville-tn/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-nashville-tn"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-norcross-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-norcross-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-orlando-fl/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-orlando-fl"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-raleigh-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-raleigh-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-richmond-va/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-richmond-va"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-roswell-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-roswell-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-sandy-springs-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-sandy-springs-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-smyrna-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-smyrna-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-snellville-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-snellville-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-tampa-fl/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-tampa-fl"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-tucker-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-tucker-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-virginia-beach-va/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-virginia-beach-va"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/janitorial-winston-salem-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-winston-salem-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions/pressure-washing/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-alpharetta-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-alpharetta-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-atlanta-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-atlanta-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-birmingham-al/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-birmingham-al"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-brookhaven-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-brookhaven-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-buford-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-buford-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-charleston-sc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-charleston-sc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-charlotte-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-charlotte-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-chattanooga-tn/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-chattanooga-tn"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-columbia-sc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-columbia-sc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-decatur-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-decatur-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-duluth-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-duluth-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-durham-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-durham-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-greensboro-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-greensboro-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-greenville-sc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-greenville-sc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-huntsville-al/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-huntsville-al"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-jacksonville-fl/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-jacksonville-fl"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-kennesaw-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-kennesaw-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-knoxville-tn/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-knoxville-tn"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-lawrenceville-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-lawrenceville-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-marietta-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-marietta-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-memphis-tn/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-memphis-tn"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-montgomery-al/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-montgomery-al"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-nashville-tn/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-nashville-tn"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-norcross-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-norcross-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-orlando-fl/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-orlando-fl"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-raleigh-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-raleigh-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-richmond-va/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-richmond-va"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-roswell-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-roswell-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-sandy-springs-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-sandy-springs-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-smyrna-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-smyrna-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-snellville-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-snellville-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-tampa-fl/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-tampa-fl"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-tucker-ga/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-tucker-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-virginia-beach-va/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-virginia-beach-va"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pressure-washing-winston-salem-nc/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/deep-cleaning-winston-salem-nc"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/tampa/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/orlando/?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2869,12 +3401,12 @@
     },
     {
       "source": "/service-areas/charlotte-nc/commercial-cleaning",
-      "destination": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/charlotte-nc/commercial-cleaning/",
-      "destination": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
       "permanent": true
     },
     {
@@ -2889,22 +3421,22 @@
     },
     {
       "source": "/service-areas/charlotte-nc/industrial-and-warehouse-cleaning",
-      "destination": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/charlotte-nc/industrial-and-warehouse-cleaning/",
-      "destination": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/charlotte-nc/office-and-building-cleaning",
-      "destination": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/charlotte-nc/office-and-building-cleaning/",
-      "destination": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
       "permanent": true
     },
     {
@@ -2919,12 +3451,12 @@
     },
     {
       "source": "/service-areas/charlotte-nc/schools-and-educational-facilities",
-      "destination": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/charlotte-nc/schools-and-educational-facilities/",
-      "destination": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
       "permanent": true
     },
     {
@@ -3139,12 +3671,12 @@
     },
     {
       "source": "/service-areas/cobb-county/kennesaw/commercial-cleaning",
-      "destination": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/kennesaw/commercial-cleaning/",
-      "destination": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
       "permanent": true
     },
     {
@@ -3159,22 +3691,22 @@
     },
     {
       "source": "/service-areas/cobb-county/kennesaw/industrial-warehouse-cleaning",
-      "destination": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/kennesaw/industrial-warehouse-cleaning/",
-      "destination": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/kennesaw/office-and-building-cleaning",
-      "destination": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/kennesaw/office-and-building-cleaning/",
-      "destination": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
       "permanent": true
     },
     {
@@ -3189,12 +3721,12 @@
     },
     {
       "source": "/service-areas/cobb-county/kennesaw/schools-and-educational-facilities-cleaning",
-      "destination": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/kennesaw/schools-and-educational-facilities-cleaning/",
-      "destination": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
       "permanent": true
     },
     {
@@ -3279,12 +3811,12 @@
     },
     {
       "source": "/service-areas/cobb-county/marietta/commercial-cleaning",
-      "destination": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/marietta/commercial-cleaning/",
-      "destination": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
       "permanent": true
     },
     {
@@ -3299,22 +3831,22 @@
     },
     {
       "source": "/service-areas/cobb-county/marietta/industrial-and-warehouse-cleaning",
-      "destination": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/marietta/industrial-and-warehouse-cleaning/",
-      "destination": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/marietta/office-and-building-cleaning",
-      "destination": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/marietta/office-and-building-cleaning/",
-      "destination": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
       "permanent": true
     },
     {
@@ -3329,12 +3861,12 @@
     },
     {
       "source": "/service-areas/cobb-county/marietta/schools-and-educational-facilities",
-      "destination": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/marietta/schools-and-educational-facilities/",
-      "destination": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
       "permanent": true
     },
     {
@@ -3439,12 +3971,12 @@
     },
     {
       "source": "/service-areas/cobb-county/smyrna/commercial-cleaning",
-      "destination": "/janitorial-smyrna-ga",
+      "destination": "/deep-cleaning-smyrna-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/smyrna/commercial-cleaning/",
-      "destination": "/janitorial-smyrna-ga",
+      "destination": "/deep-cleaning-smyrna-ga",
       "permanent": true
     },
     {
@@ -3459,22 +3991,22 @@
     },
     {
       "source": "/service-areas/cobb-county/smyrna/industrial-and-warehouse-cleaning",
-      "destination": "/janitorial-smyrna-ga",
+      "destination": "/deep-cleaning-smyrna-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/smyrna/industrial-and-warehouse-cleaning/",
-      "destination": "/janitorial-smyrna-ga",
+      "destination": "/deep-cleaning-smyrna-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/smyrna/office-and-building-cleaning",
-      "destination": "/janitorial-smyrna-ga",
+      "destination": "/deep-cleaning-smyrna-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/smyrna/office-and-building-cleaning/",
-      "destination": "/janitorial-smyrna-ga",
+      "destination": "/deep-cleaning-smyrna-ga",
       "permanent": true
     },
     {
@@ -3809,12 +4341,12 @@
     },
     {
       "source": "/service-areas/greensboro-nc/commercial-cleaning",
-      "destination": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/greensboro-nc/commercial-cleaning/",
-      "destination": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
       "permanent": true
     },
     {
@@ -3829,22 +4361,22 @@
     },
     {
       "source": "/service-areas/greensboro-nc/industrial-and-warehouse-cleaning",
-      "destination": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/greensboro-nc/industrial-and-warehouse-cleaning/",
-      "destination": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/greensboro-nc/office-and-building-cleaning",
-      "destination": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/greensboro-nc/office-and-building-cleaning/",
-      "destination": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
       "permanent": true
     },
     {
@@ -3859,12 +4391,12 @@
     },
     {
       "source": "/service-areas/greensboro-nc/schools-and-educational-facilities",
-      "destination": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/greensboro-nc/schools-and-educational-facilities/",
-      "destination": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
       "permanent": true
     },
     {
@@ -4159,12 +4691,12 @@
     },
     {
       "source": "/service-areas/raleigh-nc/commercial-cleaning",
-      "destination": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/raleigh-nc/commercial-cleaning/",
-      "destination": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
       "permanent": true
     },
     {
@@ -4179,22 +4711,22 @@
     },
     {
       "source": "/service-areas/raleigh-nc/industrial-and-warehouse-cleaning",
-      "destination": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/raleigh-nc/industrial-and-warehouse-cleaning/",
-      "destination": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/raleigh-nc/office-building-cleaning",
-      "destination": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/raleigh-nc/office-building-cleaning/",
-      "destination": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
       "permanent": true
     },
     {
@@ -4209,12 +4741,12 @@
     },
     {
       "source": "/service-areas/raleigh-nc/schools-and-educational-facilities",
-      "destination": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
       "permanent": true
     },
     {
       "source": "/service-areas/raleigh-nc/schools-and-educational-facilities/",
-      "destination": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
       "permanent": true
     },
     {
@@ -5539,12 +6071,12 @@
     },
     {
       "source": "/service-areas/tampa",
-      "destination": "/tampa",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/tampa/",
-      "destination": "/tampa",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5579,12 +6111,12 @@
     },
     {
       "source": "/service-areas/orlando",
-      "destination": "/orlando",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/orlando/",
-      "destination": "/orlando",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -6139,12 +6671,12 @@
     },
     {
       "source": "/locations/orlando",
-      "destination": "/orlando",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/locations/orlando/",
-      "destination": "/orlando",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -6199,12 +6731,12 @@
     },
     {
       "source": "/locations/tampa",
-      "destination": "/tampa",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/locations/tampa/",
-      "destination": "/tampa",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -6250,6 +6782,766 @@
     {
       "source": "/service-areas/:path*",
       "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial",
+      "destination": "/solutions/deep-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial/",
+      "destination": "/solutions/deep-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/janitorial",
+      "destination": "/solutions/deep-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/janitorial/",
+      "destination": "/solutions/deep-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-alpharetta-ga",
+      "destination": "/deep-cleaning-alpharetta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-alpharetta-ga/",
+      "destination": "/deep-cleaning-alpharetta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-atlanta-ga",
+      "destination": "/deep-cleaning-atlanta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-atlanta-ga/",
+      "destination": "/deep-cleaning-atlanta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-birmingham-al",
+      "destination": "/deep-cleaning-birmingham-al",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-birmingham-al/",
+      "destination": "/deep-cleaning-birmingham-al",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-brookhaven-ga",
+      "destination": "/deep-cleaning-brookhaven-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-brookhaven-ga/",
+      "destination": "/deep-cleaning-brookhaven-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-buford-ga",
+      "destination": "/deep-cleaning-buford-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-buford-ga/",
+      "destination": "/deep-cleaning-buford-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-charleston-sc",
+      "destination": "/deep-cleaning-charleston-sc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-charleston-sc/",
+      "destination": "/deep-cleaning-charleston-sc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-charlotte-nc/",
+      "destination": "/deep-cleaning-charlotte-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-chattanooga-tn",
+      "destination": "/deep-cleaning-chattanooga-tn",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-chattanooga-tn/",
+      "destination": "/deep-cleaning-chattanooga-tn",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-columbia-sc",
+      "destination": "/deep-cleaning-columbia-sc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-columbia-sc/",
+      "destination": "/deep-cleaning-columbia-sc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-decatur-ga",
+      "destination": "/deep-cleaning-decatur-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-decatur-ga/",
+      "destination": "/deep-cleaning-decatur-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-duluth-ga",
+      "destination": "/deep-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-duluth-ga/",
+      "destination": "/deep-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-durham-nc",
+      "destination": "/deep-cleaning-durham-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-durham-nc/",
+      "destination": "/deep-cleaning-durham-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-greensboro-nc/",
+      "destination": "/deep-cleaning-greensboro-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-greenville-sc",
+      "destination": "/deep-cleaning-greenville-sc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-greenville-sc/",
+      "destination": "/deep-cleaning-greenville-sc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-huntsville-al",
+      "destination": "/deep-cleaning-huntsville-al",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-huntsville-al/",
+      "destination": "/deep-cleaning-huntsville-al",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-jacksonville-fl",
+      "destination": "/deep-cleaning-jacksonville-fl",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-jacksonville-fl/",
+      "destination": "/deep-cleaning-jacksonville-fl",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-kennesaw-ga/",
+      "destination": "/deep-cleaning-kennesaw-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-knoxville-tn",
+      "destination": "/deep-cleaning-knoxville-tn",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-knoxville-tn/",
+      "destination": "/deep-cleaning-knoxville-tn",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-lawrenceville-ga",
+      "destination": "/deep-cleaning-lawrenceville-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-lawrenceville-ga/",
+      "destination": "/deep-cleaning-lawrenceville-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-marietta-ga/",
+      "destination": "/deep-cleaning-marietta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-memphis-tn",
+      "destination": "/deep-cleaning-memphis-tn",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-memphis-tn/",
+      "destination": "/deep-cleaning-memphis-tn",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-montgomery-al",
+      "destination": "/deep-cleaning-montgomery-al",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-montgomery-al/",
+      "destination": "/deep-cleaning-montgomery-al",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-nashville-tn",
+      "destination": "/deep-cleaning-nashville-tn",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-nashville-tn/",
+      "destination": "/deep-cleaning-nashville-tn",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-norcross-ga",
+      "destination": "/deep-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-norcross-ga/",
+      "destination": "/deep-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-orlando-fl",
+      "destination": "/deep-cleaning-orlando-fl",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-orlando-fl/",
+      "destination": "/deep-cleaning-orlando-fl",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-raleigh-nc/",
+      "destination": "/deep-cleaning-raleigh-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-richmond-va",
+      "destination": "/deep-cleaning-richmond-va",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-richmond-va/",
+      "destination": "/deep-cleaning-richmond-va",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-roswell-ga",
+      "destination": "/deep-cleaning-roswell-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-roswell-ga/",
+      "destination": "/deep-cleaning-roswell-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-sandy-springs-ga",
+      "destination": "/deep-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-sandy-springs-ga/",
+      "destination": "/deep-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-smyrna-ga",
+      "destination": "/deep-cleaning-smyrna-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-smyrna-ga/",
+      "destination": "/deep-cleaning-smyrna-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-snellville-ga",
+      "destination": "/deep-cleaning-snellville-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-snellville-ga/",
+      "destination": "/deep-cleaning-snellville-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-tampa-fl",
+      "destination": "/deep-cleaning-tampa-fl",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-tampa-fl/",
+      "destination": "/deep-cleaning-tampa-fl",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-tucker-ga",
+      "destination": "/deep-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-tucker-ga/",
+      "destination": "/deep-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-virginia-beach-va",
+      "destination": "/deep-cleaning-virginia-beach-va",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-virginia-beach-va/",
+      "destination": "/deep-cleaning-virginia-beach-va",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-winston-salem-nc",
+      "destination": "/deep-cleaning-winston-salem-nc",
+      "permanent": true
+    },
+    {
+      "source": "/janitorial-winston-salem-nc/",
+      "destination": "/deep-cleaning-winston-salem-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing",
+      "destination": "/solutions/deep-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing/",
+      "destination": "/solutions/deep-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/pressure-washing",
+      "destination": "/solutions/deep-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/pressure-washing/",
+      "destination": "/solutions/deep-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-alpharetta-ga",
+      "destination": "/deep-cleaning-alpharetta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-alpharetta-ga/",
+      "destination": "/deep-cleaning-alpharetta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-atlanta-ga",
+      "destination": "/deep-cleaning-atlanta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-atlanta-ga/",
+      "destination": "/deep-cleaning-atlanta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-birmingham-al",
+      "destination": "/deep-cleaning-birmingham-al",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-birmingham-al/",
+      "destination": "/deep-cleaning-birmingham-al",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-brookhaven-ga",
+      "destination": "/deep-cleaning-brookhaven-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-brookhaven-ga/",
+      "destination": "/deep-cleaning-brookhaven-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-buford-ga",
+      "destination": "/deep-cleaning-buford-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-buford-ga/",
+      "destination": "/deep-cleaning-buford-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-charleston-sc",
+      "destination": "/deep-cleaning-charleston-sc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-charleston-sc/",
+      "destination": "/deep-cleaning-charleston-sc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-charlotte-nc",
+      "destination": "/deep-cleaning-charlotte-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-charlotte-nc/",
+      "destination": "/deep-cleaning-charlotte-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-chattanooga-tn",
+      "destination": "/deep-cleaning-chattanooga-tn",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-chattanooga-tn/",
+      "destination": "/deep-cleaning-chattanooga-tn",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-columbia-sc",
+      "destination": "/deep-cleaning-columbia-sc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-columbia-sc/",
+      "destination": "/deep-cleaning-columbia-sc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-decatur-ga",
+      "destination": "/deep-cleaning-decatur-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-decatur-ga/",
+      "destination": "/deep-cleaning-decatur-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-duluth-ga",
+      "destination": "/deep-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-duluth-ga/",
+      "destination": "/deep-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-durham-nc",
+      "destination": "/deep-cleaning-durham-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-durham-nc/",
+      "destination": "/deep-cleaning-durham-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-greensboro-nc",
+      "destination": "/deep-cleaning-greensboro-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-greensboro-nc/",
+      "destination": "/deep-cleaning-greensboro-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-greenville-sc",
+      "destination": "/deep-cleaning-greenville-sc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-greenville-sc/",
+      "destination": "/deep-cleaning-greenville-sc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-huntsville-al",
+      "destination": "/deep-cleaning-huntsville-al",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-huntsville-al/",
+      "destination": "/deep-cleaning-huntsville-al",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-jacksonville-fl",
+      "destination": "/deep-cleaning-jacksonville-fl",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-jacksonville-fl/",
+      "destination": "/deep-cleaning-jacksonville-fl",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-kennesaw-ga",
+      "destination": "/deep-cleaning-kennesaw-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-kennesaw-ga/",
+      "destination": "/deep-cleaning-kennesaw-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-knoxville-tn",
+      "destination": "/deep-cleaning-knoxville-tn",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-knoxville-tn/",
+      "destination": "/deep-cleaning-knoxville-tn",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-lawrenceville-ga",
+      "destination": "/deep-cleaning-lawrenceville-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-lawrenceville-ga/",
+      "destination": "/deep-cleaning-lawrenceville-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-marietta-ga",
+      "destination": "/deep-cleaning-marietta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-marietta-ga/",
+      "destination": "/deep-cleaning-marietta-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-memphis-tn",
+      "destination": "/deep-cleaning-memphis-tn",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-memphis-tn/",
+      "destination": "/deep-cleaning-memphis-tn",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-montgomery-al",
+      "destination": "/deep-cleaning-montgomery-al",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-montgomery-al/",
+      "destination": "/deep-cleaning-montgomery-al",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-nashville-tn",
+      "destination": "/deep-cleaning-nashville-tn",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-nashville-tn/",
+      "destination": "/deep-cleaning-nashville-tn",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-norcross-ga",
+      "destination": "/deep-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-norcross-ga/",
+      "destination": "/deep-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-orlando-fl",
+      "destination": "/deep-cleaning-orlando-fl",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-orlando-fl/",
+      "destination": "/deep-cleaning-orlando-fl",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-raleigh-nc",
+      "destination": "/deep-cleaning-raleigh-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-raleigh-nc/",
+      "destination": "/deep-cleaning-raleigh-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-richmond-va",
+      "destination": "/deep-cleaning-richmond-va",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-richmond-va/",
+      "destination": "/deep-cleaning-richmond-va",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-roswell-ga",
+      "destination": "/deep-cleaning-roswell-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-roswell-ga/",
+      "destination": "/deep-cleaning-roswell-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-sandy-springs-ga",
+      "destination": "/deep-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-sandy-springs-ga/",
+      "destination": "/deep-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-smyrna-ga",
+      "destination": "/deep-cleaning-smyrna-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-smyrna-ga/",
+      "destination": "/deep-cleaning-smyrna-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-snellville-ga",
+      "destination": "/deep-cleaning-snellville-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-snellville-ga/",
+      "destination": "/deep-cleaning-snellville-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-tampa-fl",
+      "destination": "/deep-cleaning-tampa-fl",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-tampa-fl/",
+      "destination": "/deep-cleaning-tampa-fl",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-tucker-ga",
+      "destination": "/deep-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-tucker-ga/",
+      "destination": "/deep-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-virginia-beach-va",
+      "destination": "/deep-cleaning-virginia-beach-va",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-virginia-beach-va/",
+      "destination": "/deep-cleaning-virginia-beach-va",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-winston-salem-nc",
+      "destination": "/deep-cleaning-winston-salem-nc",
+      "permanent": true
+    },
+    {
+      "source": "/pressure-washing-winston-salem-nc/",
+      "destination": "/deep-cleaning-winston-salem-nc",
+      "permanent": true
+    },
+    {
+      "source": "/tampa",
+      "destination": "/solutions/hood-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/tampa/",
+      "destination": "/solutions/hood-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/orlando",
+      "destination": "/solutions/hood-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/orlando/",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     }
   ]
