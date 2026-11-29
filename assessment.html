@@ -42,6 +42,7 @@ main{flex:1;padding:26px 0 40px}
 .eyebrow{font-weight:700;font-size:11px;letter-spacing:3px;color:var(--cyan);text-transform:uppercase}
 h1{font-weight:800;font-size:clamp(27px,7.1vw,39px);letter-spacing:-1.6px;line-height:1.08;color:#fff;margin:14px 0 12px}
 .sub{font-size:16px;color:var(--dim);margin-bottom:24px}
+.skip{margin:-8px 0 22px;font-size:14px}.skip a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
 .prog{display:flex;gap:6px;margin-bottom:20px}
 .prog i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.12);transition:background .25s}
 .prog i.on{background:var(--cyan)}
@@ -140,6 +141,7 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
     <h1>When the inspector asks, can you produce the records?</h1>
     <p class="sub">Four questions. Fifteen seconds. You will know where your compliance record stands before you give us your name.</p>
     <div class="proofline" id="proofline"></div>
+    <p class="skip"><a href="#formbox" id="skipQuiz">Short on time? Skip the questions and go straight to the request form.</a></p>
   </div>
 
   <div class="prog" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
@@ -156,8 +158,6 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
       <label class="opt multi"><input type="checkbox" name="sys" value="fire-suppression" data-l="Fire suppression"><span>Fire suppression <em>NFPA 17A</em></span></label>
       <label class="opt multi"><input type="checkbox" name="sys" value="drain-jetting" data-l="Floor &amp; kitchen drains"><span>Floor &amp; kitchen drains</span></label>
       <label class="opt multi"><input type="checkbox" name="sys" value="deep-cleaning" data-l="Deep cleaning"><span>Deep cleaning <em>dining &amp; BOH</em></span></label>
-      <label class="opt multi"><input type="checkbox" name="sys" value="janitorial" data-l="Janitorial program"><span>Janitorial program <em>recurring</em></span></label>
-      <label class="opt multi"><input type="checkbox" name="sys" value="pressure-washing" data-l="Pressure washing"><span>Pressure washing <em>pad, dock, drive-thru</em></span></label>
       </fieldset>
       <div class="rowbtns"><button type="button" class="next" id="next0" disabled>Continue →</button></div>
     </div>
@@ -358,6 +358,21 @@ function finish(){
   mountForm();
 }
 
+/* ---------- skip the quiz: show the request form right away ---------- */
+var skipLink=document.getElementById("skipQuiz");
+if(skipLink){skipLink.addEventListener("click",function(e){
+  e.preventDefault();
+  SCORE="";BAND=null;
+  ["band","scope","ent"].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display="none";});
+  document.getElementById("quiz").style.display="none";
+  document.querySelector(".prog").style.display="none";
+  document.getElementById("intro").style.display="none";
+  document.getElementById("result").classList.add("live");
+  document.getElementById("result").scrollIntoView({block:"start",behavior:"smooth"});
+  track("assessment_skip_quiz",{});
+  mountForm();
+});}
+
 /* ---------- GHL form, prefilled, loaded only after the result ---------- */
 function mountForm(){
   var s=store(), ft=s.first_touch||{};
@@ -369,7 +384,7 @@ function mountForm(){
     assessment_band: BAND?BAND.tag:"",
     assessment_last_serviced: a.q2,
     assessment_records_ready: a.q3,
-    lead_segment: (locationCount==="1"||locationCount==="2–5")?"single_location":(locationCount==="100+"?"enterprise":"multi_location"),
+    lead_segment: !locationCount?"":(locationCount==="1"||locationCount==="2–5")?"single_location":(locationCount==="100+"?"enterprise":"multi_location"),
     /* attribution */
     page_id: CFG.PAGE_ID, page_type:"tool",
     page_url: location.origin+location.pathname,
