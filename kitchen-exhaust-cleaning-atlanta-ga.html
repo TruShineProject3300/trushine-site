@@ -13,11 +13,11 @@
 <title>Kitchen Exhaust Cleaning Atlanta, GA | TruShine Co</title>
 <meta name="description" content="Kitchen exhaust cleaning in Atlanta, GA covers the duct and rooftop fan, not only the canopy. Written notes for the fire inspector. (678) 751-8871.">
 <meta name="robots" content="index, follow">
-<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="canonical" href="https://trushineservice.com/hood-cleaning-atlanta-ga">
 <meta property="og:title" content="Kitchen Exhaust Cleaning Atlanta, GA | TruShine Co">
 <meta property="og:description" content="Kitchen exhaust cleaning in Atlanta, GA covers the duct and rooftop fan, not only the canopy. Written notes for the fire inspector. (678) 751-8871.">
@@ -214,7 +214,7 @@ img{max-width:100%;height:auto;display:block;}
 .trust-i{font-size:12px;font-weight:700;color:var(--ts-muted);letter-spacing:1px;text-transform:uppercase;white-space:nowrap;}
 .prose p{font-size:16px;line-height:1.75;color:var(--ts-muted);margin:0 0 16px;max-width:74ch;}
 .prose h3{font-size:20px;font-weight:700;color:var(--ts-white);margin:22px 0 8px;}
-.prose ul.prose ol{margin:0 0 16px 20px;max-width:74ch;color:var(--ts-muted);}
+.prose ul,.prose ol{margin:0 0 16px 20px;max-width:74ch;color:var(--ts-muted);}
 .prose li{margin:8px 0;line-height:1.65;font-size:16px;}
 .note{background:var(--ts-surface);border:1px solid var(--ts-border);border-left:3px solid var(--ts-cyan);border-radius:12px;padding:22px 24px;margin:8px 0 16px;max-width:74ch;}
 .note p{margin:0;}
@@ -255,25 +255,25 @@ img{max-width:100%;height:auto;display:block;}
 .mob-call-fm{background:transparent;color:#40C8E0;border:1.5px solid #40C8E0}
 .mob-call svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:1024px){
-  .hero-inner.bcta-inner{grid-template-columns:1fr;gap:32px;}
+  .hero-inner,.bcta-inner{grid-template-columns:1fr;gap:32px;}
   .hero h1{font-size:36px;}
-  .scope-grid.link-grid{grid-template-columns:1fr 1fr;}
+  .scope-grid,.link-grid{grid-template-columns:1fr 1fr;}
   .foot-grid{grid-template-columns:1fr 1fr 1fr;}
-  .nav.sec.hero.bottom-cta.foot.trust{padding-left:20px;padding-right:20px;}
+  .nav,.sec,.hero,.bottom-cta,.foot,.trust{padding-left:20px;padding-right:20px;}
 }
 @media(max-width:640px){
-  .nav-links.logo-tag.logo-div{display:none;}
+  .nav-links,.logo-tag,.logo-div{display:none;}
   .nav{padding:0 16px;height:60px;}
-  .logo-tru.logo-shine{font-size:20px;}
+  .logo-tru,.logo-shine{font-size:20px;}
   .hero{padding:96px 16px 40px;}
   .hero h1{font-size:30px;letter-spacing:-1px;}
   .hero-desc{font-size:15px;}
   .hero-ctas{flex-direction:column;}
-  .btn.btn-p.btn-g{width:100%;justify-content:center;}
+  .btn,.btn-p,.btn-g{width:100%;justify-content:center;}
   .hero-photo img{height:220px;}
-  .sec.bottom-cta{padding:48px 16px;}
+  .sec,.bottom-cta{padding:48px 16px;}
   .st{font-size:28px;}
-  .scope-grid.area-grid.link-grid.foot-grid{grid-template-columns:1fr;}
+  .scope-grid,.area-grid,.link-grid,.foot-grid{grid-template-columns:1fr;}
   .trust-l{display:none;}
   .foot{padding:40px 16px 100px;}
   .foot-btm{flex-direction:column;text-align:center;}
@@ -281,6 +281,11 @@ img{max-width:100%;height:auto;display:block;}
   body{padding-bottom:74px;}
 }
 
+
+@media(max-width:768px){
+.hero-inner{grid-template-columns:1fr !important;gap:32px !important}
+.sec .mx > div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important;gap:32px !important}
+}
 </style>
 <script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_85bc249a52b54fd581e8eb7e24015121"></script>
 <script src="/js/ts-tracking.js" defer></script>
