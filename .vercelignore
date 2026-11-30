@@ -1,0 +1,18 @@
+# Keep Vercel deployments small: exclude archives and non-site files.
+# Nothing below is referenced by any page, script, vercel.json, sitemap.xml or robots.txt.
+# Never add vercel.json, api/, images/, js/, robots.txt, sitemap.xml or *.html here.
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+*.tar
+*.rar
+*.7z
+
+# Notes, tooling and data dumps (not served by the site)
+*.md
+*.py
+*.csv
+/docs/
+/scripts/
