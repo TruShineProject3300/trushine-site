@@ -18,11 +18,11 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://trushineservice.com/our-work">
 <meta property="og:image" content="https://trushineservice.com/images/og-image.png">
-<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -46,14 +46,14 @@ img{max-width:100%;height:auto;display:block}
 .lo-tg{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--m);align-self:center}
 .nv-l{display:flex;align-items:center;gap:32px}
 .nv-l a{color:var(--m);text-decoration:none;font-size:13px;font-weight:500;transition:color .3s}
-.nv-l a:hover.nv-l a[aria-current="page"]{color:var(--c)}
+.nv-l a:hover,.nv-l a[aria-current="page"]{color:var(--c)}
 .nv-r{display:flex;align-items:center;gap:16px}
 .nv-btn{background:var(--c);color:var(--d);padding:10px 22px;border-radius:6px;font-weight:700;font-size:13px;text-decoration:none;transition:all .3s}
 .nv-btn:hover{background:var(--w)}
 .nav-dd{position:relative}
 .nav-dd>a{cursor:pointer}
 .dd-menu{display:none;position:absolute;top:100%;left:-20px;background:rgba(6,14,31,.97);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(64,200,224,.12);border-radius:12px;padding:12px 0;min-width:280px;z-index:200;box-shadow:0 20px 60px rgba(0,0,0,.5);margin-top:8px}
-.nav-dd:hover .dd-menu.nav-dd:focus-within .dd-menu{display:block}
+.nav-dd:hover .dd-menu,.nav-dd:focus-within .dd-menu{display:block}
 .dd-menu a{display:flex;align-items:center;gap:12px;padding:10px 20px;color:rgba(255,255,255,.7);text-decoration:none;font-size:13px;font-weight:500;transition:all .15s;white-space:nowrap}
 .dd-menu a:hover{background:rgba(64,200,224,.06);color:#40C8E0}
 .dd-menu a .dd-ic{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
@@ -67,7 +67,7 @@ img{max-width:100%;height:auto;display:block}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .filters button{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--b);background:transparent;color:var(--t);font-family:inherit;font-size:14px;font-weight:700;cursor:pointer}
 .filters button:hover{border-color:var(--c);color:var(--c)}
-.filters button.is-on.filters button[aria-pressed="true"]{background:var(--c);color:var(--d);border-color:var(--c)}
+.filters button.is-on,.filters button[aria-pressed="true"]{background:var(--c);color:var(--d);border-color:var(--c)}
 .filters button:focus-visible{outline:2px solid var(--w);outline-offset:3px}
 #filter-status{margin-top:14px;font-size:13px;color:var(--m);min-height:1.2em}
 .gal{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
@@ -104,8 +104,8 @@ img{max-width:100%;height:auto;display:block}
 .form-card p{font-size:14px;color:var(--m);line-height:1.6;margin-bottom:18px}
 .fld{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;font-size:12px;font-weight:700;letter-spacing:.4px;color:var(--m)}
 .fld input.fld select{min-height:48px;padding:12px 14px;border:1px solid var(--b);border-radius:8px;background:rgba(255,255,255,.08);color:var(--w);font-family:inherit;font-size:16px}
-.fld input:focus.fld select:focus{outline:2px solid var(--c);border-color:var(--c)}
-.fld input.fld select.submit{scroll-margin-bottom:96px}
+.fld input:focus,.fld select:focus{outline:2px solid var(--c);border-color:var(--c)}
+.fld input,.fld select,.submit{scroll-margin-bottom:96px}
 .fld select{color:var(--t)}
 .submit{width:100%;min-height:48px;margin-top:6px;border:0;border-radius:8px;background:var(--c);color:var(--d);font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;box-sizing:border-box}
 .submit:hover{background:var(--w)}
@@ -119,27 +119,27 @@ img{max-width:100%;height:auto;display:block}
 .ft-d{font-size:14px;color:var(--dm);line-height:1.7;margin-top:16px;max-width:280px}
 .ft-c h4{font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--dm);margin-bottom:20px}
 .ft-c a{display:block;font-size:13px;color:var(--m);text-decoration:none;padding:5px 0}
-.ft-c a:hover.ft-c a[aria-current="page"]{color:var(--c)}
+.ft-c a:hover,.ft-c a[aria-current="page"]{color:var(--c)}
 .ft-bt{max-width:1440px;margin:48px auto 0;padding-top:24px;border-top:1px solid var(--b);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-.ft-bt p.ft-ad.ft-ad a{font-size:12px;color:var(--dm)}
+.ft-bt p,.ft-ad,.ft-ad a{font-size:12px;color:var(--dm)}
 .ft-ad{font-family:'JetBrains Mono',monospace;font-size:11px}
 .ft-ad a{text-decoration:none}
 .ft-ad a:hover{color:var(--c)}
 .mob-call{display:none}
 .vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:1024px){
-.page.cta.ft.nv{padding-left:20px;padding-right:20px}
-.cta-in.ft-g.gal.ba-panes{grid-template-columns:1fr}
+.page,.cta,.ft,.nv{padding-left:20px;padding-right:20px}
+.cta-in,.ft-g,.gal,.ba-panes{grid-template-columns:1fr}
 .st{font-size:32px}
 }
 @media(max-width:640px){
 .nv-l{display:none}
 .nv{padding:0 16px;height:60px}
-.lo-tg.lo-d{display:none}
-.lo-t.lo-s{font-size:20px}
+.lo-tg,.lo-d{display:none}
+.lo-t,.lo-s{font-size:20px}
 .page{padding:84px 16px 24px}
 .st{font-size:28px}
-.cta.ft{padding-left:16px;padding-right:16px}
+.cta,.ft{padding-left:16px;padding-right:16px}
 .ft-g{grid-template-columns:1fr}
 .ft-bt{flex-direction:column;text-align:center}
 .mob-call{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:99;background:rgba(6,14,31,.95);border-top:1px solid rgba(64,200,224,.15);padding:10px 16px;gap:10px}
