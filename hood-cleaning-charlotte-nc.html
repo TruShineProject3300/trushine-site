@@ -268,6 +268,27 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif;color:var(--white);line-height:1
   .nav-r a:not(.callbtn){display:none}
 }
 .links{display:flex;flex-wrap:wrap;gap:8px 16px;margin:8px 0 0;padding:0;list-style:none}.links a{color:var(--cyan)}
+.rpt{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:28px}
+.rpt-head{padding:22px 24px 16px;border-bottom:1px solid var(--line)}
+.rpt-head h3{font-size:20px;font-weight:700;color:var(--white);margin:0 0 8px}
+.rpt-banner{display:inline-block;background:rgba(245,184,65,.12);color:var(--amber);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:6px 10px;border-radius:6px;margin-bottom:12px}
+.rpt-body{padding:8px 24px 24px}
+.rpt-rows{width:100%;border-collapse:collapse;margin:16px 0}
+.rpt-rows th,.rpt-rows td{text-align:left;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+.rpt-rows th{color:var(--mut);font-weight:600;width:34%;padding-right:12px}
+.rpt-rows td{color:var(--txt)}
+.rpt-redact{background:rgba(243,247,252,.08);color:var(--mut);padding:1px 6px;border-radius:4px}
+.rpt-sub{font-size:16px;font-weight:700;color:var(--white);margin:22px 0 8px}
+.rpt-note{font-size:14px;color:var(--txt);line-height:1.7;margin:10px 0}
+.rpt-areas{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:12px 0 8px}
+.rpt-area{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.rpt-area h4{margin:0 0 8px;font-size:14px;color:var(--white)}
+.rpt-area p{margin:0;font-size:13px;color:var(--mut);line-height:1.55}
+.rpt-photos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:12px 0 8px}
+.rpt-photo{background:var(--deep);border:1px dashed var(--line);border-radius:12px;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--mut);font-size:12px;line-height:1.45}
+.rpt-photo strong{display:block;color:var(--white);font-size:13px;margin-bottom:6px}
+.rpt-cta{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:768px){.rpt-areas,.rpt-photos{grid-template-columns:1fr}.rpt-rows th,.rpt-rows td{display:block;width:auto;padding:4px 0}.rpt-rows th{border-bottom:0;padding-top:10px}}
 </style>
 <script src="https://link.msgsndr.com/js/external-tracking.js" data-tracking-id="tk_85bc249a52b54fd581e8eb7e24015121"></script>
 <script src="/js/ts-tracking.js" defer></script>
@@ -370,6 +391,65 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif;color:var(--white);line-height:1
 <figure class="slot"><img loading="lazy" src="/images/crew-ladder.jpg" alt="Real job photo of a ladder set to a rooftop exhaust fan curb" width="1200" height="800"><figcaption>Roof access on a real job. Whether the fan is cleaned depends on that access.</figcaption></figure>
 <!-- Real photo needed: access panel interior after scraping and degreasing. Do not use a stock or generated image. -->
 <figure class="slot"><div class="ph" role="img" aria-label="Real photo needed: access panel interior after cleaning">Real photo needed</div><figcaption>After: access panel interior. A real photo is needed.</figcaption></figure>
+</div>
+</div>
+</section>
+
+
+<section class="sec alt" id="sample-report">
+<div class="wrap">
+<span class="ey">Sample service report</span>
+<h2>What an NFPA 96 <em>service report</em> includes</h2>
+<div class="prose">
+<p>After a hood cleaning in Charlotte, you get a written NFPA 96 compliant service report. The sample below shows the fields we record. Client names, street addresses, and real job data are redacted.</p>
+</div>
+<div class="rpt">
+<div class="rpt-head">
+<div class="rpt-banner">Redacted sample. No client names or real job data.</div>
+<h3>Kitchen Exhaust Cleaning Service Report</h3>
+<p class="rpt-note" style="margin:0">NFPA 96 compliant record for the exhaust cleaning. This is not a suppression tag. Fire suppression inspection and service are handled by our licensed fire protection partner.</p>
+</div>
+<div class="rpt-body">
+<table class="rpt-rows">
+<tr><th scope="row">Service date</th><td><span class="rpt-redact">[Redacted]</span></td></tr>
+<tr><th scope="row">Job number</th><td><span class="rpt-redact">[Redacted]</span></td></tr>
+<tr><th scope="row">Technician</th><td><span class="rpt-redact">[Name redacted]</span></td></tr>
+<tr><th scope="row">Site</th><td><span class="rpt-redact">[Customer name redacted]</span><br><span class="rpt-redact">[Street address redacted]</span><br>Charlotte, NC</td></tr>
+<tr><th scope="row">Cleaning frequency</th><td>Set from cooking volume, per NFPA 96. The local authority having jurisdiction has the final word.</td></tr>
+</table>
+<div class="rpt-sub">Areas cleaned</div>
+<p class="rpt-note">Each visit records whether these areas were cleaned, and notes anything that could not be reached.</p>
+<div class="rpt-areas">
+<div class="rpt-area"><h4>Hood</h4><p>Canopy and interior. Status and notes are recorded on the report.</p></div>
+<div class="rpt-area"><h4>Filters</h4><p>Removed, cleaned, and put back, or noted if damaged or still mesh.</p></div>
+<div class="rpt-area"><h4>Ducts</h4><p>Opened only where access exists. Unreachable length is marked on the report.</p></div>
+<div class="rpt-area"><h4>Fan</h4><p>Rooftop fan housing and wheel, when the roof can be worked safely.</p></div>
+</div>
+<div class="rpt-sub">Before and after photos</div>
+<p class="rpt-note">The real report includes matching before and after photos of the areas cleaned. Photos from an actual job are not shown in this sample.</p>
+<div class="rpt-photos">
+<div class="rpt-photo"><strong>Hood, before</strong>Photo redacted</div>
+<div class="rpt-photo"><strong>Hood, after</strong>Photo redacted</div>
+<div class="rpt-photo"><strong>Filters, before</strong>Photo redacted</div>
+<div class="rpt-photo"><strong>Filters, after</strong>Photo redacted</div>
+<div class="rpt-photo"><strong>Ducts, before</strong>Photo redacted</div>
+<div class="rpt-photo"><strong>Ducts, after</strong>Photo redacted</div>
+<div class="rpt-photo"><strong>Fan, before</strong>Photo redacted</div>
+<div class="rpt-photo"><strong>Fan, after</strong>Photo redacted</div>
+</div>
+<div class="rpt-sub">Grease depth notes</div>
+<p class="rpt-note">The report notes grease condition for each area before and after cleaning. Figures from a real job are not shown here.</p>
+<div class="rpt-sub">Deficiencies found</div>
+<p class="rpt-note">Any deficiencies are listed in plain language. This sample does not invent findings.</p>
+<div class="rpt-sub">Access panel notes</div>
+<p class="rpt-note">The report records which access panels were opened, sealed again, recommended, or could not be reached.</p>
+<div class="rpt-sub">Compliance sticker</div>
+<p class="rpt-note">A dated compliance sticker is left on the hood. Technician identifiers on the sticker are not shown in this sample.</p>
+<div class="rpt-cta">
+<a href="/assessment" class="btn btn-p">Request a free assessment</a>
+<a href="tel:+17049707290" class="btn btn-o">Call (704) 970-7290</a>
+</div>
+</div>
 </div>
 </div>
 </section>
