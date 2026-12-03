@@ -5,7 +5,9 @@
  *
  * NO PII: never push a name, email, phone number, or message text to
  * dataLayer. utm_* and gclid are stored for GHL hidden-field prefill
- * only. They are not pushed to dataLayer.
+ * only. They are not pushed to dataLayer. Every GHL form iframe also
+ * gets lead_page_path, lead_page_url, lead_page_type and lead_branch
+ * so GHL can record and tag the page a lead came from.
  *
  * Form success (read from the production form app
  * https://stcdn.leadconnectorhq.com/_preview/cuexcqRf.js on 2026-10-28,
@@ -319,36 +321,125 @@
       }
     }
 
+    /*
+     * Lead page attribution for GHL. Every GHL form iframe gets the page it
+     * sits on, so GHL hidden fields can store it and a workflow can tag it.
+     * Query keys (must match the hidden field query keys in GHL):
+     *   lead_page_path, lead_page_url, lead_page_type, lead_branch,
+     *   utm_* and gclid from this visit (when present),
+     *   ft_utm_* / ft_gclid and landing_page from the stored first touch.
+     * No PII. Existing params on the src always win, so pages that build
+     * their own src (for example /assessment) are not overwritten.
+     */
+    function pageType(path) {
+      var p = String(path || "/").replace(/\.html$/, "").replace(/\/+$/, "");
+      var seg;
+      if (p === "" || p === "/index") return "home";
+      p = p.replace(/^\//, "");
+      seg = p.split("/")[0];
+      if (seg === "assessment") return "assessment";
+      if (seg === "blog" || /^blog_/.test(seg)) return "blog";
+      if (seg === "solutions" || seg === "services") return "service";
+      if (seg === "industries") return "industry";
+      if (seg === "locations") return "city";
+      if (/^hood-cleaning-/.test(seg) || /^kitchen-exhaust-cleaning/.test(seg)) return "hood-cleaning";
+      if (/^grease-trap-/.test(seg)) return "grease-trap";
+      if (/^fire-suppression-/.test(seg)) return "fire-suppression";
+      if (/^deep-cleaning-/.test(seg)) return "deep-cleaning";
+      if (/^(uco-management-|used-cooking-oil)/.test(seg)) return "uco";
+      if (/^drain-jetting-/.test(seg)) return "drain-jetting";
+      if (/^(pest-control|janitorial|pressure-washing)/.test(seg)) return "other-service";
+      if (seg.indexOf("-") === -1) return "city";
+      return "other";
+    }
+
+    function pageContext() {
+      var ctx = {};
+      var params;
+      var i;
+      var value;
+      try {
+        ctx.lead_page_path = cleanParam(window.location.pathname || "/");
+        ctx.lead_page_url = cleanParam(window.location.origin + (window.location.pathname || "/"));
+        ctx.lead_page_type = pageType(window.location.pathname);
+        ctx.lead_branch = pageBranch();
+        params = new URLSearchParams(window.location.search);
+        for (i = 0; i < UTM_KEYS.length; i++) {
+          value = cleanParam(params.get(UTM_KEYS[i]) || "");
+          if (value) ctx[UTM_KEYS[i]] = value;
+        }
+      } catch (err) {}
+      return ctx;
+    }
+
+    function formParams(touch) {
+      var out = pageContext();
+      var i;
+      if (touch) {
+        for (i = 0; i < UTM_KEYS.length; i++) {
+          if (touch[UTM_KEYS[i]]) {
+            out["ft_" + UTM_KEYS[i]] = touch[UTM_KEYS[i]];
+            if (!out[UTM_KEYS[i]]) out[UTM_KEYS[i]] = touch[UTM_KEYS[i]];
+          }
+        }
+        if (touch.landing_page) out.landing_page = touch.landing_page;
+      }
+      return out;
+    }
+
+    var FORM_SELECTOR = "iframe[src*='leadconnectorhq.com/widget/form'], iframe[src*='msgsndr.com/widget/form']";
+
+    function decorateFrame(frame, extra) {
+      var src;
+      var url;
+      var k;
+      var changed = false;
+      try {
+        if (!frame || frame.getAttribute("data-ts-attr") === "1") return;
+        src = frame.getAttribute("src");
+        if (!src) return;
+        url = new URL(src, window.location.href);
+        for (k in extra) {
+          if (Object.prototype.hasOwnProperty.call(extra, k) && extra[k] && !url.searchParams.get(k)) {
+            url.searchParams.set(k, String(extra[k]).slice(0, 250));
+            changed = true;
+          }
+        }
+        frame.setAttribute("data-ts-attr", "1");
+        if (changed) frame.setAttribute("src", url.toString());
+      } catch (err) {}
+    }
+
     function decorateForms(touch) {
       var frames;
       var i;
-      var src;
-      var url;
-      var keys;
-      var k;
-      var changed;
-      if (!touch) return;
+      var extra = formParams(touch);
       try {
-        frames = document.querySelectorAll("iframe[src*='leadconnectorhq.com/widget/form'], iframe[src*='msgsndr.com/widget/form']");
+        frames = document.querySelectorAll(FORM_SELECTOR);
       } catch (err) {
         return;
       }
-      keys = UTM_KEYS.concat(["landing_page"]);
-      for (i = 0; i < frames.length; i++) {
-        try {
-          src = frames[i].getAttribute("src");
-          if (!src) continue;
-          url = new URL(src, window.location.href);
-          changed = false;
-          for (k = 0; k < keys.length; k++) {
-            if (touch[keys[k]] && !url.searchParams.get(keys[k])) {
-              url.searchParams.set(keys[k], touch[keys[k]]);
-              changed = true;
+      for (i = 0; i < frames.length; i++) decorateFrame(frames[i], extra);
+      /* Forms mounted later (for example the /assessment result form). */
+      try {
+        if (window.MutationObserver) {
+          new MutationObserver(function (records) {
+            var r;
+            var n;
+            var node;
+            var found;
+            for (r = 0; r < records.length; r++) {
+              for (n = 0; n < records[r].addedNodes.length; n++) {
+                node = records[r].addedNodes[n];
+                if (!node || node.nodeType !== 1) continue;
+                if (node.matches && node.matches(FORM_SELECTOR)) decorateFrame(node, extra);
+                found = node.querySelectorAll ? node.querySelectorAll(FORM_SELECTOR) : [];
+                for (i = 0; i < found.length; i++) decorateFrame(found[i], extra);
+              }
             }
-          }
-          if (changed) frames[i].setAttribute("src", url.toString());
-        } catch (err) {}
-      }
+          }).observe(document.documentElement, { childList: true, subtree: true });
+        }
+      } catch (err) {}
     }
 
     window.addEventListener("message", onMessage);
