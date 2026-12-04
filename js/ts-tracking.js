@@ -7,7 +7,9 @@
  * dataLayer. utm_* and gclid are stored for GHL hidden-field prefill
  * only. They are not pushed to dataLayer. Every GHL form iframe also
  * gets lead_page_path, lead_page_url, lead_page_type and lead_branch
- * so GHL can record and tag the page a lead came from.
+ * so GHL can record and tag the page a lead came from. The same keys are
+ * added to the custom HTML lead POSTs (fetch to the GHL widget form URLs and
+ * the GHL webhook trigger), because those do not use an iframe.
  *
  * Form success (read from the production form app
  * https://stcdn.leadconnectorhq.com/_preview/cuexcqRf.js on 2026-10-28,
@@ -441,6 +443,125 @@
         }
       } catch (err) {}
     }
+
+    /*
+     * Attribution for custom HTML lead POSTs (no iframe, so decorateFrame
+     * never runs). window.tsTrack.attribution() returns the same keys as the
+     * iframe query string, as a plain object: lead_page_path, lead_page_url,
+     * lead_page_type, lead_branch, utm_*, gclid, ft_utm_*, ft_gclid and
+     * landing_page. Only keys that have a value are included. No PII.
+     *
+     * installLeadPostAttribution wraps window.fetch. A POST to a GHL widget
+     * form URL (the three website form ids) or to a GHL webhook trigger gets
+     * those keys added to its body: FormData and URLSearchParams get append,
+     * a JSON string body gets the keys merged in. Keys already in the body
+     * are never overwritten. Anything else, including any error here, passes
+     * through to the original fetch unchanged.
+     */
+    var LEAD_FORM_IDS = ["dPdE5irmCkay76sedBDl", "9WDMt3dYlSyiUfC7k2IN", "pGzNpfTaWFi6ikjEWDRq"];
+
+    function attributionParams() {
+      var out = {};
+      var src;
+      var k;
+      try {
+        src = formParams(readTouch());
+        for (k in src) {
+          if (Object.prototype.hasOwnProperty.call(src, k) && src[k]) {
+            out[k] = String(src[k]).slice(0, 250);
+          }
+        }
+      } catch (err) {}
+      return out;
+    }
+    window.tsTrack.attribution = attributionParams;
+
+    function isLeadPostUrl(input) {
+      var raw;
+      var u;
+      var path;
+      var i;
+      try {
+        if (typeof input === "string") raw = input;
+        else if (typeof URL !== "undefined" && input instanceof URL) raw = input.href;
+        else return false;
+        u = new URL(raw, window.location.href);
+        if (u.protocol !== "https:") return false;
+        path = u.pathname;
+        if (u.hostname === "api.leadconnectorhq.com") {
+          for (i = 0; i < LEAD_FORM_IDS.length; i++) {
+            if (path === "/widget/form/" + LEAD_FORM_IDS[i]) return true;
+          }
+          return false;
+        }
+        if (u.hostname === "services.leadconnectorhq.com") {
+          return /^\/hooks\/[A-Za-z0-9_-]+\/webhook-trigger\/[A-Za-z0-9_-]+\/?$/.test(path);
+        }
+      } catch (err) {}
+      return false;
+    }
+
+    function withAttribution(body) {
+      var attrs = attributionParams();
+      var k;
+      var parsed;
+      var changed = false;
+      if (typeof FormData !== "undefined" && body instanceof FormData) {
+        for (k in attrs) {
+          if (Object.prototype.hasOwnProperty.call(attrs, k) && !body.has(k)) body.append(k, attrs[k]);
+        }
+        return body;
+      }
+      if (typeof URLSearchParams !== "undefined" && body instanceof URLSearchParams) {
+        for (k in attrs) {
+          if (Object.prototype.hasOwnProperty.call(attrs, k) && !body.has(k)) body.append(k, attrs[k]);
+        }
+        return body;
+      }
+      if (typeof body === "string" && body.replace(/^\s+/, "").charAt(0) === "{") {
+        parsed = JSON.parse(body);
+        if (!parsed || typeof parsed !== "object" || Object.prototype.toString.call(parsed) === "[object Array]") return body;
+        for (k in attrs) {
+          if (Object.prototype.hasOwnProperty.call(attrs, k) && !Object.prototype.hasOwnProperty.call(parsed, k)) {
+            parsed[k] = attrs[k];
+            changed = true;
+          }
+        }
+        return changed ? JSON.stringify(parsed) : body;
+      }
+      return body;
+    }
+
+    function installLeadPostAttribution() {
+      var original = window.fetch;
+      var wrapped;
+      if (typeof original !== "function" || original.tsAttrWrapped) return;
+      wrapped = function (input, init) {
+        var args = arguments;
+        var next;
+        var copy;
+        var k;
+        try {
+          if (init && init.body != null && String(init.method || "").toUpperCase() === "POST" && isLeadPostUrl(input)) {
+            next = withAttribution(init.body);
+            if (next !== init.body) {
+              copy = {};
+              for (k in init) {
+                if (Object.prototype.hasOwnProperty.call(init, k)) copy[k] = init[k];
+              }
+              copy.body = next;
+              args = [input, copy];
+            }
+          }
+        } catch (err) {
+          args = arguments;
+        }
+        return original.apply(window, args);
+      };
+      wrapped.tsAttrWrapped = true;
+      window.fetch = wrapped;
+    }
+    installLeadPostAttribution();
 
     window.addEventListener("message", onMessage);
     document.addEventListener("click", onClick, true);

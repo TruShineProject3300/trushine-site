@@ -54,3 +54,29 @@ No PII is added. Nothing changes until GHL hidden fields with matching query key
    attribution URL in a Smart List.
 5. Test: submit one internal test lead on a city page and one chat lead, confirm fields
    and tags, then delete or tag the test contacts `internal-test`.
+
+## Custom HTML lead POSTs (second change)
+
+Some pages submit leads with their own JavaScript instead of the GHL iframe: the
+homepage and location scorecard, the two step quote forms, the UCO calculator, the
+industry webhook forms, and a few chat fragments. These never get the iframe query
+string, so `js/ts-tracking.js` now also adds the same keys to the body of those POSTs.
+
+- `window.tsTrack.attribution()` returns the attribution keys as a plain object. Only keys
+  with a value are included: lead_page_path, lead_page_url, lead_page_type, lead_branch,
+  utm_source, utm_medium, utm_campaign, utm_term, utm_content, gclid, ft_utm_source,
+  ft_utm_medium, ft_utm_campaign, ft_utm_term, ft_utm_content, ft_gclid, landing_page.
+- A small wrapper around `window.fetch` adds them to POSTs to
+  `https://api.leadconnectorhq.com/widget/form/<id>` for the three website form ids and to
+  `https://services.leadconnectorhq.com/hooks/<id>/webhook-trigger/<id>`.
+  FormData and URLSearchParams bodies get the keys appended. A JSON body gets them merged in.
+  Keys already in the body are never overwritten. Any other request, and any error in the
+  wrapper, goes to the original fetch unchanged. No handler on any page was edited.
+- Not covered: the chat proxy `/api/ghl-lead` (server side contact create, a separate
+  change in `api/ghl-lead.js`) and `shine-widget.html`, which does not load this script.
+
+How GHL reads these keys is not confirmed. A real GHL form submission stores custom
+fields under the custom field id, not the unique key, and hidden fields prefill from the
+query key. Direct POSTs to the widget URL and the webhook trigger may ignore unknown keys.
+Check with one internal test lead per path after the custom fields exist. Webhook posts
+also need the workflow's Create or Update Contact action to map each key to its field.
