@@ -5,7 +5,9 @@
  *
  * NO PII: never push a name, email, phone number, or message text to
  * dataLayer. utm_* and gclid are stored for GHL hidden-field prefill
- * only. They are not pushed to dataLayer. Every GHL form iframe also
+ * only. They are not pushed to dataLayer. The custom HTML lead forms send
+ * their fields to this site's own /api/ghl-lead (see the lead submit block
+ * near the end of this file), never to dataLayer. Every GHL form iframe also
  * gets lead_page_path, lead_page_url, lead_page_type and lead_branch
  * so GHL can record and tag the page a lead came from.
  *
@@ -441,6 +443,416 @@
         }
       } catch (err) {}
     }
+
+    /*
+     * Lead submit for the custom HTML forms.
+     *
+     * The old inline handlers (scSubmit, submitForm, ucoSubmit) posted to GHL
+     * with mode no-cors or to a webhook URL that does not exist, ignored the
+     * result, and always showed the success screen. No contact was created.
+     *
+     * This block replaces those handlers at load (the inline functions are
+     * plain globals that the onclick and onsubmit attributes look up when the
+     * visitor clicks, so no page needs editing). Each replacement collects the
+     * same fields, posts them as JSON to /api/ghl-lead on this site (a server
+     * function that creates the contact in GHL), and shows the success screen
+     * only after that call returns HTTP 2xx with success true. On any failure
+     * the form stays as it was, the visitor's entries are kept, and a short
+     * message with the branch phone number is shown.
+     *
+     * A handler is only replaced when the page has the elements it needs. If
+     * not, the original handler is left alone.
+     *
+     * window.tsTrack.attribution() returns the 17 attribution keys as a plain
+     * object (page path, url, type, branch, utm_*, gclid, ft_* and
+     * landing_page). They are sent to /api/ghl-lead with each lead. They are
+     * never pushed to dataLayer.
+     */
+    var LEAD_ENDPOINT = "/api/ghl-lead";
+    var LEAD_TIMEOUT_MS = 15000;
+    var ATTRIBUTION_KEYS = [
+      "lead_page_path", "lead_page_url", "lead_page_type", "lead_branch",
+      "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid",
+      "ft_utm_source", "ft_utm_medium", "ft_utm_campaign", "ft_utm_term", "ft_utm_content", "ft_gclid",
+      "landing_page"
+    ];
+    var PHONE_ATL = { text: "678-751-8871", tel: "+16787518871" };
+    var PHONE_CAR = { text: "704-970-7290", tel: "+17049707290" };
+    var CAR_STATES = { NC: 1, SC: 1, VA: 1 };
+    var ATL_STATES = { GA: 1, AL: 1, TN: 1 };
+
+    function attributionParams() {
+      var out = {};
+      var src;
+      var i;
+      var k;
+      try {
+        src = formParams(readTouch());
+        for (i = 0; i < ATTRIBUTION_KEYS.length; i++) {
+          k = ATTRIBUTION_KEYS[i];
+          if (src && src[k]) out[k] = String(src[k]).slice(0, 250);
+        }
+      } catch (err) {}
+      return out;
+    }
+    window.tsTrack.attribution = attributionParams;
+
+    function byId(id) {
+      return document.getElementById(id);
+    }
+
+    function fieldValue(id) {
+      var el = byId(id);
+      return el && typeof el.value === "string" ? el.value.trim() : "";
+    }
+
+    function branchPhone(stateText) {
+      var st = String(stateText || "").trim().toUpperCase();
+      if (CAR_STATES[st]) return PHONE_CAR;
+      if (ATL_STATES[st]) return PHONE_ATL;
+      return pageBranch() === "car-001" ? PHONE_CAR : PHONE_ATL;
+    }
+
+    function clearLeadError(host) {
+      var old = host && host.querySelector ? host.querySelector(".ts-lead-error") : null;
+      if (old && old.parentNode) old.parentNode.removeChild(old);
+    }
+
+    function showLeadError(host, stateText) {
+      var phone = branchPhone(stateText);
+      var box;
+      var link;
+      if (!host) return;
+      clearLeadError(host);
+      box = document.createElement("div");
+      box.className = "ts-lead-error";
+      box.setAttribute("role", "alert");
+      box.style.cssText = "margin-top:12px;padding:12px 14px;border-radius:8px;background:rgba(229,57,53,.12);border:1px solid rgba(229,57,53,.45);color:#ff8a80;font-size:13px;line-height:1.5;text-align:left";
+      box.appendChild(document.createTextNode("We could not send your request. Your entries are still here, so please try again, or call us at "));
+      link = document.createElement("a");
+      link.href = "tel:" + phone.tel;
+      link.textContent = phone.text;
+      link.style.cssText = "color:inherit;font-weight:700;text-decoration:underline";
+      box.appendChild(link);
+      box.appendChild(document.createTextNode("."));
+      host.appendChild(box);
+    }
+
+    function setBusy(btn, busy, label) {
+      if (!btn) return;
+      try {
+        if (busy) {
+          if (btn.getAttribute("data-ts-label") === null) btn.setAttribute("data-ts-label", btn.textContent);
+          btn.textContent = label || "Sending...";
+          btn.disabled = true;
+        } else {
+          if (btn.getAttribute("data-ts-label") !== null) btn.textContent = btn.getAttribute("data-ts-label");
+          btn.removeAttribute("data-ts-label");
+          btn.disabled = false;
+        }
+      } catch (err) {}
+    }
+
+    // Resolves { ok: true } only for an HTTP 2xx response whose JSON body has
+    // success true. Anything else (4xx, 5xx, bad JSON, network error,
+    // timeout) resolves { ok: false }.
+    function sendLead(payload) {
+      return new Promise(function (resolve) {
+        var settled = false;
+        var timer;
+        var ctrl = null;
+        var body = attributionParams();
+        var k;
+        function finish(ok) {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          resolve({ ok: ok });
+        }
+        try {
+          for (k in payload) {
+            if (Object.prototype.hasOwnProperty.call(payload, k) && payload[k] !== "" && payload[k] != null) body[k] = payload[k];
+          }
+          body.page_url = window.location.href;
+          if (typeof fetch !== "function") return finish(false);
+          if (typeof AbortController === "function") ctrl = new AbortController();
+          timer = setTimeout(function () {
+            try { if (ctrl) ctrl.abort(); } catch (err) {}
+            finish(false);
+          }, LEAD_TIMEOUT_MS);
+          fetch(LEAD_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(body),
+            signal: ctrl ? ctrl.signal : undefined
+          }).then(function (res) {
+            return res.json().then(
+              function (json) { finish(!!(res.ok && json && json.success === true)); },
+              function () { finish(false); }
+            );
+          }).catch(function () { finish(false); });
+        } catch (err) {
+          finish(false);
+        }
+      });
+    }
+
+    function confirmedTrack(formId, guard) {
+      try {
+        if (window.tsTrack && window.tsTrack.formSubmit) {
+          window.tsTrack.formSubmit({ form_id: formId, lead_confirm: "http-ok", guard: guard });
+        }
+      } catch (err) {}
+    }
+
+    // Reads a form id, or a source label, out of the original handler text so
+    // existing GA4 form ids and per page source labels stay the same.
+    function fromOriginal(fn, re, fallback) {
+      var m;
+      try {
+        m = re.exec(Function.prototype.toString.call(fn));
+        if (m && m[1]) return m[1];
+      } catch (err) {}
+      return fallback;
+    }
+
+    function installHandler(name, build) {
+      var original = window[name];
+      var handler;
+      if (typeof original !== "function" || original.tsLead) return;
+      try {
+        handler = build(original);
+      } catch (err) {
+        return;
+      }
+      if (typeof handler !== "function") return;
+      handler.tsLead = true;
+      window[name] = handler;
+    }
+
+    function installLeadHandlers() {
+      var inFlight = false;
+
+      // Compliance scorecard (homepage and city pages): gate form, then results.
+      installHandler("scSubmit", function (original) {
+        var formId = fromOriginal(original, /widget\/form\/([A-Za-z0-9]{10,40})/, "dPdE5irmCkay76sedBDl");
+        return function () {
+          var gate = byId("sc-gate");
+          var btn;
+          var name;
+          var biz;
+          var email;
+          var phone;
+          var score = 0;
+          var lvl;
+          if (!gate || !byId("sc-name") || typeof scQs === "undefined" || typeof scAnswers === "undefined" || typeof scShowResults !== "function") {
+            return original.apply(this, arguments);
+          }
+          if (inFlight) return;
+          name = fieldValue("sc-name");
+          biz = fieldValue("sc-biz");
+          email = fieldValue("sc-email");
+          phone = fieldValue("sc-phone");
+          if (!name || !biz || !email) {
+            alert("Please fill in required fields.");
+            return;
+          }
+          scQs.forEach(function (q) {
+            if (scAnswers[q.id]) score += scAnswers[q.id].s;
+          });
+          lvl = score >= 8 ? "LOW RISK" : score >= 5 ? "MODERATE RISK" : "HIGH RISK";
+          btn = gate.querySelector("button[onclick*='scSubmit']");
+          inFlight = true;
+          clearLeadError(gate);
+          setBusy(btn, true, "Sending...");
+          sendLead({
+            lead_type: "scorecard",
+            name: name,
+            organization: biz,
+            email: email,
+            phone: phone,
+            source: "Compliance Scorecard",
+            notes: "Score: " + score + "/10: " + lvl + " | Biz: " + biz
+          }).then(function (r) {
+            inFlight = false;
+            setBusy(btn, false);
+            if (!r.ok) {
+              showLeadError(gate, "");
+              return;
+            }
+            confirmedTrack(formId, "scorecard");
+            gate.style.display = "none";
+            scShowResults(score, name, biz);
+          });
+        };
+      });
+
+      // Two step request form (step 2 submit): #ts-step2 then #ts-success.
+      // Single step request forms (form onsubmit): #ts-form then #ts-confirm.
+      installHandler("submitForm", function (original) {
+        var formId = fromOriginal(original, /(?:widget\/form|webhook-trigger)\/([A-Za-z0-9]{10,40})/, "pGzNpfTaWFi6ikjEWDRq");
+        var srcRe = /append\(\s*['"]source['"]\s*,\s*['"]([^'"]{1,100})['"]/;
+        var twoStep = !!(byId("ts-step2") && byId("ts-success") && byId("ts-submit-btn"));
+        var oneStep = !twoStep && !!(byId("ts-form") && byId("ts-confirm"));
+        if (!twoStep && !oneStep) return null;
+        return function (ev) {
+          var hideEl;
+          var showEl;
+          var host;
+          var btn;
+          var wrap;
+          var source;
+          var stateText;
+          var payload;
+          if (ev && typeof ev.preventDefault === "function") ev.preventDefault();
+          if (inFlight) return;
+          if (twoStep) {
+            hideEl = byId("ts-step2");
+            showEl = byId("ts-success");
+            host = hideEl;
+            btn = byId("ts-submit-btn");
+            wrap = byId("ts-form-wrap");
+            source = (wrap && wrap.getAttribute("data-source")) || fromOriginal(original, srcRe, "TruShine Website");
+          } else {
+            hideEl = byId("ts-form");
+            showEl = byId("ts-confirm");
+            host = hideEl;
+            btn = hideEl.querySelector("button[type='submit'], button:not([type])");
+            source = fieldValue("f-source") || "TruShine Website";
+          }
+          stateText = fieldValue("f-state");
+          payload = {
+            lead_type: twoStep ? "quote" : (fieldValue("f-industry") ? "industry" : "quote"),
+            name: fieldValue("f-name"),
+            organization: fieldValue("f-biz"),
+            phone: fieldValue("f-phone"),
+            email: fieldValue("f-email"),
+            address: fieldValue("f-addr"),
+            city: fieldValue("f-city"),
+            state: stateText,
+            service_needed: fieldValue("f-service"),
+            industry: fieldValue("f-industry"),
+            locations: fieldValue("f-locations"),
+            states: fieldValue("f-states"),
+            notes: fieldValue("f-details") || fieldValue("f-msg"),
+            source: source
+          };
+          inFlight = true;
+          clearLeadError(host);
+          setBusy(btn, true, "Sending...");
+          sendLead(payload).then(function (r) {
+            inFlight = false;
+            setBusy(btn, false);
+            if (!r.ok) {
+              showLeadError(host, stateText);
+              return;
+            }
+            confirmedTrack(formId, twoStep ? "quote" : "webhook");
+            hideEl.style.display = "none";
+            showEl.style.display = "block";
+          });
+        };
+      });
+
+      // UCO rebate calculator: #uco-s2 (contact step) then #uco-s3 (confirmation).
+      installHandler("ucoSubmit", function (original) {
+        var formId = fromOriginal(original, /widget\/form\/([A-Za-z0-9]{10,40})/, "pGzNpfTaWFi6ikjEWDRq");
+        if (!byId("uco-s2") || !byId("uco-s3") || !byId("uco-name")) return null;
+        return function () {
+          var step2 = byId("uco-s2");
+          var btn = step2.querySelector("button[onclick*='ucoSubmit']");
+          var name = fieldValue("uco-name");
+          var biz = fieldValue("uco-biz");
+          var email = fieldValue("uco-email");
+          var phone = fieldValue("uco-phone");
+          var slider = byId("fryer-slider");
+          var gal = 0;
+          if (inFlight) return;
+          if (!name || !biz || !email) {
+            alert("Please fill in all required fields.");
+            return;
+          }
+          try { gal = Math.round(window.ucoGalMo || 0); } catch (err) {}
+          inFlight = true;
+          clearLeadError(step2);
+          setBusy(btn, true, "Sending...");
+          sendLead({
+            lead_type: "uco",
+            name: name,
+            organization: biz,
+            email: email,
+            phone: phone,
+            source: "UCO Rebate Calculator",
+            notes: "Fryers: " + (slider ? slider.value : "") + " | UCO: ~" + gal + " gal/mo"
+          }).then(function (r) {
+            inFlight = false;
+            setBusy(btn, false);
+            if (!r.ok) {
+              showLeadError(step2, "");
+              return;
+            }
+            confirmedTrack(formId, "uco-calculator");
+            step2.style.display = "none";
+            byId("uco-s3").style.display = "block";
+          });
+        };
+      });
+    }
+
+    // The Shine chat (captureLead on about 100 pages) already posts to
+    // /api/ghl-lead. Add the attribution keys to that body. Only a POST to this
+    // site's /api/ghl-lead with a JSON string body is touched, and keys already
+    // in the body are kept. Any error passes the call through unchanged.
+    function installChatLeadAttribution() {
+      var original = window.fetch;
+      var wrapped;
+      if (typeof original !== "function" || original.tsLeadWrapped) return;
+      wrapped = function (input, init) {
+        var args = arguments;
+        var parsed;
+        var attrs;
+        var k;
+        var copy;
+        var changed = false;
+        try {
+          if (typeof input === "string" && init && typeof init.body === "string" &&
+              String(init.method || "").toUpperCase() === "POST" &&
+              new URL(input, window.location.href).pathname === LEAD_ENDPOINT &&
+              new URL(input, window.location.href).origin === window.location.origin) {
+            parsed = JSON.parse(init.body);
+            if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+              attrs = attributionParams();
+              for (k in attrs) {
+                if (Object.prototype.hasOwnProperty.call(attrs, k) && !Object.prototype.hasOwnProperty.call(parsed, k)) {
+                  parsed[k] = attrs[k];
+                  changed = true;
+                }
+              }
+              if (!parsed.lead_type) {
+                parsed.lead_type = "chat";
+                changed = true;
+              }
+              if (changed) {
+                copy = {};
+                for (k in init) {
+                  if (Object.prototype.hasOwnProperty.call(init, k)) copy[k] = init[k];
+                }
+                copy.body = JSON.stringify(parsed);
+                args = [input, copy];
+              }
+            }
+          }
+        } catch (err) {
+          args = arguments;
+        }
+        return original.apply(window, args);
+      };
+      wrapped.tsLeadWrapped = true;
+      window.fetch = wrapped;
+    }
+
+    installLeadHandlers();
+    installChatLeadAttribution();
 
     window.addEventListener("message", onMessage);
     document.addEventListener("click", onClick, true);
