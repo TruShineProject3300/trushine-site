@@ -14,7 +14,7 @@
 <link rel="canonical" href="https://trushineservice.com/assessment">
 <meta name="theme-color" content="#060E1F">
 <meta property="og:title" content="Can you produce the records? | TruShine Services">
-<meta property="og:description" content="Four questions. Fifteen seconds. Know where your kitchen compliance record stands before an inspector asks.">
+<meta property="og:description" content="Four short questions. Know where your kitchen compliance record stands before an inspector asks.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://trushineservice.com/assessment">
 <meta property="og:image" content="https://trushineservice.com/images/hood-clean-after.jpg">
@@ -142,7 +142,7 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
   <div id="intro">
     <p class="eyebrow">Free Kitchen Compliance Assessment</p>
     <h1>When the inspector asks, can you produce the records?</h1>
-    <p class="sub">Four questions. Fifteen seconds. You will know where your compliance record stands before you give us your name.</p>
+    <p class="sub">Four short questions. You will know where your compliance record stands before you give us your name.</p>
     <div class="proofline" id="proofline"></div>
     <p class="skip"><a href="#formbox" id="skipQuiz">Short on time? Skip the questions and go straight to the request form.</a></p>
   </div>
@@ -171,8 +171,8 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
       <fieldset><legend>When were those systems last serviced and documented?</legend>
       <p class="qt">When were those systems last serviced <em style="font-style:normal;color:var(--cyan)">and documented</em>?</p>
       <label class="opt"><input type="radio" name="q2" value="0"><span>Within 3 months</span></label>
-      <label class="opt"><input type="radio" name="q2" value="1"><span>3–6 months ago</span></label>
-      <label class="opt"><input type="radio" name="q2" value="2"><span>6–12 months ago</span></label>
+      <label class="opt"><input type="radio" name="q2" value="1"><span>3 to 6 months ago</span></label>
+      <label class="opt"><input type="radio" name="q2" value="2"><span>6 to 12 months ago</span></label>
       <label class="opt"><input type="radio" name="q2" value="3"><span>More than a year ago</span></label>
       <label class="opt"><input type="radio" name="q2" value="3"><span>I don't know</span></label>
       </fieldset>
@@ -183,7 +183,7 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
       <p class="qn">Question 3 of 4</p>
       <fieldset><legend>Could you produce those records in under five minutes?</legend>
       <p class="qt">Could you produce those records in under five minutes?</p>
-      <p class="qh">Hood certificate, suppression tag, grease manifest, oil chain-of-custody.</p>
+      <p class="qh">Hood label and cleaning report, suppression tag, grease manifest, oil chain-of-custody.</p>
       <label class="opt"><input type="radio" name="q3" value="0"><span>Yes, filed and dated</span></label>
       <label class="opt"><input type="radio" name="q3" value="1"><span>Probably, I'd have to find them</span></label>
       <label class="opt"><input type="radio" name="q3" value="2"><span>No</span></label>
@@ -197,9 +197,9 @@ footer a{color:var(--cyan);text-decoration:none;font-weight:700}
       <fieldset><legend>How many kitchens do you operate?</legend>
       <p class="qt">How many kitchens do you operate?</p>
       <label class="opt"><input type="radio" name="q4" value="0" data-lc="1"><span>1</span></label>
-      <label class="opt"><input type="radio" name="q4" value="1" data-lc="2–5"><span>2–5</span></label>
-      <label class="opt"><input type="radio" name="q4" value="2" data-lc="6–25"><span>6–25</span></label>
-      <label class="opt"><input type="radio" name="q4" value="3" data-lc="26–100"><span>26–100</span></label>
+      <label class="opt"><input type="radio" name="q4" value="1" data-lc="2–5"><span>2 to 5</span></label>
+      <label class="opt"><input type="radio" name="q4" value="2" data-lc="6–25"><span>6 to 25</span></label>
+      <label class="opt"><input type="radio" name="q4" value="3" data-lc="26–100"><span>26 to 100</span></label>
       <label class="opt"><input type="radio" name="q4" value="3" data-lc="100+"><span>100+</span></label>
       </fieldset>
       <div class="rowbtns"><button type="button" class="back" data-back>← Back</button></div>
@@ -346,9 +346,9 @@ function finish(){
   if(multi){
     var e=document.getElementById("ent");
     document.getElementById("entHead").textContent =
-      "You operate "+locationCount+" kitchens. This should not be booked one location at a time.";
+      "You operate "+locationCount.replace("\u2013"," to ")+" kitchens. This should not be booked one location at a time.";
     document.getElementById("entBody").textContent =
-      "Tell us that below and we will scope a portfolio compliance review instead, every location assessed, one schedule, one set of records, one invoice. A specialist who handles multi-unit operators will call you, not a local rep.";
+      "Tell us that below and we will scope a portfolio compliance review instead, every location assessed, one schedule, one set of records. A specialist who handles multi-unit operators will call you, not a local rep.";
     e.hidden=false;
     document.getElementById("leadin").textContent =
       "We walk every system you selected, at a representative sample of your locations, and give you in writing what your compliance record actually says across the portfolio. No cost. No obligation.";
