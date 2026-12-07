@@ -2873,6 +2873,349 @@
       "status": 308
     },
     {
+      "src": "^/locations_alpharetta(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/alpharetta"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_atlanta_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/atlanta"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_birmingham_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/birmingham"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_brookhaven(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/brookhaven"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_buford(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/buford"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_charleston(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/charleston"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_charlotte_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/charlotte"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_chattanooga(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/chattanooga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_columbia(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/columbia"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_decatur(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/decatur"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_duluth(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/duluth"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_durham(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/durham"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_franklin(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/franklin"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_fredericksburg(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/fredericksburg"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_greensboro(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/greensboro"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_greenville_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/greenville"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_huntsville(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/huntsville"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_jacksonville_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/jacksonville"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_kennesaw(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/kennesaw"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_knoxville(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/knoxville"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_lawrenceville(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/lawrenceville"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_marietta(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/marietta"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_memphis(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/memphis"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_montgomery(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/montgomery"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_nashville_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/nashville"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_norcross(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/norcross"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_raleigh_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/raleigh"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_richmond_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/richmond"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_roswell(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/roswell"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_sandy-springs(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/sandy-springs"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_smyrna(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/smyrna"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_tucker(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/tucker"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_virginia-beach(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/virginia-beach"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_winston-salem(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/winston-salem"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_orlando(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/locations_tampa(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/industries_chain-restaurants(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/industries/chain-restaurants"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/industries_hotels(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/industries/hotels"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/industries_multi-unit-operators(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/industries/multi-unit-operators"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/industries_stadiums-venues(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/industries/stadiums-venues"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_deep-cleaning_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_drain-jetting_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/drain-jetting"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_fire-suppression_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_grease-trap_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_hood-cleaning_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_janitorial_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/janitorial"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_uco-management_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/uco-management"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_pest-control_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/solutions_pressure-washing_?(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
       "src": "^/(?!google309bb75b72291029\\.html$)(.*)\\.html/?$",
       "headers": {
         "Location": "/$1"
