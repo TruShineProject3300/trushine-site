@@ -2182,7 +2182,7 @@
     {
       "src": "^/service-areas/jacksonville/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/jacksonville"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2427,7 +2427,7 @@
     {
       "src": "^/locations/jacksonville/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/jacksonville"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2994,7 +2994,14 @@
     {
       "src": "^/locations_jacksonville_?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/jacksonville"
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/jacksonville(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -6336,12 +6343,12 @@
     },
     {
       "source": "/service-areas/jacksonville",
-      "destination": "/jacksonville",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/jacksonville/",
-      "destination": "/jacksonville",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -6686,12 +6693,12 @@
     },
     {
       "source": "/locations/jacksonville",
-      "destination": "/jacksonville",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/locations/jacksonville/",
-      "destination": "/jacksonville",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
