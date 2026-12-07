@@ -17,6 +17,13 @@
       "status": 301
     },
     {
+      "src": "^/grease-trap-atlanta-ga(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/grease-trap-cleaning-atlanta-ga"
+      },
+      "status": 301
+    },
+    {
       "src": "^/old-service-areas__trashed/gwinnett-county(?:\\.html)?/?$",
       "headers": {
         "Location": "/norcross"
