@@ -569,8 +569,8 @@ input:focus,textarea:focus,select:focus{background:rgba(255,255,255,.12)!importa
 <div id="sc-intro">
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:32px">
     <div style="background:#112040;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:16px;text-align:center"><div style="font-size:22px;margin-bottom:6px">🔥</div><div style="font-size:12px;font-weight:600;margin-bottom:2px">Hood Cleaning</div><div style="font-size:10px;color:rgba(255,255,255,.4)">NFPA 96</div></div>
-    <div style="background:#112040;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:16px;text-align:center"><div style="font-size:22px;margin-bottom:6px">🧯</div><div style="font-size:12px;font-weight:600;margin-bottom:2px">Fire Suppression</div><div style="font-size:10px;color:rgba(255,255,255,.4)">NFPA 17A</div></div>
-    <div style="background:#112040;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:16px;text-align:center"><div style="font-size:22px;margin-bottom:6px">🪣</div><div style="font-size:12px;font-weight:600;margin-bottom:2px">Grease Trap</div><div style="font-size:10px;color:rgba(255,255,255,.4)">EPA / Local</div></div>
+    <div style="background:#112040;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:16px;text-align:center"><div style="font-size:22px;margin-bottom:6px">🧯</div><div style="font-size:12px;font-weight:600;margin-bottom:2px">Fire Suppression</div><div style="font-size:10px;color:rgba(255,255,255,.4)">Twice a year</div></div>
+    <div style="background:#112040;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:16px;text-align:center"><div style="font-size:22px;margin-bottom:6px">🪣</div><div style="font-size:12px;font-weight:600;margin-bottom:2px">Grease Trap</div><div style="font-size:10px;color:rgba(255,255,255,.4)">Local rules</div></div>
   </div>
   <button onclick="scStart()" style="width:100%;background:#40C8E0;color:#060E1F;border:none;border-radius:8px;padding:16px;font-size:15px;font-weight:700;cursor:pointer;font-family:'DM Sans',sans-serif">
     Start the Self Check →
@@ -589,12 +589,12 @@ input:focus,textarea:focus,select:focus{background:rgba(255,255,255,.12)!importa
 
 <script>
 var scQs = [
-  {id:'hood',cat:'Hood & Exhaust',icon:'🔥',q:'When was your exhaust hood system last professionally cleaned?',sub:'NFPA 96 requires cleaning every 1–3 months for high-volume kitchens',opts:[
+  {id:'hood',cat:'Hood & Exhaust',icon:'🔥',q:'When was your exhaust hood system last professionally cleaned?',sub:'Cleaning frequency depends on cooking volume and fuel type',opts:[
     {l:'Within the last 3 months',d:'On schedule with NFPA 96',s:2,r:'low'},
     {l:'3 to 6 months ago',d:'Approaching compliance deadline',s:1,r:'mid'},
     {l:'Over 6 months ago or never',d:'Violation risk is active',s:0,r:'high'}
   ]},
-  {id:'fire',cat:'Fire Suppression',icon:'🧯',q:'Has your fire suppression system had an inspection in the last 6 months?',sub:'NFPA 17A requires semi-annual inspection, missed inspections void insurance',opts:[
+  {id:'fire',cat:'Fire Suppression',icon:'🧯',q:'Has your fire suppression system had an inspection in the last 6 months?',sub:'Suppression systems are typically inspected every six months',opts:[
     {l:'Yes, inspection within 6 months',d:'Fully compliant',s:2,r:'low'},
     {l:'Yes, but more than 6 months ago',d:'Overdue, insurance liability exposure',s:1,r:'mid'},
     {l:'No inspection on record / not sure',d:'Critical gap, immediate action needed',s:0,r:'high'}
