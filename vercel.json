@@ -1363,7 +1363,7 @@
     {
       "src": "^/service-areas/brandon-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-brandon-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1391,7 +1391,7 @@
     {
       "src": "^/service-areas/sanford-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-sanford-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1496,7 +1496,7 @@
     {
       "src": "^/service-areas/orlando-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-orlando-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1545,14 +1545,14 @@
     {
       "src": "^/service-areas/st-augustine-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-st-augustine-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
     {
       "src": "^/service-areas/fleming-island-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-fleming-island-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1629,7 +1629,7 @@
     {
       "src": "^/service-areas/jacksonville-beach-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-jacksonville-beach-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1657,7 +1657,7 @@
     {
       "src": "^/service-areas/altamonte-springs-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-altamonte-springs-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1678,14 +1678,14 @@
     {
       "src": "^/service-areas/tampa-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-tampa-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
     {
       "src": "^/service-areas/orange-park-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-orange-park-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1706,7 +1706,7 @@
     {
       "src": "^/service-areas/lake-mary-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-lake-mary-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1727,7 +1727,7 @@
     {
       "src": "^/service-areas/winter-park-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-winter-park-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1783,7 +1783,7 @@
     {
       "src": "^/service-areas/kissimmee-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-kissimmee-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -1874,7 +1874,7 @@
     {
       "src": "^/service-areas/ponte-vedra-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-ponte-vedra-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2042,7 +2042,7 @@
     {
       "src": "^/service-areas/clearwater-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-clearwater-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2056,7 +2056,7 @@
     {
       "src": "^/service-areas/jacksonville-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/hood-cleaning-jacksonville-fl"
+        "Location": "/solutions/hood-cleaning"
       },
       "status": 301
     },
@@ -2567,21 +2567,21 @@
     {
       "src": "^/janitorial-jacksonville-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/deep-cleaning-jacksonville-fl"
+        "Location": "/solutions/janitorial"
       },
       "status": 301
     },
     {
       "src": "^/janitorial-orlando-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/deep-cleaning-orlando-fl"
+        "Location": "/solutions/janitorial"
       },
       "status": 301
     },
     {
       "src": "^/janitorial-tampa-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/deep-cleaning-tampa-fl"
+        "Location": "/solutions/janitorial"
       },
       "status": 301
     },
@@ -2707,7 +2707,7 @@
     {
       "src": "^/pressure-washing-jacksonville-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/deep-cleaning-jacksonville-fl"
+        "Location": "/solutions/deep-cleaning"
       },
       "status": 301
     },
@@ -2770,7 +2770,7 @@
     {
       "src": "^/pressure-washing-orlando-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/deep-cleaning-orlando-fl"
+        "Location": "/solutions/deep-cleaning"
       },
       "status": 301
     },
@@ -2819,7 +2819,7 @@
     {
       "src": "^/pressure-washing-tampa-fl/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/deep-cleaning-tampa-fl"
+        "Location": "/solutions/deep-cleaning"
       },
       "status": 301
     },
@@ -2855,6 +2855,664 @@
       "src": "^/orlando/?(?:\\.html)?/?$",
       "headers": {
         "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/city-pages-seo-v2/kitchen-compliance-2026-fort-lauderdale-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/city-pages-seo-v2/kitchen-compliance-2026-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/city-pages-seo-v2/kitchen-compliance-2026-miami-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/city-pages-seo-v2/kitchen-compliance-2026-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/city-pages-seo-v2/kitchen-compliance-2026-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-altamonte-springs-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-brandon-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-clearwater-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-fleming-island-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-jacksonville-beach-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-kissimmee-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-lake-mary-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-orange-park-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-ponte-vedra-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-sanford-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-st-augustine-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/deep-cleaning-winter-park-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/deep-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/drain-jetting-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/drain-jetting"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/drain-jetting-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/drain-jetting"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/drain-jetting-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/drain-jetting"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-altamonte-springs-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-brandon-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-clearwater-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-fleming-island-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-jacksonville-beach-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-kissimmee-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-lake-mary-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-orange-park-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-ponte-vedra-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-sanford-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-st-augustine-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/fire-suppression-winter-park-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/fire-suppression"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-altamonte-springs-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-brandon-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-clearwater-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-fleming-island-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-jacksonville-beach-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-kissimmee-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-lake-mary-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-orange-park-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-ponte-vedra-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-sanford-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-st-augustine-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/grease-trap-winter-park-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/grease-trap"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-altamonte-springs-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-brandon-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-clearwater-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-fleming-island-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-jacksonville-beach-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-kissimmee-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-lake-mary-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-orange-park-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-ponte-vedra-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-sanford-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-st-augustine-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-winter-park-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/hood-cleaning"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/kitchen-compliance-2026-seo-pages/city-pages-seo-v2/kitchen-compliance-2026-fort-lauderdale-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/kitchen-compliance-2026-seo-pages/city-pages-seo-v2/kitchen-compliance-2026-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/kitchen-compliance-2026-seo-pages/city-pages-seo-v2/kitchen-compliance-2026-miami-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/kitchen-compliance-2026-seo-pages/city-pages-seo-v2/kitchen-compliance-2026-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/kitchen-compliance-2026-seo-pages/city-pages-seo-v2/kitchen-compliance-2026-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pest-control-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pest-control-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/pest-control-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/sep1-city-pages/standard-every-market-fort-lauderdale-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/sep1-city-pages/standard-every-market-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/sep1-city-pages/standard-every-market-miami-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/sep1-city-pages/standard-every-market-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/sep1-city-pages/standard-every-market-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/trushine-content/one-vendor/one-vendor-kitchen-compliance-fort-lauderdale-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/trushine-content/one-vendor/one-vendor-kitchen-compliance-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/trushine-content/one-vendor/one-vendor-kitchen-compliance-miami-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/trushine-content/one-vendor/one-vendor-kitchen-compliance-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/trushine-content/one-vendor/one-vendor-kitchen-compliance-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/uco-management-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/uco-management"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/uco-management-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/uco-management"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/uco-management-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/uco-management"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/week-aug25-31/city-pages/proof-kitchen-compliance-fort-lauderdale-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/week-aug25-31/city-pages/proof-kitchen-compliance-jacksonville-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/week-aug25-31/city-pages/proof-kitchen-compliance-miami-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/week-aug25-31/city-pages/proof-kitchen-compliance-orlando-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/week-aug25-31/city-pages/proof-kitchen-compliance-tampa-fl(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
       },
       "status": 301
     },
@@ -5173,12 +5831,12 @@
     },
     {
       "source": "/service-areas/brandon-fl",
-      "destination": "/hood-cleaning-brandon-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/brandon-fl/",
-      "destination": "/hood-cleaning-brandon-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5213,12 +5871,12 @@
     },
     {
       "source": "/service-areas/sanford-fl",
-      "destination": "/hood-cleaning-sanford-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/sanford-fl/",
-      "destination": "/hood-cleaning-sanford-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5363,12 +6021,12 @@
     },
     {
       "source": "/service-areas/orlando-fl",
-      "destination": "/hood-cleaning-orlando-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/orlando-fl/",
-      "destination": "/hood-cleaning-orlando-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5433,22 +6091,22 @@
     },
     {
       "source": "/service-areas/st-augustine-fl",
-      "destination": "/hood-cleaning-st-augustine-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/st-augustine-fl/",
-      "destination": "/hood-cleaning-st-augustine-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/fleming-island-fl",
-      "destination": "/hood-cleaning-fleming-island-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/fleming-island-fl/",
-      "destination": "/hood-cleaning-fleming-island-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5553,12 +6211,12 @@
     },
     {
       "source": "/service-areas/jacksonville-beach-fl",
-      "destination": "/hood-cleaning-jacksonville-beach-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/jacksonville-beach-fl/",
-      "destination": "/hood-cleaning-jacksonville-beach-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5593,12 +6251,12 @@
     },
     {
       "source": "/service-areas/altamonte-springs-fl",
-      "destination": "/hood-cleaning-altamonte-springs-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/altamonte-springs-fl/",
-      "destination": "/hood-cleaning-altamonte-springs-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5623,22 +6281,22 @@
     },
     {
       "source": "/service-areas/tampa-fl",
-      "destination": "/hood-cleaning-tampa-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/tampa-fl/",
-      "destination": "/hood-cleaning-tampa-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/orange-park-fl",
-      "destination": "/hood-cleaning-orange-park-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/orange-park-fl/",
-      "destination": "/hood-cleaning-orange-park-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5663,12 +6321,12 @@
     },
     {
       "source": "/service-areas/lake-mary-fl",
-      "destination": "/hood-cleaning-lake-mary-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/lake-mary-fl/",
-      "destination": "/hood-cleaning-lake-mary-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5693,12 +6351,12 @@
     },
     {
       "source": "/service-areas/winter-park-fl",
-      "destination": "/hood-cleaning-winter-park-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/winter-park-fl/",
-      "destination": "/hood-cleaning-winter-park-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5773,12 +6431,12 @@
     },
     {
       "source": "/service-areas/kissimmee-fl",
-      "destination": "/hood-cleaning-kissimmee-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/kissimmee-fl/",
-      "destination": "/hood-cleaning-kissimmee-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -5903,12 +6561,12 @@
     },
     {
       "source": "/service-areas/ponte-vedra-fl",
-      "destination": "/hood-cleaning-ponte-vedra-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/ponte-vedra-fl/",
-      "destination": "/hood-cleaning-ponte-vedra-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -6143,12 +6801,12 @@
     },
     {
       "source": "/service-areas/clearwater-fl",
-      "destination": "/hood-cleaning-clearwater-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/clearwater-fl/",
-      "destination": "/hood-cleaning-clearwater-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -6163,12 +6821,12 @@
     },
     {
       "source": "/service-areas/jacksonville-fl",
-      "destination": "/hood-cleaning-jacksonville-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
       "source": "/service-areas/jacksonville-fl/",
-      "destination": "/hood-cleaning-jacksonville-fl",
+      "destination": "/solutions/hood-cleaning",
       "permanent": true
     },
     {
@@ -6898,32 +7556,32 @@
     },
     {
       "source": "/janitorial-jacksonville-fl",
-      "destination": "/deep-cleaning-jacksonville-fl",
+      "destination": "/solutions/janitorial",
       "permanent": true
     },
     {
       "source": "/janitorial-jacksonville-fl/",
-      "destination": "/deep-cleaning-jacksonville-fl",
+      "destination": "/solutions/janitorial",
       "permanent": true
     },
     {
       "source": "/janitorial-orlando-fl",
-      "destination": "/deep-cleaning-orlando-fl",
+      "destination": "/solutions/janitorial",
       "permanent": true
     },
     {
       "source": "/janitorial-orlando-fl/",
-      "destination": "/deep-cleaning-orlando-fl",
+      "destination": "/solutions/janitorial",
       "permanent": true
     },
     {
       "source": "/janitorial-tampa-fl",
-      "destination": "/deep-cleaning-tampa-fl",
+      "destination": "/solutions/janitorial",
       "permanent": true
     },
     {
       "source": "/janitorial-tampa-fl/",
-      "destination": "/deep-cleaning-tampa-fl",
+      "destination": "/solutions/janitorial",
       "permanent": true
     },
     {
@@ -7098,12 +7756,12 @@
     },
     {
       "source": "/pressure-washing-jacksonville-fl",
-      "destination": "/deep-cleaning-jacksonville-fl",
+      "destination": "/solutions/deep-cleaning",
       "permanent": true
     },
     {
       "source": "/pressure-washing-jacksonville-fl/",
-      "destination": "/deep-cleaning-jacksonville-fl",
+      "destination": "/solutions/deep-cleaning",
       "permanent": true
     },
     {
@@ -7188,12 +7846,12 @@
     },
     {
       "source": "/pressure-washing-orlando-fl",
-      "destination": "/deep-cleaning-orlando-fl",
+      "destination": "/solutions/deep-cleaning",
       "permanent": true
     },
     {
       "source": "/pressure-washing-orlando-fl/",
-      "destination": "/deep-cleaning-orlando-fl",
+      "destination": "/solutions/deep-cleaning",
       "permanent": true
     },
     {
@@ -7258,12 +7916,12 @@
     },
     {
       "source": "/pressure-washing-tampa-fl",
-      "destination": "/deep-cleaning-tampa-fl",
+      "destination": "/solutions/deep-cleaning",
       "permanent": true
     },
     {
       "source": "/pressure-washing-tampa-fl/",
-      "destination": "/deep-cleaning-tampa-fl",
+      "destination": "/solutions/deep-cleaning",
       "permanent": true
     },
     {
