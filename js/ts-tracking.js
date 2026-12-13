@@ -338,6 +338,7 @@
       var seg;
       if (p === "" || p === "/index") return "home";
       p = p.replace(/^\//, "");
+      if (p === "kitchen-risk-check" || p === "kitchen-risk-check/thank-you" || p === "es/kitchen-risk-check" || p === "es/kitchen-risk-check/thank-you") return "lead-magnet";
       seg = p.split("/")[0];
       if (seg === "assessment") return "assessment";
       if (seg === "blog" || /^blog_/.test(seg)) return "blog";
