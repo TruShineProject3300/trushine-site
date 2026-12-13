@@ -15,6 +15,6 @@
  *   ES  https://trushineservice.com/es/kitchen-risk-check/thank-you
  */
 window.TRUSHINE_KR_FORM_IDS = {
-  en: "FORM_ID_EN",
-  es: "FORM_ID_ES"
+  en: "5YrgCmu0BLXBg2tV4gDN",
+  es: "5KS6eXZZWir9GPyxJlZD"
 };
