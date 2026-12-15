@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://trushineservice.com/</loc><lastmod>2026-10-20</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://trushineservice.com/about</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/alpharetta</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -398,7 +398,24 @@
   <url><loc>https://trushineservice.com/hood-cleaning-brookhaven-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-buford-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-cary-nc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/hood-cleaning-chamblee-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://trushineservice.com/hood-cleaning-chamblee-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-chamblee-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-chamblee-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-chamblee-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/es/limpieza-de-campanas-chamblee-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-chamblee-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-chamblee-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-chamblee-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://trushineservice.com/hood-cleaning-chapel-hill-nc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-charleston-sc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-charlotte-nc</loc><lastmod>2026-10-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -414,9 +431,42 @@
   <url><loc>https://trushineservice.com/hood-cleaning-decatur-al</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-decatur-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-doraville-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/hood-cleaning-duluth-ga</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/es/limpieza-de-campanas-duluth-ga</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/hood-cleaning-dunwoody-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://trushineservice.com/hood-cleaning-duluth-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-duluth-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-duluth-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-duluth-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/es/limpieza-de-campanas-duluth-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-duluth-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-duluth-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-duluth-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/hood-cleaning-dunwoody-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-dunwoody-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-dunwoody-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-dunwoody-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/es/limpieza-de-campanas-dunwoody-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-dunwoody-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-dunwoody-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-dunwoody-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://trushineservice.com/hood-cleaning-durham-nc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-east-point-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-farragut-tn</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -440,7 +490,24 @@
   <url><loc>https://trushineservice.com/hood-cleaning-huntersville-nc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-huntsville-al</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-irmo-sc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/hood-cleaning-johns-creek-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://trushineservice.com/hood-cleaning-johns-creek-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-johns-creek-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-johns-creek-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-johns-creek-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/es/limpieza-de-campanas-johns-creek-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-johns-creek-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-johns-creek-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-johns-creek-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://trushineservice.com/hood-cleaning-kannapolis-nc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-kennesaw-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-knoxville-tn</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -466,16 +533,67 @@
   <url><loc>https://trushineservice.com/hood-cleaning-mountain-brook-al</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-murfreesboro-tn</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-nashville-tn</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/hood-cleaning-norcross-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://trushineservice.com/hood-cleaning-norcross-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-norcross-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-norcross-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-norcross-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/es/limpieza-de-campanas-norcross-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-norcross-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-norcross-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-norcross-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://trushineservice.com/hood-cleaning-north-charleston-sc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/hood-cleaning-peachtree-corners-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://trushineservice.com/hood-cleaning-peachtree-corners-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-peachtree-corners-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-peachtree-corners-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-peachtree-corners-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/es/limpieza-de-campanas-peachtree-corners-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-peachtree-corners-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-peachtree-corners-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-peachtree-corners-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://trushineservice.com/hood-cleaning-pelham-al</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-powder-springs-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-prattville-al</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-raleigh-nc</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-richmond-va</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-roswell-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/hood-cleaning-sandy-springs-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://trushineservice.com/hood-cleaning-sandy-springs-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-sandy-springs-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-sandy-springs-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-sandy-springs-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/es/limpieza-de-campanas-sandy-springs-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-sandy-springs-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-sandy-springs-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-sandy-springs-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://trushineservice.com/hood-cleaning-simpsonville-sc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-smyrna-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-smyrna-tn</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -486,7 +604,24 @@
   <url><loc>https://trushineservice.com/hood-cleaning-suwanee-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-taylors-sc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-trussville-al</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://trushineservice.com/hood-cleaning-tucker-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://trushineservice.com/hood-cleaning-tucker-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-tucker-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-tucker-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-tucker-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://trushineservice.com/es/limpieza-de-campanas-tucker-ga</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trushineservice.com/hood-cleaning-tucker-ga"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trushineservice.com/es/limpieza-de-campanas-tucker-ga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trushineservice.com/hood-cleaning-tucker-ga"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://trushineservice.com/hood-cleaning-vestavia-hills-al</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-vinings-ga</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/hood-cleaning-virginia-beach-va</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -595,4 +730,10 @@
   <url><loc>https://trushineservice.com/uco-management-winston-salem-nc</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/virginia-beach</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://trushineservice.com/winston-salem</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://trushineservice.com/es/areas-de-servicio</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
