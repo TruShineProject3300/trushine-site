@@ -50,20 +50,134 @@
     "addressCountry": "US"
   },
   "areaServed": [
-    {"@type": "City", "name": "Atlanta", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Decatur", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Marietta", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Roswell", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Sandy Springs", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Alpharetta", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Lawrenceville", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Duluth", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Norcross", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Smyrna", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Doraville", "containedInPlace": {"@type": "State", "name": "Georgia"}},
-    {"@type": "City", "name": "Chattanooga", "containedInPlace": {"@type": "State", "name": "Tennessee"}},
-    {"@type": "City", "name": "Birmingham", "containedInPlace": {"@type": "State", "name": "Alabama"}},
-    {"@type": "City", "name": "Greenville", "containedInPlace": {"@type": "State", "name": "South Carolina"}}
+    {
+      "@type": "City",
+      "name": "Atlanta",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Decatur",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Marietta",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Roswell",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Sandy Springs",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Alpharetta",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Lawrenceville",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Duluth",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Norcross",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Smyrna",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Doraville",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Georgia"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Chattanooga",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Tennessee"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Birmingham",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "Alabama"
+      }
+    },
+    {
+      "@type": "City",
+      "name": "Greenville",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "South Carolina"
+      }
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
   ]
 }
 </script>
@@ -86,12 +200,31 @@
       "addressRegion": "GA",
       "postalCode": "30093",
       "addressCountry": "US"
-    }
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    ]
   },
   "areaServed": {
     "@type": "City",
     "name": "Atlanta",
-    "containedInPlace": {"@type": "State", "name": "Georgia"}
+    "containedInPlace": {
+      "@type": "State",
+      "name": "Georgia"
+    }
   },
   "description": "NFPA 96 compliant hood cleaning and kitchen exhaust cleaning for Atlanta commercial kitchens. Scope includes hoods, filters, ductwork, access panels, rooftop exhaust fans, before and after photos, and a dated hood label."
 }

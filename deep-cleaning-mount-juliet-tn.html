@@ -32,7 +32,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type":"ProfessionalService",
+      "@type": "ProfessionalService",
       "name": "TruShine Services",
       "url": "https://trushineservice.com",
       "telephone": "+14234075077",
@@ -45,7 +45,23 @@
         "addressCountry": "US"
       },
       "areaServed": "Wilson County",
-      "description": "Commercial Kitchen Deep Cleaning serving Mount Juliet, Tennessee. Health Code / FDA Food Code compliant."
+      "description": "Commercial Kitchen Deep Cleaning serving Mount Juliet, Tennessee. Health Code / FDA Food Code compliant.",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ]
     },
     {
       "@type": "FAQPage",

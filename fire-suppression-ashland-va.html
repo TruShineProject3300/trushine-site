@@ -32,7 +32,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type":"ProfessionalService",
+      "@type": "ProfessionalService",
       "name": "TruShine Services",
       "url": "https://trushineservice.com",
       "telephone": "+18046046971",
@@ -45,7 +45,23 @@
         "addressCountry": "US"
       },
       "areaServed": "Hanover County",
-      "description": "Fire suppression inspection and service through our licensed fire protection partner, serving Ashland, Virginia. NFPA 17A compliant."
+      "description": "Fire suppression inspection and service through our licensed fire protection partner, serving Ashland, Virginia. NFPA 17A compliant.",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
