@@ -733,7 +733,7 @@
     {
       "src": "^/service-areas/duluth/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/duluth"
+        "Location": "/hood-cleaning-duluth-ga"
       },
       "status": 301
     },
@@ -2378,7 +2378,7 @@
     {
       "src": "^/locations/duluth/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/duluth"
+        "Location": "/hood-cleaning-duluth-ga"
       },
       "status": 301
     },
@@ -3603,7 +3603,7 @@
     {
       "src": "^/locations_duluth(?:\\.html)?/?$",
       "headers": {
-        "Location": "/duluth"
+        "Location": "/hood-cleaning-duluth-ga"
       },
       "status": 301
     },
@@ -3881,6 +3881,13 @@
       "status": 301
     },
     {
+      "src": "^/duluth(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/hood-cleaning-duluth-ga"
+      },
+      "status": 301
+    },
+    {
       "src": "^/(?!google309bb75b72291029\\.html$)(.*)\\.html/?$",
       "headers": {
         "Location": "/$1"
@@ -3924,6 +3931,66 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/duluth",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/duluth/",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/duluth.html",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/duluth.html/",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/duluth.html",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/duluth.html/",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/duluth.html",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/duluth.html/",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_duluth",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_duluth/",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_duluth.html",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_duluth.html/",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
     {
       "source": "/kitchen-exhaust-cleaning-atlanta-ga",
       "destination": "/hood-cleaning-atlanta-ga",
@@ -4931,12 +4998,12 @@
     },
     {
       "source": "/service-areas/duluth",
-      "destination": "/duluth",
+      "destination": "/hood-cleaning-duluth-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/duluth/",
-      "destination": "/duluth",
+      "destination": "/hood-cleaning-duluth-ga",
       "permanent": true
     },
     {
@@ -7281,12 +7348,12 @@
     },
     {
       "source": "/locations/duluth",
-      "destination": "/duluth",
+      "destination": "/hood-cleaning-duluth-ga",
       "permanent": true
     },
     {
       "source": "/locations/duluth/",
-      "destination": "/duluth",
+      "destination": "/hood-cleaning-duluth-ga",
       "permanent": true
     },
     {
