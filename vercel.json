@@ -19,7 +19,7 @@
     {
       "src": "^/old-service-areas__trashed/gwinnett-county(?:\\.html)?/?$",
       "headers": {
-        "Location": "/norcross"
+        "Location": "/hood-cleaning-norcross-ga"
       },
       "status": 301
     },
@@ -579,7 +579,7 @@
     {
       "src": "^/service-areas/cobb-county/sandy-springs/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/sandy-springs"
+        "Location": "/hood-cleaning-sandy-springs-ga"
       },
       "status": 301
     },
@@ -1181,7 +1181,7 @@
     {
       "src": "^/service-areas/sandy-springs/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/sandy-springs"
+        "Location": "/hood-cleaning-sandy-springs-ga"
       },
       "status": 301
     },
@@ -2119,7 +2119,7 @@
     {
       "src": "^/service-areas/norcross/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/norcross"
+        "Location": "/hood-cleaning-norcross-ga"
       },
       "status": 301
     },
@@ -2231,7 +2231,7 @@
     {
       "src": "^/service-areas/tucker/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/tucker"
+        "Location": "/hood-cleaning-tucker-ga"
       },
       "status": 301
     },
@@ -2483,7 +2483,7 @@
     {
       "src": "^/locations/norcross/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/norcross"
+        "Location": "/hood-cleaning-norcross-ga"
       },
       "status": 301
     },
@@ -2518,7 +2518,7 @@
     {
       "src": "^/locations/sandy-springs/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/sandy-springs"
+        "Location": "/hood-cleaning-sandy-springs-ga"
       },
       "status": 301
     },
@@ -2539,7 +2539,7 @@
     {
       "src": "^/locations/tucker/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/tucker"
+        "Location": "/hood-cleaning-tucker-ga"
       },
       "status": 301
     },
@@ -3715,7 +3715,7 @@
     {
       "src": "^/locations_norcross(?:\\.html)?/?$",
       "headers": {
-        "Location": "/norcross"
+        "Location": "/hood-cleaning-norcross-ga"
       },
       "status": 301
     },
@@ -3743,7 +3743,7 @@
     {
       "src": "^/locations_sandy-springs(?:\\.html)?/?$",
       "headers": {
-        "Location": "/sandy-springs"
+        "Location": "/hood-cleaning-sandy-springs-ga"
       },
       "status": 301
     },
@@ -3757,7 +3757,7 @@
     {
       "src": "^/locations_tucker(?:\\.html)?/?$",
       "headers": {
-        "Location": "/tucker"
+        "Location": "/hood-cleaning-tucker-ga"
       },
       "status": 301
     },
@@ -3888,6 +3888,27 @@
       "status": 301
     },
     {
+      "src": "^/norcross(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/hood-cleaning-norcross-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/sandy-springs(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/hood-cleaning-sandy-springs-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/tucker(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/hood-cleaning-tucker-ga"
+      },
+      "status": 301
+    },
+    {
       "src": "^/(?!google309bb75b72291029\\.html$)(.*)\\.html/?$",
       "headers": {
         "Location": "/$1"
@@ -3989,6 +4010,216 @@
     {
       "source": "/locations_duluth.html/",
       "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/norcross/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/norcross.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/norcross.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/norcross.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/norcross.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/norcross.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/norcross.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_norcross",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_norcross/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_norcross.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_norcross.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/old-service-areas__trashed/gwinnett-county",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/old-service-areas__trashed/gwinnett-county/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/old-service-areas__trashed/gwinnett-county.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/old-service-areas__trashed/gwinnett-county.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/sandy-springs/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_sandy-springs/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/cobb-county/sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/cobb-county/sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/tucker/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/tucker.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/tucker.html/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/tucker.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/tucker.html/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/tucker.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/tucker.html/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_tucker",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_tucker/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_tucker.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_tucker.html/",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
@@ -4778,12 +5009,12 @@
     },
     {
       "source": "/service-areas/cobb-county/sandy-springs",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/sandy-springs/",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
@@ -5638,12 +5869,12 @@
     },
     {
       "source": "/service-areas/sandy-springs",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/sandy-springs/",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
@@ -6978,12 +7209,12 @@
     },
     {
       "source": "/service-areas/norcross",
-      "destination": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/norcross/",
-      "destination": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
       "permanent": true
     },
     {
@@ -7138,12 +7369,12 @@
     },
     {
       "source": "/service-areas/tucker",
-      "destination": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/tucker/",
-      "destination": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
@@ -7498,12 +7729,12 @@
     },
     {
       "source": "/locations/norcross",
-      "destination": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
       "permanent": true
     },
     {
       "source": "/locations/norcross/",
-      "destination": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
       "permanent": true
     },
     {
@@ -7548,12 +7779,12 @@
     },
     {
       "source": "/locations/sandy-springs",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
       "source": "/locations/sandy-springs/",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
@@ -7578,12 +7809,12 @@
     },
     {
       "source": "/locations/tucker",
-      "destination": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
       "source": "/locations/tucker/",
-      "destination": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
