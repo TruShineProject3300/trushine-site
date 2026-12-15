@@ -3888,6 +3888,52 @@
       "status": 301
     },
     {
+      "src": "^/week-aug25-31/blog/proof-before-we-leave(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/blog"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/trushine-content/blog/one-vendor-kitchen-compliance(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/services"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/sep1-blog/standard-every-market-2026(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/blog"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/full-week/blogs/blog2_field_report(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/blog"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/full-week/blogs/blog3_two_inspectors(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/blog"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/full-week/blogs/blog4_uco_esg(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/solutions/uco-management"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/(?:city-pages-seo-v2|kitchen-compliance-2026-seo-pages|sep1-city-pages|week-aug25-31|trushine-content|full-week|sep1-blog)(?:/.*)?$",
+      "dest": "/api/gone"
+    },
+    {
       "src": "^/(?!google309bb75b72291029\\.html$)(.*)\\.html/?$",
       "headers": {
         "Location": "/$1"
@@ -3931,6 +3977,36 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/week-aug25-31/blog/proof-before-we-leave",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/trushine-content/blog/one-vendor-kitchen-compliance",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/sep1-blog/standard-every-market-2026",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/full-week/blogs/blog2_field_report",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/full-week/blogs/blog3_two_inspectors",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/full-week/blogs/blog4_uco_esg",
+      "destination": "/solutions/uco-management",
+      "permanent": true
+    },
     {
       "source": "/duluth",
       "destination": "/hood-cleaning-duluth-ga",

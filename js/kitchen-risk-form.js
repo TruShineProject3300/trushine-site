@@ -32,10 +32,24 @@
   iframe.setAttribute("data-layout-iframe-id", iframe.id);
   iframe.setAttribute("data-form-id", id);
   iframe.title = title;
-  mount.className = "kr-embed";
-  mount.textContent = "";
-  mount.appendChild(iframe);
-  script = document.createElement("script");
-  script.src = "https://link.msgsndr.com/js/form_embed.js";
-  mount.appendChild(script);
+  function mountForm() {
+    mount.className = "kr-embed";
+    mount.textContent = "";
+    mount.appendChild(iframe);
+    script = document.createElement("script");
+    script.src = "https://link.msgsndr.com/js/form_embed.js";
+    mount.appendChild(script);
+  }
+  if (!("IntersectionObserver" in window)) {
+    mountForm();
+    return;
+  }
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      mountForm();
+      observer.disconnect();
+    });
+  }, { rootMargin: "600px 0px" });
+  observer.observe(mount);
 })();
