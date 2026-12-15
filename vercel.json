@@ -4021,6 +4021,13 @@
       "status": 301
     },
     {
+      "src": "^/hood-cleaning-atlanta-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-atlanta-ga"
+      },
+      "status": 301
+    },
+    {
       "src": "^/week-aug25-31/blog/proof-before-we-leave(?:\\.html)?/?$",
       "headers": {
         "Location": "/blog"
