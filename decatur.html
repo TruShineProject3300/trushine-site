@@ -37,7 +37,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"TruShine Services: Decatur","url":"https://trushineservice.com/decatur","telephone":"+1-678-751-8871","email":"info@trushineservice.com","address":{"@type":"PostalAddress","addressLocality":"Decatur","addressRegion":"GA","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":33.7748,"longitude":-84.2963},"areaServed":[{"@type":"City","name":"Brookhaven"},{"@type":"City","name":"Chamblee"},{"@type":"City","name":"Dunwoody"},{"@type":"City","name":"Tucker"},{"@type":"City","name":"Stone Mountain"},{"@type":"City","name":"Doraville"}]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"TruShine Services","url":"https://trushineservice.com/decatur","telephone":"+1-678-751-8871","email":"info@trushineservice.com","address":{"@type":"PostalAddress","addressLocality":"Decatur","addressRegion":"GA","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":33.7748,"longitude":-84.2963},"areaServed":[{"@type":"City","name":"Brookhaven"},{"@type":"City","name":"Chamblee"},{"@type":"City","name":"Dunwoody"},{"@type":"City","name":"Tucker"},{"@type":"City","name":"Stone Mountain"},{"@type":"City","name":"Doraville"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What kitchen compliance services does TruShine provide in Decatur?","acceptedAnswer":{"@type":"Answer","text":"TruShine provides seven integrated kitchen compliance services in Decatur: NFPA 96 hood cleaning and installation, fire suppression inspection through our licensed fire protection partner, grease trap pumping, UCO management, commercial deep cleaning, restaurant janitorial programs, and drain jetting. All services include digital compliance documentation."}},{"@type":"Question","name":"How much does hood cleaning cost in Decatur?","acceptedAnswer":{"@type":"Answer","text":"Hood cleaning cost in Decatur depends on hood length, number of fans, and roof access. Every quote includes full NFPA 96 compliant cleaning from rooftop fan to kitchen hood with digital compliance documentation."}}]}
@@ -441,7 +441,23 @@ input:focus,textarea:focus,select:focus{background:rgba(255,255,255,.12)!importa
         }
       }
     ]
-  }
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ]
 }</script>
 <script src="/js/ts-tracking.js" defer></script>
 </head>
@@ -460,7 +476,7 @@ input:focus,textarea:focus,select:focus{background:rgba(255,255,255,.12)!importa
 <div class="hero-ov"></div>
 <div class="hero-inner">
 <div>
-<nav class="bread" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/locations/atlanta">Georgia</a><span>›</span><span class="cur">Decatur</span></nav>
+<nav class="bread" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/atlanta">Georgia</a><span>›</span><span class="cur">Decatur</span></nav>
 <h1>DeKalb County Kitchens Are Under the Microscope. TruShine Keeps You <em>Clean.</em></h1>
 <p class="hero-desc">DeKalb County health department doesn't miss details, and neither do we. From the restaurants on Decatur Square to the kitchens along Memorial Drive, TruShine manages all eight compliance services so your DeKalb County kitchen passes every inspection without scrambling. Decatur is a short drive from the city; for the Atlanta head term, see <a href="/hood-cleaning-atlanta-ga" style="color:#51C8E0">hood cleaning Atlanta GA</a>.</p>
 <div class="hero-ctas">
@@ -480,7 +496,7 @@ input:focus,textarea:focus,select:focus{background:rgba(255,255,255,.12)!importa
 <section class="sec sec-deep sec-border" id="services">
 <div class="mw">
 <div class="ey">Decatur Services</div>
-<h2 class="st">Seven Services. One Vendor. Total Kitchen Protection in Decatur.</h2>
+<h2 class="st">Seven Services. Total Kitchen Protection in Decatur.</h2>
 <p class="sd">Every service available à la carte or bundled. All include digital compliance documentation.</p>
 <div class="scope-grid" style="margin-top:48px">
 <a href="/solutions/hood-cleaning" class="scope-card" style="text-decoration:none;color:inherit"><div class="scope-icon" style="background:rgba(248,113,113,.08)"><svg viewBox="0 0 24 24" stroke="#F87171"><path d="M12 12c2-2.96 0-7-1-8 0 3.038-1.773 4.741-3 6-1.226 1.26-2 3.24-2 5a6 6 0 1012 0c0-1.532-1.056-3.94-2-5-1.786 3-2.791 3-4 2z"/></svg></div><h3>Hood Cleaning, Installation & Repair</h3><p>NFPA 96 cleaning + installation + repair.</p></a>
@@ -719,7 +735,7 @@ function scShowResults(score, name, biz){
     +'<h3 style="font-family:\'Oswald\',sans-serif;font-size:26px;font-weight:800;margin-bottom:10px">Close Every Gap: Free On-Site Assessment</h3>'
     +'<p style="font-size:13px;color:rgba(255,255,255,.5);line-height:1.6;margin-bottom:20px">A TruShine compliance specialist will walk your kitchen, document every gap, and deliver a complete remediation plan, no cost, no commitment.</p>'
     +'<a href="#bottom-form" style="display:inline-block;background:'+col+';color:'+(score>=8?'#060E1F':'#fff')+';border-radius:8px;padding:14px 32px;font-size:14px;font-weight:700;text-decoration:none">Schedule Free Assessment →</a>'
-    +'<div style="font-size:11px;color:rgba(255,255,255,.3);margin-top:10px">We respond the same business day. Available 7 days</div></div>';
+    +'<div style="font-size:11px;color:rgba(255,255,255,.3);margin-top:10px">We'll call you back to schedule.</div></div>';
   document.getElementById('sc-results').innerHTML=html;
   document.getElementById('sc-results').style.display='block';
 }
@@ -732,10 +748,9 @@ function scShowResults(score, name, biz){
 <div><div class="ey">Get Started in Decatur</div><h2 class="st" style="font-size:36px">Your Decatur Kitchen Could Be Inspection-Ready Within 48 Hours.</h2><p class="sd" style="margin-top:16px">Schedule a free facility assessment. We walk your kitchen, identify every compliance gap, and deliver transparent pricing. No obligation.</p></div>
 <div id="ts-form-wrap" data-source="TruShine Website - Decatur">
 <h2 style="font-size:22px;font-weight:700;color:var(--w);margin-bottom:6px">Request Your Free Assessment</h2>
-<p style="font-size:14px;color:var(--m);margin-bottom:20px;line-height:1.6">Takes 30 seconds. We respond the same business day.</p>
+<p style="font-size:14px;color:var(--m);margin-bottom:20px;line-height:1.6">Request a free assessment. We'll call you back to schedule.</p>
 <div style="min-height:884px">
-<iframe src="https://api.leadconnectorhq.com/widget/form/dPdE5irmCkay76sedBDl" style="width:100%;height:884px;border:none;border-radius:8px" id="inline-dPdE5irmCkay76sedBDl-hero" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="TruShine Website - Decatur" data-height="884" data-layout-iframe-id="inline-dPdE5irmCkay76sedBDl-hero" data-form-id="dPdE5irmCkay76sedBDl" title="Request Your Free Assessment"></iframe>
-<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+<iframe data-ts-lazy-src="https://api.leadconnectorhq.com/widget/form/dPdE5irmCkay76sedBDl" style="width:100%;height:884px;border:none;border-radius:8px" id="inline-dPdE5irmCkay76sedBDl-hero" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="TruShine Website - Decatur" data-height="884" data-layout-iframe-id="inline-dPdE5irmCkay76sedBDl-hero" data-form-id="dPdE5irmCkay76sedBDl" title="Request Your Free Assessment"></iframe>
 </div>
 </div>
 </div>
@@ -746,11 +761,11 @@ function scShowResults(score, name, biz){
 <div style="max-width:700px;margin:0 auto">
 <div style="text-align:center;margin-bottom:24px">
 <h2 style="font-size:24px;font-weight:700;color:#fff;margin:0 0 6px">Request Your Free Assessment</h2>
-<p style="color:rgba(255,255,255,.5);font-size:13px;margin:0">Takes 30 seconds. We respond the same business day.</p>
+<p style="color:rgba(255,255,255,.5);font-size:13px;margin:0">Request a free assessment. We'll call you back to schedule.</p>
 </div>
 <div style="min-height:884px">
 <iframe
-    src="https://api.leadconnectorhq.com/widget/form/dPdE5irmCkay76sedBDl"
+    data-ts-lazy-src="https://api.leadconnectorhq.com/widget/form/dPdE5irmCkay76sedBDl"
     style="width:100%;height:100%;border:none;border-radius:1px"
     id="inline-dPdE5irmCkay76sedBDl" 
     data-layout="{'id':'INLINE'}"
@@ -767,15 +782,14 @@ function scShowResults(score, name, biz){
     title="Request Your Free Assessment"
         >
 </iframe>
-<script src="https://link.msgsndr.com/js/form_embed.js"></script>
 </div>
 </div>
 </section>
 <footer class="foot"><div class="foot-grid">
 <div><a href="/" class="logo"><span class="logo-tru">Tru</span><span class="logo-shine">Shine</span></a><p class="foot-desc">Kitchen compliance platform. 8 services. Total protection.</p></div>
 <div class="foot-col"><h4>Solutions</h4><a href="/solutions/hood-cleaning">Hood Cleaning</a><a href="/solutions/fire-suppression">Fire Suppression</a><a href="/solutions/grease-trap">Grease Trap</a><a href="/solutions/uco-management">UCO Management</a><a href="/solutions/deep-cleaning">Deep Cleaning</a><a href="/solutions/janitorial">Restaurant Janitorial</a><a href="/solutions/drain-jetting">Drain Jetting</a></div>
-<div class="foot-col"><h4>Georgia</h4><a href="/locations/atlanta">Atlanta</a><a href="/locations/marietta">Marietta</a><a href="/locations/decatur">Decatur</a><a href="/locations/alpharetta">Alpharetta</a><a href="/hood-cleaning-norcross-ga">Norcross</a><a href="/locations/kennesaw">Kennesaw</a></div>
-<div class="foot-col"><h4>Southeast</h4><a href="/locations/charlotte">Charlotte, NC</a><a href="/locations/raleigh">Raleigh, NC</a><a href="/locations/greenville">Greenville, SC</a><a href="/locations/nashville">Nashville, TN</a></div>
+<div class="foot-col"><h4>Georgia</h4><a href="/atlanta">Atlanta</a><a href="/marietta">Marietta</a><a href="/decatur">Decatur</a><a href="/alpharetta">Alpharetta</a><a href="/hood-cleaning-norcross-ga">Norcross</a><a href="/kennesaw">Kennesaw</a></div>
+<div class="foot-col"><h4>Southeast</h4><a href="/charlotte">Charlotte, NC</a><a href="/raleigh">Raleigh, NC</a><a href="/greenville">Greenville, SC</a><a href="/nashville">Nashville, TN</a></div>
 </div>
 <div class="foot-btm"><p>© 2026 TruShine Services, LLC.</p><div class="foot-addr">6500 McDonough Dr, Suite A-4, Norcross, GA 30093 · info@trushineservice.com · <a href="tel:+16787518871">(678) 751-8871</a></div></div>
 </footer>
@@ -823,7 +837,7 @@ var msgs=[{role:"assistant",content:WELCOME}];
 var isOpen=false,loading=false,leadSent=false,showQA=true;
 var root=document.getElementById("shine-root");
 
-root.innerHTML='<div class="sh-bubble" id="sh-bub"><button class="sh-fab" id="sh-fab">\u2728</button></div><div class="sh-win" id="sh-win"><div class="sh-hd"><div style="display:flex;align-items:center;gap:10px"><div style="width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#40C8E0,#1B4BA0);display:flex;align-items:center;justify-content:center;font-size:16px">\u2728</div><div><div style="font-size:14px;font-weight:700;color:#fff">Shine</div><div style="font-size:10px;color:#34D399">\u25cf Online \u2022 English & Espa\u00f1ol</div></div></div><div style="display:flex;gap:4px"><a href="tel:+16787518871" style="padding:6px 10px;background:rgba(64,200,224,.1);border:1px solid rgba(64,200,224,.12);border-radius:6px;color:#40C8E0;font-size:11px;font-weight:600;text-decoration:none">\ud83d\udcde Call</a><button id="sh-close" style="background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;font-size:18px;padding:4px 8px">\u2715</button></div></div><div class="sh-msgs" id="sh-msgs"></div><div class="sh-qa" id="sh-qa"></div><div class="sh-ok" id="sh-ok"><span style="width:6px;height:6px;border-radius:50%;background:#34D399"></span><span>Info captured. We respond the same business day.</span></div><div class="sh-inp"><input id="sh-input" placeholder="Ask about services, scheduling, or a free assessment..."><button id="sh-send">\u2191</button></div><div class="sh-ft"><span>Powered by Shine \u2022 TruShine Services</span><span>\ud83d\udd12 Secure</span></div></div>';
+root.innerHTML='<div class="sh-bubble" id="sh-bub"><button class="sh-fab" id="sh-fab">\u2728</button></div><div class="sh-win" id="sh-win"><div class="sh-hd"><div style="display:flex;align-items:center;gap:10px"><div style="width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#40C8E0,#1B4BA0);display:flex;align-items:center;justify-content:center;font-size:16px">\u2728</div><div><div style="font-size:14px;font-weight:700;color:#fff">Shine</div><div style="font-size:10px;color:#34D399">\u25cf Online \u2022 English & Espa\u00f1ol</div></div></div><div style="display:flex;gap:4px"><a href="tel:+16787518871" style="padding:6px 10px;background:rgba(64,200,224,.1);border:1px solid rgba(64,200,224,.12);border-radius:6px;color:#40C8E0;font-size:11px;font-weight:600;text-decoration:none">\ud83d\udcde Call</a><button id="sh-close" style="background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;font-size:18px;padding:4px 8px">\u2715</button></div></div><div class="sh-msgs" id="sh-msgs"></div><div class="sh-qa" id="sh-qa"></div><div class="sh-ok" id="sh-ok"><span style="width:6px;height:6px;border-radius:50%;background:#34D399"></span><span>Info captured. We'll call you back to schedule.</span></div><div class="sh-inp"><input id="sh-input" placeholder="Ask about services, scheduling, or a free assessment..."><button id="sh-send">\u2191</button></div><div class="sh-ft"><span>Powered by Shine \u2022 TruShine Services</span><span>\ud83d\udd12 Secure</span></div></div>';
 
 var QA=[
 {l:"\u2705 Get a free assessment",m:"I want to get a free kitchen assessment"},
@@ -861,7 +875,7 @@ msgs.push({role:"assistant",content:reply});
 loading=false;render();
 captureLead();
 }).catch(function(){
-msgs.push({role:"assistant",content:"Connection issue. Call us at (678) 751-8871, available 24/7 for emergencies!"});
+msgs.push({role:"assistant",content:"Connection issue. Call us at (678) 751-8871. We'll call you back to schedule."});
 loading=false;render();
 });
 };
@@ -919,5 +933,7 @@ render();
 
 <a href="tel:+16787518871" class="ts-sticky-call" data-track="sticky-call">Call Now</a>
 <style>.ts-sticky-call{display:none}@media(max-width:768px){.ts-sticky-call{display:inline-flex;align-items:center;justify-content:center;position:fixed;z-index:80;left:12px;bottom:172px;white-space:nowrap;min-height:44px;padding:12px 16px;border-radius:999px;background:#40C8E0;color:#050B18;font:700 14px/1 'DM Sans',system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}.ts-sticky-call:focus{outline:2px solid #fff;outline-offset:3px}}</style>
+<noscript><p><a href="/assessment">Request an assessment</a></p></noscript>
+<script src="/js/lazy-lead-form.js" defer></script>
 </body>
 </html>

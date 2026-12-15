@@ -284,7 +284,7 @@ footer a:hover{color:var(--w)}
     <div style="display:flex;flex-direction:column;gap:16px">
       <div style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:20px;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:flex-start">
         <div style="font-size:24px;font-weight:800;color:#51C8E0;text-align:center;padding-top:4px">01</div>
-        <div><div style="font-size:15px;font-weight:700;margin-bottom:6px">Missing or outdated hood cleaning documentation</div><div style="font-size:14px;color:var(--dm)">The #1 reason for hood-related violations. The hood may be clean but without a CASR report on-site, it fails inspection. Fix: ensure your cleaning provider delivers documentation the same day as service.</div></div>
+        <div><div style="font-size:15px;font-weight:700;margin-bottom:6px">Missing or outdated hood cleaning documentation</div><div style="font-size:14px;color:var(--dm)">The #1 reason for hood-related violations. The hood may be clean but without a CASR report on-site, it fails inspection. Fix: ensure your cleaning provider delivers documentation with the service visit.</div></div>
       </div>
       <div style="background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:20px;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:flex-start">
         <div style="font-size:24px;font-weight:800;color:#51C8E0;text-align:center;padding-top:4px">02</div>
@@ -339,15 +339,14 @@ footer a:hover{color:var(--w)}
   <div class="form-inner">
     <div class="ey" style="text-align:center">Get Compliant</div>
     <h2 class="st" style="text-align:center;font-size:24px">Schedule Your Free Kitchen Compliance Assessment</h2>
-    <p style="text-align:center;color:var(--dm);margin-bottom:28px;font-size:14px">We respond the same business day. No commitment required.</p>
+    <p style="text-align:center;color:var(--dm);margin-bottom:28px;font-size:14px">We'll call you back to schedule. No commitment required.</p>
     <div style="min-height:884px">
-<iframe src="https://api.leadconnectorhq.com/widget/form/dPdE5irmCkay76sedBDl" style="width:100%;height:884px;border:none;border-radius:8px" id="inline-dPdE5irmCkay76sedBDl" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="TruShine Website" data-height="884" data-layout-iframe-id="inline-dPdE5irmCkay76sedBDl" data-form-id="dPdE5irmCkay76sedBDl" title="Request Your Free Assessment"></iframe>
-<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+<iframe data-ts-lazy-src="https://api.leadconnectorhq.com/widget/form/dPdE5irmCkay76sedBDl" style="width:100%;height:884px;border:none;border-radius:8px" id="inline-dPdE5irmCkay76sedBDl" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="TruShine Website" data-height="884" data-layout-iframe-id="inline-dPdE5irmCkay76sedBDl" data-form-id="dPdE5irmCkay76sedBDl" title="Request Your Free Assessment"></iframe>
 </div>
     <div id="ts-confirm" style="display:none;text-align:center;padding:32px">
       <div style="font-size:44px;margin-bottom:12px">✓</div>
       <h3 style="margin-bottom:8px">Request Received</h3>
-      <p style="color:var(--dm)">We respond the same business day.</p>
+      <p style="color:var(--dm)">We'll call you back to schedule.</p>
     </div>
   </div>
 </div>
@@ -356,7 +355,7 @@ footer a:hover{color:var(--w)}
   <div class="ft-grid">
     <div>
       <div style="font-size:20px;font-weight:800;margin-bottom:8px">Tru<span style="color:#51C8E0">Shine</span> Services</div>
-      <p style="font-size:13px;color:var(--dm)">One Vendor. Total Kitchen Compliance. 6 States.</p>
+      <p style="font-size:13px;color:var(--dm)">Total Kitchen Compliance. 6 States.</p>
       <p style="margin-top:12px;font-size:13px"><a href="tel:+16787518871" style="color:#51C8E0">📞 678-751-8871</a></p><p style="margin-top:8px;font-size:12px;line-height:1.5">Norcross: 6500 McDonough Dr, Suite A-4, Norcross, GA 30093, <a href="tel:+16787518871">(678) 751-8871</a><br>Winston-Salem: 1136 Louise Rd, Ste 115, Winston-Salem, NC 27107, <a href="tel:+17049707290">(704) 970-7290</a></p>
     </div>
     <div>
@@ -419,5 +418,7 @@ async function submitForm(e) {
   document.getElementById('ts-confirm').style.display='block';
 }
 </script>
+<noscript><p><a href="/assessment">Request an assessment</a></p></noscript>
+<script src="/js/lazy-lead-form.js" defer></script>
 </body>
 </html>

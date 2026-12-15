@@ -118,7 +118,7 @@
       </div>
       <div id="shine-messages"></div>
       <div id="shine-quick"></div>
-      <div id="shine-captured"><span></span><span>Info captured. We respond the same business day.</span></div>
+      <div id="shine-captured"><span></span><span>Info captured. We'll call you back to schedule.</span></div>
       <div id="shine-input-area">
         <input id="shine-input" placeholder="Ask about services, scheduling, or a free assessment..." />
         <button id="shine-send">
@@ -189,7 +189,7 @@
       // Auto-capture lead
       checkAndCaptureLead();
     } catch(e) {
-      messages.push({ role: "assistant", content: "Connection issue. Call us at (678) 751-8871, available 24/7 for emergencies!" });
+      messages.push({ role: "assistant", content: "Connection issue. Call us at (678) 751-8871. We'll call you back to schedule." });
     }
     loading = false;
     renderMessages();
