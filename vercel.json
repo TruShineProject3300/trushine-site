@@ -19,7 +19,7 @@
     {
       "src": "^/old-service-areas__trashed/gwinnett-county(?:\\.html)?/?$",
       "headers": {
-        "Location": "/norcross"
+        "Location": "/hood-cleaning-norcross-ga"
       },
       "status": 301
     },
@@ -579,7 +579,7 @@
     {
       "src": "^/service-areas/cobb-county/sandy-springs/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/sandy-springs"
+        "Location": "/hood-cleaning-sandy-springs-ga"
       },
       "status": 301
     },
@@ -1181,7 +1181,7 @@
     {
       "src": "^/service-areas/sandy-springs/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/sandy-springs"
+        "Location": "/hood-cleaning-sandy-springs-ga"
       },
       "status": 301
     },
@@ -2119,7 +2119,7 @@
     {
       "src": "^/service-areas/norcross/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/norcross"
+        "Location": "/hood-cleaning-norcross-ga"
       },
       "status": 301
     },
@@ -2231,7 +2231,7 @@
     {
       "src": "^/service-areas/tucker/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/tucker"
+        "Location": "/hood-cleaning-tucker-ga"
       },
       "status": 301
     },
@@ -2483,7 +2483,7 @@
     {
       "src": "^/locations/norcross/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/norcross"
+        "Location": "/hood-cleaning-norcross-ga"
       },
       "status": 301
     },
@@ -2518,7 +2518,7 @@
     {
       "src": "^/locations/sandy-springs/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/sandy-springs"
+        "Location": "/hood-cleaning-sandy-springs-ga"
       },
       "status": 301
     },
@@ -2539,7 +2539,7 @@
     {
       "src": "^/locations/tucker/?(?:\\.html)?/?$",
       "headers": {
-        "Location": "/tucker"
+        "Location": "/hood-cleaning-tucker-ga"
       },
       "status": 301
     },
@@ -3715,7 +3715,7 @@
     {
       "src": "^/locations_norcross(?:\\.html)?/?$",
       "headers": {
-        "Location": "/norcross"
+        "Location": "/hood-cleaning-norcross-ga"
       },
       "status": 301
     },
@@ -3743,7 +3743,7 @@
     {
       "src": "^/locations_sandy-springs(?:\\.html)?/?$",
       "headers": {
-        "Location": "/sandy-springs"
+        "Location": "/hood-cleaning-sandy-springs-ga"
       },
       "status": 301
     },
@@ -3757,7 +3757,7 @@
     {
       "src": "^/locations_tucker(?:\\.html)?/?$",
       "headers": {
-        "Location": "/tucker"
+        "Location": "/hood-cleaning-tucker-ga"
       },
       "status": 301
     },
@@ -3888,6 +3888,139 @@
       "status": 301
     },
     {
+      "src": "^/norcross(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/hood-cleaning-norcross-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/sandy-springs(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/hood-cleaning-sandy-springs-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/tucker(?:\\.html)?/?$",
+      "headers": {
+        "Location": "/hood-cleaning-tucker-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-duluth-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-duluth-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/es/limpieza-de-campanas-duluth-ga\\.html/?$",
+      "headers": {
+        "Location": "/es/limpieza-de-campanas-duluth-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-sandy-springs-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-sandy-springs-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/es/limpieza-de-campanas-sandy-springs-ga\\.html/?$",
+      "headers": {
+        "Location": "/es/limpieza-de-campanas-sandy-springs-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-tucker-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-tucker-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/es/limpieza-de-campanas-tucker-ga\\.html/?$",
+      "headers": {
+        "Location": "/es/limpieza-de-campanas-tucker-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-chamblee-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-chamblee-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/es/limpieza-de-campanas-chamblee-ga\\.html/?$",
+      "headers": {
+        "Location": "/es/limpieza-de-campanas-chamblee-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-norcross-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-norcross-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/es/limpieza-de-campanas-norcross-ga\\.html/?$",
+      "headers": {
+        "Location": "/es/limpieza-de-campanas-norcross-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-dunwoody-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-dunwoody-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/es/limpieza-de-campanas-dunwoody-ga\\.html/?$",
+      "headers": {
+        "Location": "/es/limpieza-de-campanas-dunwoody-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-peachtree-corners-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-peachtree-corners-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/es/limpieza-de-campanas-peachtree-corners-ga\\.html/?$",
+      "headers": {
+        "Location": "/es/limpieza-de-campanas-peachtree-corners-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/hood-cleaning-johns-creek-ga\\.html/?$",
+      "headers": {
+        "Location": "/hood-cleaning-johns-creek-ga"
+      },
+      "status": 301
+    },
+    {
+      "src": "^/es/limpieza-de-campanas-johns-creek-ga\\.html/?$",
+      "headers": {
+        "Location": "/es/limpieza-de-campanas-johns-creek-ga"
+      },
+      "status": 301
+    },
+    {
       "src": "^/week-aug25-31/blog/proof-before-we-leave(?:\\.html)?/?$",
       "headers": {
         "Location": "/blog"
@@ -3972,6 +4105,214 @@
         {
           "key": "X-Frame-Options",
           "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
+      "source": "/hood-cleaning-duluth-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/hood-cleaning-duluth-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/limpieza-de-campanas-duluth-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/es/limpieza-de-campanas-duluth-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/hood-cleaning-sandy-springs-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/hood-cleaning-sandy-springs-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/limpieza-de-campanas-sandy-springs-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/es/limpieza-de-campanas-sandy-springs-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/hood-cleaning-tucker-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/hood-cleaning-tucker-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/limpieza-de-campanas-tucker-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/es/limpieza-de-campanas-tucker-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/hood-cleaning-chamblee-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/hood-cleaning-chamblee-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/limpieza-de-campanas-chamblee-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/es/limpieza-de-campanas-chamblee-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/hood-cleaning-norcross-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/hood-cleaning-norcross-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/limpieza-de-campanas-norcross-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/es/limpieza-de-campanas-norcross-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/hood-cleaning-dunwoody-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/hood-cleaning-dunwoody-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/limpieza-de-campanas-dunwoody-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/es/limpieza-de-campanas-dunwoody-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/hood-cleaning-peachtree-corners-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/hood-cleaning-peachtree-corners-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/limpieza-de-campanas-peachtree-corners-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/es/limpieza-de-campanas-peachtree-corners-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/hood-cleaning-johns-creek-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/hood-cleaning-johns-creek-ga>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/es/limpieza-de-campanas-johns-creek-ga",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline"
+        },
+        {
+          "key": "Link",
+          "value": "<https://trushineservice.com/es/limpieza-de-campanas-johns-creek-ga>; rel=\"canonical\""
         }
       ]
     }
@@ -4065,6 +4406,216 @@
     {
       "source": "/locations_duluth.html/",
       "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/norcross/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/norcross.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/norcross.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/norcross.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/norcross.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/norcross.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/norcross.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_norcross",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_norcross/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_norcross.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_norcross.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/old-service-areas__trashed/gwinnett-county",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/old-service-areas__trashed/gwinnett-county/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/old-service-areas__trashed/gwinnett-county.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/old-service-areas__trashed/gwinnett-county.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/sandy-springs/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_sandy-springs/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/cobb-county/sandy-springs.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/cobb-county/sandy-springs.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/tucker/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/tucker.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/tucker.html/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/tucker.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas/tucker.html/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/tucker.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations/tucker.html/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_tucker",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_tucker/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_tucker.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/locations_tucker.html/",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
@@ -4854,12 +5405,12 @@
     },
     {
       "source": "/service-areas/cobb-county/sandy-springs",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/cobb-county/sandy-springs/",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
@@ -5714,12 +6265,12 @@
     },
     {
       "source": "/service-areas/sandy-springs",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/sandy-springs/",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
@@ -7054,12 +7605,12 @@
     },
     {
       "source": "/service-areas/norcross",
-      "destination": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/norcross/",
-      "destination": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
       "permanent": true
     },
     {
@@ -7214,12 +7765,12 @@
     },
     {
       "source": "/service-areas/tucker",
-      "destination": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
       "source": "/service-areas/tucker/",
-      "destination": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
@@ -7574,12 +8125,12 @@
     },
     {
       "source": "/locations/norcross",
-      "destination": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
       "permanent": true
     },
     {
       "source": "/locations/norcross/",
-      "destination": "/norcross",
+      "destination": "/hood-cleaning-norcross-ga",
       "permanent": true
     },
     {
@@ -7624,12 +8175,12 @@
     },
     {
       "source": "/locations/sandy-springs",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
       "source": "/locations/sandy-springs/",
-      "destination": "/sandy-springs",
+      "destination": "/hood-cleaning-sandy-springs-ga",
       "permanent": true
     },
     {
@@ -7654,12 +8205,12 @@
     },
     {
       "source": "/locations/tucker",
-      "destination": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
       "source": "/locations/tucker/",
-      "destination": "/tucker",
+      "destination": "/hood-cleaning-tucker-ga",
       "permanent": true
     },
     {
@@ -8115,6 +8666,166 @@
     {
       "source": "/orlando/",
       "destination": "/solutions/hood-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-duluth-ga.html",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-duluth-ga.html/",
+      "destination": "/hood-cleaning-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-duluth-ga.html",
+      "destination": "/es/limpieza-de-campanas-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-duluth-ga.html/",
+      "destination": "/es/limpieza-de-campanas-duluth-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-sandy-springs-ga.html",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-sandy-springs-ga.html/",
+      "destination": "/hood-cleaning-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-sandy-springs-ga.html",
+      "destination": "/es/limpieza-de-campanas-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-sandy-springs-ga.html/",
+      "destination": "/es/limpieza-de-campanas-sandy-springs-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-tucker-ga.html",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-tucker-ga.html/",
+      "destination": "/hood-cleaning-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-tucker-ga.html",
+      "destination": "/es/limpieza-de-campanas-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-tucker-ga.html/",
+      "destination": "/es/limpieza-de-campanas-tucker-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-chamblee-ga.html",
+      "destination": "/hood-cleaning-chamblee-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-chamblee-ga.html/",
+      "destination": "/hood-cleaning-chamblee-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-chamblee-ga.html",
+      "destination": "/es/limpieza-de-campanas-chamblee-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-chamblee-ga.html/",
+      "destination": "/es/limpieza-de-campanas-chamblee-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-norcross-ga.html",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-norcross-ga.html/",
+      "destination": "/hood-cleaning-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-norcross-ga.html",
+      "destination": "/es/limpieza-de-campanas-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-norcross-ga.html/",
+      "destination": "/es/limpieza-de-campanas-norcross-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-dunwoody-ga.html",
+      "destination": "/hood-cleaning-dunwoody-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-dunwoody-ga.html/",
+      "destination": "/hood-cleaning-dunwoody-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-dunwoody-ga.html",
+      "destination": "/es/limpieza-de-campanas-dunwoody-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-dunwoody-ga.html/",
+      "destination": "/es/limpieza-de-campanas-dunwoody-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-peachtree-corners-ga.html",
+      "destination": "/hood-cleaning-peachtree-corners-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-peachtree-corners-ga.html/",
+      "destination": "/hood-cleaning-peachtree-corners-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-peachtree-corners-ga.html",
+      "destination": "/es/limpieza-de-campanas-peachtree-corners-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-peachtree-corners-ga.html/",
+      "destination": "/es/limpieza-de-campanas-peachtree-corners-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-johns-creek-ga.html",
+      "destination": "/hood-cleaning-johns-creek-ga",
+      "permanent": true
+    },
+    {
+      "source": "/hood-cleaning-johns-creek-ga.html/",
+      "destination": "/hood-cleaning-johns-creek-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-johns-creek-ga.html",
+      "destination": "/es/limpieza-de-campanas-johns-creek-ga",
+      "permanent": true
+    },
+    {
+      "source": "/es/limpieza-de-campanas-johns-creek-ga.html/",
+      "destination": "/es/limpieza-de-campanas-johns-creek-ga",
       "permanent": true
     }
   ]
