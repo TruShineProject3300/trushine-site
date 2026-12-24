@@ -34,6 +34,17 @@
 (function () {
   "use strict";
   try {
+    if (!document.querySelector('script[src="/js/holiday-banner.js"]')) {
+      var holidayBanner = document.createElement("script");
+      holidayBanner.src = "/js/holiday-banner.js";
+      holidayBanner.defer = true;
+      (document.head || document.documentElement).appendChild(holidayBanner);
+    }
+  } catch (err) {}
+})();
+(function () {
+  "use strict";
+  try {
     var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid"];
     var STORE_KEY = "ts_ft_v1";
     var MAX_AGE = 90 * 24 * 60 * 60 * 1000;
