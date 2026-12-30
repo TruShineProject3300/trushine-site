@@ -10,13 +10,16 @@
 //   GHL_API_VERSION    API version header, defaults to 2021-07-28
 //
 // Response contract (the browser relies on it):
-//   200 { success: true, contactId }   the contact exists in GHL
+//   200 { success: true }              GHL accepted the lead
 //   4xx/5xx { success: false, error }  nothing was created, show an error
 //
-// A lead is reported as success only after GHL accepted the contact (or
-// reported it as an existing duplicate). Lead detail that has no dedicated
-// field (service, locations, message, score, page and attribution) is also
-// saved as a contact note, so nothing depends on custom fields existing.
+// A lead is reported as success only after GHL accepted the contact or
+// reported the email or phone as an existing duplicate. The caller is
+// anonymous, so a duplicate gets the same response as a new contact and the
+// existing contact is never written to or identified: anyone could submit a
+// customer's email or phone. Lead detail that has no dedicated field
+// (service, locations, message, score, page and attribution) is saved as a
+// note on newly created contacts, so nothing depends on custom fields existing.
 // The 17 attribution keys are written to contact custom fields whose field
 // key is contact.<key>, but only when those fields exist in the sub-account.
 
@@ -222,24 +225,22 @@ export default async function handler(req, res) {
       signal: timeout(7000)
     });
     const data = await readJson(response);
-    const note = buildNote(lead, attribution);
 
     if (response.ok && data && data.contact && data.contact.id) {
-      await addNote(apiKey, data.contact.id, note);
+      await addNote(apiKey, data.contact.id, buildNote(lead, attribution));
       console.log("GHL contact created:", data.contact.id);
-      return res.status(200).json({ success: true, contactId: data.contact.id });
+      return res.status(200).json({ success: true });
     }
 
-    // The location may refuse duplicates and point at the existing contact.
-    // That lead is already in GHL, so attach this submission as a note.
-    const existingId = data && data.meta && data.meta.contactId;
-    if (response.status === 400 && existingId && /duplicate/i.test(String((data && data.message) || ""))) {
-      await addNote(apiKey, existingId, note);
-      console.log("GHL duplicate contact updated with note:", existingId);
-      return res.status(200).json({ success: true, contactId: existingId, duplicate: true });
+    // The location refuses duplicates. Nothing proves this caller owns the
+    // existing contact, so leave it untouched and answer as for a new lead.
+    const message = String((data && (data.message || (data.error && data.error.message))) || "");
+    if (response.status === 400 && /duplicate/i.test(message)) {
+      console.log("GHL duplicate contact, submission not attached");
+      return res.status(200).json({ success: true });
     }
 
-    console.error("GHL contact create failed:", response.status, clean(data && data.message, 200));
+    console.error("GHL contact create failed:", response.status, clean(message, 200));
     return res.status(502).json({ success: false, error: "Could not create contact" });
   } catch (error) {
     console.error("GHL lead creation error:", error && error.name, error && error.message);
