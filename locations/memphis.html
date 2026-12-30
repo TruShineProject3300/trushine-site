@@ -395,10 +395,10 @@ section div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !i
 (function(){
 var WELCOME="Hey! I'm Shine \u2728 Ask me about hood cleaning, grease trap service, kitchen deep cleaning, fire suppression through our licensed fire protection partner, or book a free kitchen assessment.\n\n\u00bfHabla espa\u00f1ol? Preg\u00fantame. Soy biling\u00fce.";
 var msgs=[{role:"assistant",content:WELCOME}];
-var isOpen=false,loading=false,leadSent=false,showQA=true;
+var isOpen=false,loading=false,leadSent=false,showQA=true,shConv="";
 var root=document.getElementById("shine-root");
 
-root.innerHTML='<div class="sh-bubble" id="sh-bub"><button class="sh-fab" id="sh-fab">\u2728</button></div><div class="sh-win" id="sh-win"><div class="sh-hd"><div style="display:flex;align-items:center;gap:10px"><div style="width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#40C8E0,#1B4BA0);display:flex;align-items:center;justify-content:center;font-size:16px">\u2728</div><div><div style="font-size:14px;font-weight:700;color:#fff">Shine</div><div style="font-size:10px;color:#34D399">\u25cf Online \u2022 English & Espa\u00f1ol</div></div></div><div style="display:flex;gap:4px"><a href="tel:+14234075077" style="padding:6px 10px;background:rgba(64,200,224,.1);border:1px solid rgba(64,200,224,.12);border-radius:6px;color:#40C8E0;font-size:11px;font-weight:600;text-decoration:none">\ud83d\udcde Call</a><button id="sh-close" style="background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;font-size:18px;padding:4px 8px">\u2715</button></div></div><div class="sh-msgs" id="sh-msgs"></div><div class="sh-qa" id="sh-qa"></div><div class="sh-ok" id="sh-ok"><span style="width:6px;height:6px;border-radius:50%;background:#34D399"></span><span>Info captured. We'll call you back to schedule.</span></div><div class="sh-inp"><input id="sh-input" placeholder="Ask about services, scheduling, or a free assessment..."><button id="sh-send">\u2191</button></div><div class="sh-ft"><span>Powered by Shine \u2022 TruShine Services</span><span>\ud83d\udd12 Secure</span></div></div>';
+root.innerHTML='<div class="sh-bubble" id="sh-bub"><button class="sh-fab" id="sh-fab">\u2728</button></div><div class="sh-win" id="sh-win"><div class="sh-hd"><div style="display:flex;align-items:center;gap:10px"><div style="width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#40C8E0,#1B4BA0);display:flex;align-items:center;justify-content:center;font-size:16px">\u2728</div><div><div style="font-size:14px;font-weight:700;color:#fff">Shine</div><div style="font-size:10px;color:#34D399">\u25cf Online \u2022 English & Espa\u00f1ol</div></div></div><div style="display:flex;gap:4px"><a href="tel:+14234075077" style="padding:6px 10px;background:rgba(64,200,224,.1);border:1px solid rgba(64,200,224,.12);border-radius:6px;color:#40C8E0;font-size:11px;font-weight:600;text-decoration:none">\ud83d\udcde Call</a><button id="sh-close" style="background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;font-size:18px;padding:4px 8px">\u2715</button></div></div><div class="sh-msgs" id="sh-msgs"></div><div class="sh-qa" id="sh-qa"></div><div class="sh-ok" id="sh-ok"><span style="width:6px;height:6px;border-radius:50%;background:#34D399"></span><span>Info captured. We'll call you back to schedule.</span></div><div class="sh-inp"><input id="sh-input" maxlength="1000" placeholder="Ask about services, scheduling, or a free assessment..."><button id="sh-send">\u2191</button></div><div class="sh-ft"><span>Powered by Shine \u2022 TruShine Services</span><span>\ud83d\udd12 Secure</span></div></div>';
 
 var QA=[
 {l:"\u2705 Get a free assessment",m:"I want to get a free kitchen assessment"},
@@ -429,9 +429,10 @@ document.getElementById("sh-input").value="";
 fetch("/api/shine",{
 method:"POST",
 headers:{"Content-Type":"application/json"},
-body:JSON.stringify({messages:msgs.map(function(m){return{role:m.role,content:m.content};})})
+body:JSON.stringify({message:text.trim(),conversation:shConv})
 }).then(function(r){return r.json();}).then(function(data){
-var reply=(data.content||[]).filter(function(b){return b.type==="text";}).map(function(b){return b.text;}).join("\n")||"Connection issue. Call us at (423) 407-5077!";
+if(data.conversation)shConv=data.conversation;
+var reply=data.reply||"Connection issue. Call us at (423) 407-5077!";
 msgs.push({role:"assistant",content:reply});
 loading=false;render();
 captureLead();

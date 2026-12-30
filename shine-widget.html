@@ -92,6 +92,7 @@
   let loading = false;
   let leadSent = false;
   let quickShown = true;
+  let conversation = "";
 
   const root = document.getElementById("shine-root");
 
@@ -120,7 +121,7 @@
       <div id="shine-quick"></div>
       <div id="shine-captured"><span></span><span>Info captured. We'll call you back to schedule.</span></div>
       <div id="shine-input-area">
-        <input id="shine-input" placeholder="Ask about services, scheduling, or a free assessment..." />
+        <input id="shine-input" maxlength="1000" placeholder="Ask about services, scheduling, or a free assessment..." />
         <button id="shine-send">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
         </button>
@@ -179,10 +180,11 @@
       const res = await fetch("/api/shine", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: messages.map(m => ({ role: m.role, content: m.content })) }),
+        body: JSON.stringify({ message: text.trim(), conversation }),
       });
       const data = await res.json();
-      const reply = (data.content || []).filter(b => b.type === "text").map(b => b.text).join("\n")
+      if (data.conversation) conversation = data.conversation;
+      const reply = data.reply
         || "Having trouble connecting. Call us at (678) 751-8871!";
       messages.push({ role: "assistant", content: reply });
 
