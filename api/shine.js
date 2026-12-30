@@ -1,20 +1,165 @@
 // FILE: api/shine.js
-// Deploy this in your Vercel project at /api/shine.js
-// The API key is read from Vercel environment variable ANTHROPIC_API_KEY
-// The browser NEVER sees the key; all requests go through this function
+// Shine chat for the site widget. The API key is read from the Vercel
+// environment variable ANTHROPIC_API_KEY; the browser never sees it.
+//
+// Request contract (the widget on every page relies on it):
+//   POST { message, conversation }
+//     message        the visitor's new text, 1 to MAX_MESSAGE_CHARS characters
+//     conversation   the token from the previous reply, or "" for a new chat
+//   200 { reply, conversation }   pass conversation back with the next message
+//   4xx/5xx { error }             nothing to show, fall back to the phone number
+//
+// The browser never sends prompt history. Earlier turns travel inside the
+// conversation token, signed with a key derived from ANTHROPIC_API_KEY, so only
+// visitor messages this function accepted and replies Shine itself wrote can
+// reach Anthropic. Message length, turns per conversation and requests per IP
+// are capped so one caller cannot run up the Anthropic bill.
+
+import { createHmac, timingSafeEqual } from "node:crypto";
+
+const ANTHROPIC_URL = "https://api.anthropic.com/v1/messages";
+const MODEL = "claude-sonnet-4-6";
+const MAX_TOKENS = 600;
+
+const MAX_MESSAGE_CHARS = 1000;
+const MAX_REPLY_CHARS = 3000;
+const MAX_USER_TURNS = 12;
+const MAX_CONVERSATION_CHARS = 80000;
+const CONVERSATION_IDLE_MS = 6 * 60 * 60 * 1000;
+
+// Per instance; a Vercel function can run on several instances at once.
+const RATE_LIMIT = 20;
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const MAX_TRACKED_IPS = 10000;
+const rateBuckets = new Map();
+
+const ALLOWED_ORIGINS = new Set([
+  "https://trushineservice.com",
+  "https://www.trushineservice.com",
+]);
+
+function header(req, name) {
+  const value = req.headers ? req.headers[name] : undefined;
+  return typeof value === "string" ? value : "";
+}
+
+// Browsers always send Origin on a POST from fetch. Same-host origins cover
+// Vercel preview deployments and local `vercel dev`.
+function permittedOrigin(req) {
+  const origin = header(req, "origin");
+  if (!origin) return "";
+  if (ALLOWED_ORIGINS.has(origin)) return origin;
+  try {
+    const host = header(req, "host");
+    return host && new URL(origin).host === host ? origin : "";
+  } catch (err) {
+    return "";
+  }
+}
+
+function clientIp(req) {
+  const forwarded = header(req, "x-forwarded-for");
+  if (forwarded) return forwarded.split(",")[0].trim();
+  return header(req, "x-real-ip") || (req.socket && req.socket.remoteAddress) || "unknown";
+}
+
+function takeRateToken(ip, now) {
+  const bucket = rateBuckets.get(ip);
+  if (bucket && now - bucket.start < RATE_WINDOW_MS) {
+    if (bucket.count >= RATE_LIMIT) return false;
+    bucket.count += 1;
+    return true;
+  }
+  rateBuckets.delete(ip);
+  if (rateBuckets.size >= MAX_TRACKED_IPS) {
+    for (const [key, value] of rateBuckets) {
+      if (now - value.start >= RATE_WINDOW_MS) rateBuckets.delete(key);
+    }
+    for (const key of rateBuckets.keys()) {
+      if (rateBuckets.size < MAX_TRACKED_IPS) break;
+      rateBuckets.delete(key);
+    }
+  }
+  rateBuckets.set(ip, { start: now, count: 1 });
+  return true;
+}
+
+function parseBody(req) {
+  let body = req.body;
+  if (typeof body === "string") {
+    try { body = JSON.parse(body); } catch (err) { return null; }
+  }
+  return body && typeof body === "object" && !Array.isArray(body) ? body : null;
+}
+
+function conversationKey(apiKey) {
+  return createHmac("sha256", apiKey).update("shine-conversation-v1").digest();
+}
+
+function sign(payload, key) {
+  return createHmac("sha256", key).update(payload).digest("base64url");
+}
+
+function encodeConversation(turns, key, now) {
+  const payload = Buffer.from(JSON.stringify({ at: now, turns })).toString("base64url");
+  return `${payload}.${sign(payload, key)}`;
+}
+
+// Returns the signed turns, [] for a new chat, or null when the token is not
+// one this function issued (or has gone idle too long).
+function decodeConversation(token, key, now) {
+  if (token === undefined || token === null || token === "") return [];
+  if (typeof token !== "string" || token.length > MAX_CONVERSATION_CHARS) return null;
+  const parts = token.split(".");
+  if (parts.length !== 2) return null;
+  const expected = Buffer.from(sign(parts[0], key));
+  const given = Buffer.from(parts[1]);
+  if (given.length !== expected.length || !timingSafeEqual(given, expected)) return null;
+  let data;
+  try {
+    data = JSON.parse(Buffer.from(parts[0], "base64url").toString("utf8"));
+  } catch (err) {
+    return null;
+  }
+  if (!data || typeof data.at !== "number" || !Array.isArray(data.turns)) return null;
+  if (now - data.at > CONVERSATION_IDLE_MS) return null;
+  return data.turns;
+}
+
+function replyText(data) {
+  const blocks = data && Array.isArray(data.content) ? data.content : [];
+  return blocks
+    .filter((block) => block && block.type === "text" && typeof block.text === "string")
+    .map((block) => block.text)
+    .join("\n")
+    .trim()
+    .slice(0, MAX_REPLY_CHARS);
+}
 
 export default async function handler(req, res) {
-  // CORS headers
-  res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+  const origin = permittedOrigin(req);
+  res.setHeader("Vary", "Origin");
+  if (ALLOWED_ORIGINS.has(origin)) {
+    res.setHeader("Access-Control-Allow-Origin", origin);
+    res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
+    res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+  }
+
+  if (!origin) {
+    return res.status(403).json({ error: "Forbidden" });
+  }
 
   if (req.method === "OPTIONS") {
-    return res.status(200).end();
+    return res.status(204).end();
   }
 
   if (req.method !== "POST") {
     return res.status(405).json({ error: "Method not allowed" });
+  }
+
+  if (!takeRateToken(clientIp(req), Date.now())) {
+    res.setHeader("Retry-After", String(RATE_WINDOW_MS / 1000));
+    return res.status(429).json({ error: "Too many requests" });
   }
 
   const apiKey = process.env.ANTHROPIC_API_KEY;
@@ -22,10 +167,25 @@ export default async function handler(req, res) {
     return res.status(500).json({ error: "API key not configured" });
   }
 
-  try {
-    const { messages } = req.body;
+  const body = parseBody(req);
+  const message = body && typeof body.message === "string" ? body.message.trim() : "";
+  if (!message || message.length > MAX_MESSAGE_CHARS) {
+    return res.status(400).json({ error: `Message must be 1 to ${MAX_MESSAGE_CHARS} characters` });
+  }
 
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
+  const key = conversationKey(apiKey);
+  const history = decodeConversation(body.conversation, key, Date.now());
+  if (!history) {
+    return res.status(400).json({ error: "Invalid conversation" });
+  }
+  if (history.filter((turn) => turn.role === "user").length >= MAX_USER_TURNS) {
+    return res.status(429).json({ error: "Conversation limit reached" });
+  }
+
+  const turns = [...history, { role: "user", content: message }];
+
+  try {
+    const response = await fetch(ANTHROPIC_URL, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -33,17 +193,31 @@ export default async function handler(req, res) {
         "anthropic-version": "2023-06-01",
       },
       body: JSON.stringify({
-        model: "claude-sonnet-4-6",
-        max_tokens: 1000,
+        model: MODEL,
+        max_tokens: MAX_TOKENS,
         system: SYSTEM_PROMPT,
-        messages: messages,
+        messages: turns,
       }),
     });
 
-    const data = await response.json();
-    return res.status(200).json(data);
+    if (!response.ok) {
+      console.error("Shine API error: Anthropic responded with status", response.status);
+      return res.status(502).json({ error: "Shine is unavailable right now" });
+    }
+
+    const reply = replyText(await response.json());
+    if (!reply) {
+      return res.status(502).json({ error: "Shine is unavailable right now" });
+    }
+
+    const conversation = encodeConversation(
+      [...turns, { role: "assistant", content: reply }],
+      key,
+      Date.now()
+    );
+    return res.status(200).json({ reply, conversation });
   } catch (error) {
-    console.error("Shine API error:", error);
+    console.error("Shine API error:", error && error.message);
     return res.status(500).json({ error: "Failed to process request" });
   }
 }

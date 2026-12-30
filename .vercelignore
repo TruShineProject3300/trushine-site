@@ -16,3 +16,4 @@
 *.csv
 /docs/
 /scripts/
+/test/
