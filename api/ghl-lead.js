@@ -28,9 +28,9 @@ const DEFAULT_LOCATION_ID = "12dIxd020sAq9NLsw2A7";
 
 const ATTRIBUTION_KEYS = [
   "lead_page_path", "lead_page_url", "lead_page_type", "lead_branch",
-  "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid",
-  "ft_utm_source", "ft_utm_medium", "ft_utm_campaign", "ft_utm_term", "ft_utm_content", "ft_gclid",
-  "landing_page"
+  "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid",
+  "ft_utm_source", "ft_utm_medium", "ft_utm_campaign", "ft_utm_term", "ft_utm_content", "ft_gclid", "ft_fbclid",
+  "landing_page", "referrer"
 ];
 
 const LEAD_TYPES = ["scorecard", "quote", "uco", "industry", "chat"];
@@ -39,6 +39,34 @@ const STATE_BRANCH = { GA: "atl-001", AL: "atl-001", TN: "atl-001", NC: "car-001
 
 const FIELD_CACHE_MS = 5 * 60 * 1000;
 let fieldCache = { at: 0, map: null };
+
+export function resetFieldCache() {
+  fieldCache = { at: 0, map: null };
+}
+
+// Light abuse guard. In-memory, so each serverless instance has its own bucket.
+const RATE_LIMIT = 12;
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const rateBuckets = new Map();
+
+function clientIp(req) {
+  const forwarded = req.headers && req.headers["x-forwarded-for"];
+  if (typeof forwarded === "string" && forwarded.trim()) return forwarded.split(",")[0].trim();
+  const real = req.headers && req.headers["x-real-ip"];
+  if (typeof real === "string" && real.trim()) return real.trim();
+  return "unknown";
+}
+
+function takeRateToken(ip, now) {
+  const bucket = rateBuckets.get(ip);
+  if (bucket && now - bucket.start < RATE_WINDOW_MS) {
+    if (bucket.count >= RATE_LIMIT) return false;
+    bucket.count += 1;
+    return true;
+  }
+  rateBuckets.set(ip, { start: now, count: 1 });
+  return true;
+}
 
 function clean(value, max) {
   if (value === undefined || value === null) return "";
@@ -146,6 +174,11 @@ export default async function handler(req, res) {
   if (req.method === "OPTIONS") return res.status(200).end();
   if (req.method !== "POST") return res.status(405).json({ success: false, error: "Method not allowed" });
 
+  if (!takeRateToken(clientIp(req), Date.now())) {
+    res.setHeader("Retry-After", String(Math.ceil(RATE_WINDOW_MS / 1000)));
+    return res.status(429).json({ success: false, error: "Too many requests" });
+  }
+
   const apiKey = process.env.GHL_API_KEY;
   if (!apiKey) return res.status(500).json({ success: false, error: "GHL API key not configured" });
   const locationId = process.env.GHL_LOCATION_ID || DEFAULT_LOCATION_ID;
@@ -153,6 +186,12 @@ export default async function handler(req, res) {
   try {
     const body = parseBody(req);
     if (!body) return res.status(400).json({ success: false, error: "Invalid request" });
+
+    // Hidden honeypot. Real visitors leave it empty. A filled value is rejected
+    // and no contact is created. Missing is allowed so older clients still work.
+    if (clean(body.ts_company_url, 200) || clean(body.company_website, 200)) {
+      return res.status(400).json({ success: false, error: "Rejected" });
+    }
 
     // Name: accept a full name or first and last name.
     let firstName = clean(body.first_name, 80);

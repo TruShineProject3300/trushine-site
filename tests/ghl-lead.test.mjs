@@ -6,7 +6,7 @@ import { afterEach, beforeEach, test } from "node:test";
 process.env.GHL_API_KEY = "placeholder-api-key";
 process.env.GHL_LOCATION_ID = "loc-test";
 
-const { default: handler } = await import("../api/ghl-lead.js");
+const { default: handler, resetFieldCache } = await import("../api/ghl-lead.js");
 
 const ON_FILE = { id: "contact-on-file", email: "owner@example.com", phone: "+14045550199" };
 
@@ -49,7 +49,7 @@ function fakeGhl() {
   return { contacts, fetch };
 }
 
-async function postLead(body) {
+async function postLead(body, ip = "203.0.113.10") {
   const res = {
     statusCode: null,
     body: undefined,
@@ -58,12 +58,13 @@ async function postLead(body) {
     json(payload) { this.body = payload; return this; },
     end() { return this; }
   };
-  await handler({ method: "POST", body }, res);
+  await handler({ method: "POST", body, headers: { "x-forwarded-for": ip } }, res);
   return res;
 }
 
 beforeEach(() => {
   delete process.env.GHL_API_VERSION;
+  resetFieldCache();
   crm = fakeGhl();
   realFetch = globalThis.fetch;
   globalThis.fetch = crm.fetch;
@@ -97,6 +98,38 @@ for (const [label, lead, version] of [
     assert.equal(JSON.stringify(res.body).includes(ON_FILE.id), false);
   });
 }
+
+test("a filled honeypot is rejected and no contact is created", async () => {
+  const res = await postLead({ email: "bot@example.com", name: "Bot", ts_company_url: "https://spam.example" }, "203.0.113.20");
+  assert.equal(res.statusCode, 400);
+  assert.equal(res.body.success, false);
+  assert.equal(crm.contacts.has("contact-new-1"), false);
+});
+
+test("attribution including referrer is written when the custom field exists", async () => {
+  globalThis.fetch = async (url, init = {}) => {
+    const path = new URL(url).pathname;
+    if (init.method === "GET" && path.includes("/customFields")) {
+      return Response.json({ customFields: [{ id: "fld-referrer", fieldKey: "contact.referrer" }, { id: "fld-landing", fieldKey: "contact.landing_page" }] });
+    }
+    if (init.method === "POST" && path.replace(/\/+$/, "") === "/contacts") {
+      const body = JSON.parse(init.body);
+      assert.deepEqual(body.customFields, [
+        { id: "fld-referrer", field_value: "https://www.google.com/" },
+        { id: "fld-landing", field_value: "/hood-cleaning-atlanta-ga" }
+      ]);
+    }
+    return crm.fetch(url, init);
+  };
+  const res = await postLead({
+    email: "attrib@example.com",
+    name: "Attrib Lead",
+    referrer: "https://www.google.com/",
+    landing_page: "/hood-cleaning-atlanta-ga"
+  }, "203.0.113.21");
+  assert.equal(res.statusCode, 200);
+  assert.equal(res.body.success, true);
+});
 
 test("a refused create that is not a duplicate is reported as a failure", async () => {
   globalThis.fetch = async (url, init) => {

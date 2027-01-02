@@ -21,6 +21,17 @@
   title = lang === "es" ? "Reciba su lista gratuita" : "Get your free checklist";
   iframe = document.createElement("iframe");
   iframe.src = "https://api.leadconnectorhq.com/widget/form/" + id;
+  try {
+    if (window.tsTrack && typeof window.tsTrack.attribution === "function") {
+      var attrs = window.tsTrack.attribution();
+      var url = new URL(iframe.src);
+      var key;
+      for (key in attrs) {
+        if (Object.prototype.hasOwnProperty.call(attrs, key) && attrs[key]) url.searchParams.set(key, attrs[key]);
+      }
+      iframe.src = url.toString();
+    }
+  } catch (err) {}
   iframe.style.cssText = "width:100%;height:884px;border:none;background:transparent;position:relative;z-index:1";
   iframe.id = "inline-" + id;
   iframe.setAttribute("data-layout", "{'id':'INLINE'}");
@@ -40,16 +51,20 @@
     script.src = "https://link.msgsndr.com/js/form_embed.js";
     mount.appendChild(script);
   }
-  if (!("IntersectionObserver" in window)) {
-    mountForm();
-    return;
-  }
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (!entry.isIntersecting) return;
+  function startMount() {
+    if (!("IntersectionObserver" in window)) {
       mountForm();
-      observer.disconnect();
-    });
-  }, { rootMargin: "600px 0px" });
-  observer.observe(mount);
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        mountForm();
+        observer.disconnect();
+      });
+    }, { rootMargin: "200px 0px" });
+    observer.observe(mount);
+  }
+  if (document.readyState === "complete") startMount();
+  else window.addEventListener("load", startMount);
 })();
