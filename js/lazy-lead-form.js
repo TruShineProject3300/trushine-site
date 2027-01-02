@@ -22,6 +22,20 @@
     var src = frame.getAttribute("data-ts-lazy-src");
     if (!src) return;
     frame.setAttribute("data-ts-loaded", "1");
+    try {
+      if (window.tsTrack && typeof window.tsTrack.attribution === "function") {
+        var attrs = window.tsTrack.attribution();
+        var url = new URL(src, window.location.href);
+        var key;
+        for (key in attrs) {
+          if (Object.prototype.hasOwnProperty.call(attrs, key) && attrs[key] && !url.searchParams.get(key)) {
+            url.searchParams.set(key, String(attrs[key]).slice(0, 250));
+          }
+        }
+        src = url.toString();
+        frame.setAttribute("data-ts-lazy-src", src);
+      }
+    } catch (err) {}
     frame.src = src;
     loadEmbedScript();
   }

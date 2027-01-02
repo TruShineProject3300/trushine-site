@@ -45,7 +45,7 @@
 (function () {
   "use strict";
   try {
-    var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid"];
+    var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid"];
     var STORE_KEY = "ts_ft_v1";
     var MAX_AGE = 90 * 24 * 60 * 60 * 1000;
     var recentSubmit = Object.create(null);
@@ -106,6 +106,13 @@
         recentCustom[guard] = now;
         pushEvent({
           event: "ghl_form_submit",
+          form_id: formId,
+          branch: pageBranch(),
+          lead_channel: "web-form",
+          lead_confirm: leadConfirm
+        });
+        pushEvent({
+          event: "generate_lead",
           form_id: formId,
           branch: pageBranch(),
           lead_channel: "web-form",
@@ -220,6 +227,12 @@
           branch: pageBranch(),
           lead_channel: "web-form"
         });
+        pushEvent({
+          event: "generate_lead",
+          form_id: formId,
+          branch: pageBranch(),
+          lead_channel: "web-form"
+        });
       } catch (err) {}
     }
 
@@ -326,7 +339,9 @@
             found = true;
           }
         }
-        if (!found) return null;
+        try {
+          if (document.referrer) data.referrer = cleanParam(document.referrer);
+        } catch (err) {}
         writeTouch(data);
         return data;
       } catch (err) {
@@ -397,30 +412,50 @@
           }
         }
         if (touch.landing_page) out.landing_page = touch.landing_page;
+        if (touch.referrer) out.referrer = touch.referrer;
+        if (touch.fbclid && !out.fbclid) out.fbclid = touch.fbclid;
       }
+      try {
+        if (!out.referrer && document.referrer) out.referrer = cleanParam(document.referrer);
+      } catch (err) {}
       return out;
     }
 
-    var FORM_SELECTOR = "iframe[src*='leadconnectorhq.com/widget/form'], iframe[src*='msgsndr.com/widget/form']";
+    var FORM_SELECTOR = "iframe[src*='leadconnectorhq.com/widget/form'], iframe[src*='msgsndr.com/widget/form'], iframe[data-ts-lazy-src*='leadconnectorhq.com/widget/form'], iframe[data-ts-lazy-src*='msgsndr.com/widget/form']";
 
     function decorateFrame(frame, extra) {
       var src;
+      var lazy;
       var url;
       var k;
       var changed = false;
       try {
-        if (!frame || frame.getAttribute("data-ts-attr") === "1") return;
-        src = frame.getAttribute("src");
-        if (!src) return;
-        url = new URL(src, window.location.href);
-        for (k in extra) {
-          if (Object.prototype.hasOwnProperty.call(extra, k) && extra[k] && !url.searchParams.get(k)) {
-            url.searchParams.set(k, String(extra[k]).slice(0, 250));
-            changed = true;
+        if (!frame) return;
+        src = frame.getAttribute("src") || "";
+        lazy = frame.getAttribute("data-ts-lazy-src") || "";
+        if (!src && !lazy) return;
+        if (lazy) {
+          url = new URL(lazy, window.location.href);
+          for (k in extra) {
+            if (Object.prototype.hasOwnProperty.call(extra, k) && extra[k] && !url.searchParams.get(k)) {
+              url.searchParams.set(k, String(extra[k]).slice(0, 250));
+              changed = true;
+            }
           }
+          if (changed) frame.setAttribute("data-ts-lazy-src", url.toString());
+        }
+        if (src) {
+          url = new URL(src, window.location.href);
+          changed = false;
+          for (k in extra) {
+            if (Object.prototype.hasOwnProperty.call(extra, k) && extra[k] && !url.searchParams.get(k)) {
+              url.searchParams.set(k, String(extra[k]).slice(0, 250));
+              changed = true;
+            }
+          }
+          if (changed) frame.setAttribute("src", url.toString());
         }
         frame.setAttribute("data-ts-attr", "1");
-        if (changed) frame.setAttribute("src", url.toString());
       } catch (err) {}
     }
 
@@ -484,9 +519,9 @@
     var LEAD_TIMEOUT_MS = 15000;
     var ATTRIBUTION_KEYS = [
       "lead_page_path", "lead_page_url", "lead_page_type", "lead_branch",
-      "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid",
-      "ft_utm_source", "ft_utm_medium", "ft_utm_campaign", "ft_utm_term", "ft_utm_content", "ft_gclid",
-      "landing_page"
+      "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid",
+      "ft_utm_source", "ft_utm_medium", "ft_utm_campaign", "ft_utm_term", "ft_utm_content", "ft_gclid", "ft_fbclid",
+      "landing_page", "referrer"
     ];
     var PHONE_ATL = { text: "678-751-8871", tel: "+16787518871" };
     var PHONE_CAR = { text: "704-970-7290", tel: "+17049707290" };
@@ -511,6 +546,31 @@
 
     function byId(id) {
       return document.getElementById(id);
+    }
+
+    function honeypotValue() {
+      var el = document.getElementById("ts-company-url");
+      return el && typeof el.value === "string" ? el.value.trim() : "";
+    }
+
+    function installHoneypot() {
+      var hosts;
+      var i;
+      var input;
+      try {
+        if (document.getElementById("ts-company-url")) return;
+        hosts = document.querySelectorAll("#sc-gate, #ts-form, #ts-step2, #ts-form-wrap, #uco-s2, form");
+        if (!hosts.length) return;
+        input = document.createElement("input");
+        input.type = "text";
+        input.id = "ts-company-url";
+        input.name = "ts_company_url";
+        input.tabIndex = -1;
+        input.autocomplete = "off";
+        input.setAttribute("aria-hidden", "true");
+        input.style.cssText = "position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden";
+        (hosts[0].parentNode || document.body).appendChild(input);
+      } catch (err) {}
     }
 
     function fieldValue(id) {
@@ -586,6 +646,7 @@
             if (Object.prototype.hasOwnProperty.call(payload, k) && payload[k] !== "" && payload[k] != null) body[k] = payload[k];
           }
           body.page_url = window.location.href;
+          body.ts_company_url = honeypotValue();
           if (typeof fetch !== "function") return finish(false);
           if (typeof AbortController === "function") ctrl = new AbortController();
           timer = setTimeout(function () {
@@ -826,6 +887,7 @@
         var k;
         var copy;
         var changed = false;
+        var chatLead = false;
         try {
           if (typeof input === "string" && init && typeof init.body === "string" &&
               String(init.method || "").toUpperCase() === "POST" &&
@@ -844,6 +906,7 @@
                 parsed.lead_type = "chat";
                 changed = true;
               }
+              chatLead = parsed.lead_type === "chat";
               if (changed) {
                 copy = {};
                 for (k in init) {
@@ -857,12 +920,31 @@
         } catch (err) {
           args = arguments;
         }
-        return original.apply(window, args);
+        var result = original.apply(window, args);
+        try {
+          if (chatLead && result && typeof result.then === "function") {
+            result.then(function (res) {
+              if (!res || !res.ok) return;
+              pushEvent({
+                event: "generate_lead",
+                branch: pageBranch(),
+                lead_channel: "chat"
+              });
+              pushEvent({
+                event: "chat_lead",
+                branch: pageBranch(),
+                lead_channel: "chat"
+              });
+            }).catch(function () {});
+          }
+        } catch (err) {}
+        return result;
       };
       wrapped.tsLeadWrapped = true;
       window.fetch = wrapped;
     }
 
+    installHoneypot();
     installLeadHandlers();
     installChatLeadAttribution();
 
